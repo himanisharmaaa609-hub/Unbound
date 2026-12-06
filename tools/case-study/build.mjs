@@ -10,7 +10,7 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '..', '..');
 const D = JSON.parse(readFileSync(path.join(HERE, 'bootcampguide.json'), 'utf8'));
 const ORIGIN = 'https://weunbound.com';
-const V = 'cs3';
+const V = 'cs5';
 const IMG = 'assets/case-studies/bootcampguide';
 const IMGDIR = path.join(ROOT, IMG);
 
@@ -122,6 +122,39 @@ function calendar() {
   return `<div class="cs-cal"><div class="cs-cal-head"><b>Clicks per day</b><span>one square per day · one column per week · the calendar follows the playhead</span></div>
 <div class="cs-cal-months">${months}</div><div class="cs-heat" role="img" aria-label="Calendar of daily clicks: September is almost empty, every day from late October onward is filled">${cells}</div>
 <div class="cs-cal-legend">0 <i style="background:#EEEEEB"></i><i style="background:#FFE3D9"></i><i style="background:#FFC2AD"></i><i style="background:#FF9A78"></i><i style="background:#FF6D40"></i><i style="background:#FF4A1C"></i><i style="background:#C8300A"></i> 50+ clicks a day</div></div>`;
+}
+
+// The growth diagram: month pillars + weekly staircase, animated by case.js when scrolled into view.
+function growth() {
+  const months = D.months;
+  const cmax = Math.max(...months.map((m) => m.clicks));
+  const badge = (i) => (i === 0 ? '<span class="neutral">baseline</span>' : i === 1 ? `<span>${num(octVsSep)}× clicks vs Sep</span>` : `<span>+${num(momClicks)}% clicks</span><span>+${num(momImpr)}% impr.</span>`);
+  const mcols = months.map((m, i) => `<div class="cs-gm" style="--i:${i};--p:${(m.clicks / cmax).toFixed(4)}">
+<div class="cs-gm-badge">${badge(i)}</div>
+<span class="cs-gm-n"><span data-grow-count="${m.clicks}" data-grow-delay="${150 + i * 240}">${num(m.clicks)}</span></span>
+<div class="cs-gm-bar"><i class="c"></i></div>
+<span class="cs-gm-l"><b>${m.label}</b><small><span data-grow-count="${m.impressions}" data-grow-delay="${150 + i * 240}">${num(m.impressions)}</span> impr.</small><small>avg. position ${m.position}</small></span></div>`).join('');
+  const wmax = lastWeek.clicks;
+  const wcols = wk7.map((w, i) => {
+    const prev = wk7[i - 1], pre = w.from < D.engagementStart;
+    const d = prev && prev.clicks && !pre && w.clicks >= 10 ? Math.round((w.clicks / prev.clicks - 1) * 100) : null;
+    return `<div class="cs-gw${pre ? ' pre' : ''}" style="--i:${i};--p:${(w.clicks / wmax).toFixed(4)}">${d !== null ? `<span class="cs-gw-d">+${num(d)}%</span>` : ''}<span class="cs-gw-v">${w.clicks}</span><i></i></div>`;
+  }).join('');
+  const path = monotone(wk7.map((w, i) => [(i + 0.5) * 100 / wk7.length, 100 - 100 * w.clicks / wmax]));
+  const xl = wk7.map((w) => `<span>${day(w.from)}</span>`).join('');
+  const mAria = months.map((m) => `${m.label}: ${num(m.clicks)} clicks, ${num(m.impressions)} impressions, average position ${m.position}`).join('; ');
+  const wAria = wk7.map((w) => `${day(w.from)}: ${w.clicks}`).join(', ');
+  return `<div class="cs-grow reveal" data-grow>
+  <div class="cs-grow-head"><div><b>Month on month, then week on week</b><small>Clicks from Google · Search Console · ${day(D.daily[0].d)} to ${day(seriesEnd)} 2026</small></div><button type="button" data-grow-replay>Replay <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></button></div>
+  <div class="cs-grow-body">
+    <div class="cs-grow-months" role="img" aria-label="Clicks by month. ${esc(mAria)}">${mcols}</div>
+    <div class="cs-grow-weeks">
+      <div class="cs-gw-head"><span>Clicks per week</span><span><i class="pre"></i>before UNBOUND<i></i>with UNBOUND</span></div>
+      <div class="cs-gw-plot" role="img" aria-label="Clicks per week, ${esc(wAria)}"><div class="cs-gw-mark" style="--x:${(100 * preCount / wk7.length).toFixed(3)}%"><span>UNBOUND starts</span></div><div class="cs-gw-cols">${wcols}</div><svg class="cs-gw-line" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="${path}" pathLength="1" vector-effect="non-scaling-stroke"/></svg></div>
+      <div class="cs-gw-x" aria-hidden="true">${xl}</div>
+    </div>
+  </div>
+</div>`;
 }
 
 function sparkline() {
@@ -272,7 +305,9 @@ function studyPage() {
     ${calendar()}
     <script type="application/json" id="cs-data">${JSON.stringify(tlc.data).replace(/</g, '\\u003c')}</script>
 
-    <div class="cs-table reveal">
+    ${growth()}
+    <details class="cs-grow-tables reveal"><summary><span>Full numbers: every month and every week</span><i aria-hidden="true"></i></summary>
+    <div class="cs-table">
       <table>
         <thead><tr><th>Month</th><th class="r">Clicks</th><th class="r">Impressions</th><th class="r">Avg. position</th><th class="r">Zero-click days</th><th class="r">Change</th></tr></thead>
         <tbody>
@@ -282,7 +317,7 @@ function studyPage() {
         </tbody>
       </table>
     </div>
-    <div class="cs-table reveal" data-delay="1">
+    <div class="cs-table">
       <table>
         <thead><tr><th>Week</th><th class="r">Clicks</th><th class="r">Impressions</th><th class="r">Avg. position</th><th>Week on week</th></tr></thead>
         <tbody>
@@ -290,6 +325,7 @@ function studyPage() {
         </tbody>
       </table>
     </div>
+    </details>
   </div>
 </section>
 

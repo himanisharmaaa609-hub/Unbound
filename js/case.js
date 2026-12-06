@@ -152,6 +152,29 @@
     }
   }
 
+  /* ---------- growth diagram: pillars, staircase, synced count-ups ---------- */
+  $$('[data-grow]').forEach(function (g) {
+    var counts = $$('[data-grow-count]', g), timers = [], raf = [];
+    function setFinal() { counts.forEach(function (c) { c.textContent = fmt(+c.getAttribute('data-grow-count')); }); }
+    function stop() { timers.forEach(clearTimeout); raf.forEach(cancelAnimationFrame); timers = []; raf = []; }
+    function play() {
+      stop(); g.classList.remove('is-on'); counts.forEach(function (c) { c.textContent = '0'; });
+      void g.offsetWidth; g.classList.add('is-on');
+      counts.forEach(function (c) {
+        var to = +c.getAttribute('data-grow-count'), delay = +(c.getAttribute('data-grow-delay') || 0), dur = +(c.getAttribute('data-grow-dur') || 1000);
+        timers.push(setTimeout(function () {
+          var t0 = performance.now();
+          (function tick(now) { var k = Math.min(1, (now - t0) / dur); c.textContent = fmt(Math.round(to * ease(k))); if (k < 1) raf.push(requestAnimationFrame(tick)); })(t0);
+        }, delay));
+      });
+    }
+    if (still || !canIO) { g.classList.add('is-on'); setFinal(); return; }
+    counts.forEach(function (c) { c.textContent = '0'; });
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { io.disconnect(); play(); } }); }, { threshold: 0.28 });
+    io.observe(g);
+    var rp = $('[data-grow-replay]', g); if (rp) rp.addEventListener('click', play);
+  });
+
   /* ---------- lightbox ---------- */
   var lb = $('.cs-lb');
   if (lb) {
