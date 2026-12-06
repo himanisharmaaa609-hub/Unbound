@@ -253,6 +253,8 @@ export function renderSitemap() {
   const urls = [
     { loc: `${ORIGIN}/`, pri: '1.0' },
     { loc: `${ORIGIN}/contact/`, pri: '0.6' },
+    { loc: `${ORIGIN}/case-studies/`, pri: '0.8' },
+    { loc: `${ORIGIN}/case-studies/bootcampguide/`, pri: '0.8', mod: '2026-12-06' },
     ...(list.length ? [{ loc: `${ORIGIN}/blog/`, pri: '0.8', mod: list[0].date }] : []),
     ...list.map((p) => ({ loc: `${ORIGIN}/blog/${p.slug}/`, pri: '0.7', mod: p.updated || p.date })),
   ];

@@ -2,6 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://weunbound.com/</loc><priority>1.0</priority></url>
   <url><loc>https://weunbound.com/contact/</loc><priority>0.6</priority></url>
+  <url><loc>https://weunbound.com/case-studies/</loc><priority>0.8</priority></url>
+  <url><loc>https://weunbound.com/case-studies/bootcampguide/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
   <url><loc>https://weunbound.com/blog/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
   <url><loc>https://weunbound.com/blog/best-free-social-media-scheduling-tools/</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
   <url><loc>https://weunbound.com/blog/best-social-media-scheduling-tools/</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>

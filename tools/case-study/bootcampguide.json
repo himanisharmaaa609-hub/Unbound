@@ -1,0 +1,1152 @@
+{
+ "source": {
+  "name": "Google Search Console",
+  "filters": "Web search, last 3 months",
+  "from": "2026-09-05",
+  "to": "2026-12-04",
+  "exported": "2026-12-05",
+  "property": "www.bootcampguide.com"
+ },
+ "engagementStart": "2026-10-01",
+ "totals": {
+  "label": "Whole period",
+  "from": "2026-09-05",
+  "to": "2026-12-04",
+  "days": 91,
+  "clicks": 1073,
+  "impressions": 317196,
+  "ctr": 0.34,
+  "position": 23.8,
+  "zeroClickDays": 25
+ },
+ "daily": [
+  {
+   "d": "2026-09-05",
+   "c": 0,
+   "i": 1,
+   "p": 9
+  },
+  {
+   "d": "2026-09-06",
+   "c": 0,
+   "i": 0,
+   "p": null
+  },
+  {
+   "d": "2026-09-07",
+   "c": 0,
+   "i": 0,
+   "p": null
+  },
+  {
+   "d": "2026-09-08",
+   "c": 0,
+   "i": 0,
+   "p": null
+  },
+  {
+   "d": "2026-09-09",
+   "c": 0,
+   "i": 0,
+   "p": null
+  },
+  {
+   "d": "2026-09-10",
+   "c": 0,
+   "i": 0,
+   "p": null
+  },
+  {
+   "d": "2026-09-11",
+   "c": 0,
+   "i": 0,
+   "p": null
+  },
+  {
+   "d": "2026-09-12",
+   "c": 0,
+   "i": 0,
+   "p": null
+  },
+  {
+   "d": "2026-09-13",
+   "c": 1,
+   "i": 1,
+   "p": 1
+  },
+  {
+   "d": "2026-09-14",
+   "c": 0,
+   "i": 0,
+   "p": null
+  },
+  {
+   "d": "2026-09-15",
+   "c": 0,
+   "i": 0,
+   "p": null
+  },
+  {
+   "d": "2026-09-16",
+   "c": 0,
+   "i": 0,
+   "p": null
+  },
+  {
+   "d": "2026-09-17",
+   "c": 0,
+   "i": 0,
+   "p": null
+  },
+  {
+   "d": "2026-09-18",
+   "c": 1,
+   "i": 2,
+   "p": 1.5
+  },
+  {
+   "d": "2026-09-19",
+   "c": 0,
+   "i": 3,
+   "p": 7
+  },
+  {
+   "d": "2026-09-20",
+   "c": 1,
+   "i": 12,
+   "p": 6.9
+  },
+  {
+   "d": "2026-09-21",
+   "c": 0,
+   "i": 21,
+   "p": 32.3
+  },
+  {
+   "d": "2026-09-22",
+   "c": 4,
+   "i": 79,
+   "p": 61.2
+  },
+  {
+   "d": "2026-09-23",
+   "c": 2,
+   "i": 135,
+   "p": 62.3
+  },
+  {
+   "d": "2026-09-24",
+   "c": 1,
+   "i": 173,
+   "p": 70.5
+  },
+  {
+   "d": "2026-09-25",
+   "c": 0,
+   "i": 304,
+   "p": 76
+  },
+  {
+   "d": "2026-09-26",
+   "c": 0,
+   "i": 116,
+   "p": 69.4
+  },
+  {
+   "d": "2026-09-27",
+   "c": 0,
+   "i": 89,
+   "p": 68.3
+  },
+  {
+   "d": "2026-09-28",
+   "c": 1,
+   "i": 260,
+   "p": 73.2
+  },
+  {
+   "d": "2026-09-29",
+   "c": 0,
+   "i": 252,
+   "p": 73.6
+  },
+  {
+   "d": "2026-09-30",
+   "c": 1,
+   "i": 115,
+   "p": 68.3
+  },
+  {
+   "d": "2026-10-01",
+   "c": 1,
+   "i": 259,
+   "p": 71.8
+  },
+  {
+   "d": "2026-10-02",
+   "c": 1,
+   "i": 398,
+   "p": 75.8
+  },
+  {
+   "d": "2026-10-03",
+   "c": 2,
+   "i": 205,
+   "p": 69.6
+  },
+  {
+   "d": "2026-10-04",
+   "c": 0,
+   "i": 309,
+   "p": 68.7
+  },
+  {
+   "d": "2026-10-05",
+   "c": 0,
+   "i": 458,
+   "p": 66.4
+  },
+  {
+   "d": "2026-10-06",
+   "c": 0,
+   "i": 388,
+   "p": 57.9
+  },
+  {
+   "d": "2026-10-07",
+   "c": 0,
+   "i": 250,
+   "p": 46
+  },
+  {
+   "d": "2026-10-08",
+   "c": 1,
+   "i": 354,
+   "p": 47.9
+  },
+  {
+   "d": "2026-10-09",
+   "c": 0,
+   "i": 443,
+   "p": 58
+  },
+  {
+   "d": "2026-10-10",
+   "c": 3,
+   "i": 185,
+   "p": 42.4
+  },
+  {
+   "d": "2026-10-11",
+   "c": 4,
+   "i": 203,
+   "p": 39.1
+  },
+  {
+   "d": "2026-10-12",
+   "c": 5,
+   "i": 408,
+   "p": 49.6
+  },
+  {
+   "d": "2026-10-13",
+   "c": 1,
+   "i": 441,
+   "p": 48
+  },
+  {
+   "d": "2026-10-14",
+   "c": 0,
+   "i": 402,
+   "p": 50.2
+  },
+  {
+   "d": "2026-10-15",
+   "c": 0,
+   "i": 636,
+   "p": 55.9
+  },
+  {
+   "d": "2026-10-16",
+   "c": 6,
+   "i": 620,
+   "p": 55.2
+  },
+  {
+   "d": "2026-10-17",
+   "c": 3,
+   "i": 653,
+   "p": 52.8
+  },
+  {
+   "d": "2026-10-18",
+   "c": 4,
+   "i": 544,
+   "p": 48.4
+  },
+  {
+   "d": "2026-10-19",
+   "c": 4,
+   "i": 667,
+   "p": 53.7
+  },
+  {
+   "d": "2026-10-20",
+   "c": 2,
+   "i": 581,
+   "p": 45.8
+  },
+  {
+   "d": "2026-10-21",
+   "c": 3,
+   "i": 645,
+   "p": 43.2
+  },
+  {
+   "d": "2026-10-22",
+   "c": 5,
+   "i": 839,
+   "p": 43
+  },
+  {
+   "d": "2026-10-23",
+   "c": 8,
+   "i": 1022,
+   "p": 46.5
+  },
+  {
+   "d": "2026-10-24",
+   "c": 4,
+   "i": 736,
+   "p": 34.9
+  },
+  {
+   "d": "2026-10-25",
+   "c": 6,
+   "i": 1071,
+   "p": 40.1
+  },
+  {
+   "d": "2026-10-26",
+   "c": 6,
+   "i": 1270,
+   "p": 37.4
+  },
+  {
+   "d": "2026-10-27",
+   "c": 5,
+   "i": 1296,
+   "p": 37.3
+  },
+  {
+   "d": "2026-10-28",
+   "c": 8,
+   "i": 1458,
+   "p": 30.7
+  },
+  {
+   "d": "2026-10-29",
+   "c": 7,
+   "i": 2015,
+   "p": 28.6
+  },
+  {
+   "d": "2026-10-30",
+   "c": 14,
+   "i": 3268,
+   "p": 36
+  },
+  {
+   "d": "2026-10-31",
+   "c": 7,
+   "i": 2276,
+   "p": 30.4
+  },
+  {
+   "d": "2026-11-01",
+   "c": 9,
+   "i": 3077,
+   "p": 42.1
+  },
+  {
+   "d": "2026-11-02",
+   "c": 13,
+   "i": 2882,
+   "p": 31.6
+  },
+  {
+   "d": "2026-11-03",
+   "c": 12,
+   "i": 4127,
+   "p": 36.5
+  },
+  {
+   "d": "2026-11-04",
+   "c": 14,
+   "i": 4029,
+   "p": 32.5
+  },
+  {
+   "d": "2026-11-05",
+   "c": 18,
+   "i": 3337,
+   "p": 27.1
+  },
+  {
+   "d": "2026-11-06",
+   "c": 7,
+   "i": 4664,
+   "p": 39.3
+  },
+  {
+   "d": "2026-11-07",
+   "c": 5,
+   "i": 3614,
+   "p": 35.7
+  },
+  {
+   "d": "2026-11-08",
+   "c": 3,
+   "i": 3797,
+   "p": 40.6
+  },
+  {
+   "d": "2026-11-09",
+   "c": 18,
+   "i": 4873,
+   "p": 33.6
+  },
+  {
+   "d": "2026-11-10",
+   "c": 10,
+   "i": 4696,
+   "p": 32.4
+  },
+  {
+   "d": "2026-11-11",
+   "c": 24,
+   "i": 5577,
+   "p": 34.2
+  },
+  {
+   "d": "2026-11-12",
+   "c": 21,
+   "i": 5603,
+   "p": 30.8
+  },
+  {
+   "d": "2026-11-13",
+   "c": 20,
+   "i": 7101,
+   "p": 30.2
+  },
+  {
+   "d": "2026-11-14",
+   "c": 17,
+   "i": 6661,
+   "p": 22.9
+  },
+  {
+   "d": "2026-11-15",
+   "c": 22,
+   "i": 7696,
+   "p": 25.7
+  },
+  {
+   "d": "2026-11-16",
+   "c": 15,
+   "i": 9051,
+   "p": 25.4
+  },
+  {
+   "d": "2026-11-17",
+   "c": 32,
+   "i": 9450,
+   "p": 20.2
+  },
+  {
+   "d": "2026-11-18",
+   "c": 26,
+   "i": 9002,
+   "p": 16
+  },
+  {
+   "d": "2026-11-19",
+   "c": 21,
+   "i": 9004,
+   "p": 19.2
+  },
+  {
+   "d": "2026-11-20",
+   "c": 34,
+   "i": 9525,
+   "p": 21.4
+  },
+  {
+   "d": "2026-11-21",
+   "c": 27,
+   "i": 7893,
+   "p": 18
+  },
+  {
+   "d": "2026-11-22",
+   "c": 29,
+   "i": 8743,
+   "p": 20.6
+  },
+  {
+   "d": "2026-11-23",
+   "c": 30,
+   "i": 11451,
+   "p": 20.8
+  },
+  {
+   "d": "2026-11-24",
+   "c": 48,
+   "i": 11595,
+   "p": 18.6
+  },
+  {
+   "d": "2026-11-25",
+   "c": 40,
+   "i": 11013,
+   "p": 16.9
+  },
+  {
+   "d": "2026-11-26",
+   "c": 54,
+   "i": 11746,
+   "p": 17.8
+  },
+  {
+   "d": "2026-11-27",
+   "c": 31,
+   "i": 12210,
+   "p": 19.5
+  },
+  {
+   "d": "2026-11-28",
+   "c": 41,
+   "i": 11367,
+   "p": 16.2
+  },
+  {
+   "d": "2026-11-29",
+   "c": 41,
+   "i": 12739,
+   "p": 19.2
+  },
+  {
+   "d": "2026-11-30",
+   "c": 52,
+   "i": 16421,
+   "p": 20
+  },
+  {
+   "d": "2026-12-01",
+   "c": 62,
+   "i": 15473,
+   "p": 16.7
+  },
+  {
+   "d": "2026-12-02",
+   "c": 61,
+   "i": 14139,
+   "p": 15.5
+  },
+  {
+   "d": "2026-12-03",
+   "c": 49,
+   "i": 14005,
+   "p": 16.1
+  },
+  {
+   "d": "2026-12-04",
+   "c": 45,
+   "i": 14772,
+   "p": 20.6
+  }
+ ],
+ "weeks": [
+  {
+   "label": "W1",
+   "from": "2026-09-05",
+   "to": "2026-09-11",
+   "days": 7,
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9,
+   "zeroClickDays": 7
+  },
+  {
+   "label": "W2",
+   "from": "2026-09-12",
+   "to": "2026-09-18",
+   "days": 7,
+   "clicks": 2,
+   "impressions": 3,
+   "ctr": 66.67,
+   "position": 1.3,
+   "zeroClickDays": 5
+  },
+  {
+   "label": "W3",
+   "from": "2026-09-19",
+   "to": "2026-09-25",
+   "days": 7,
+   "clicks": 8,
+   "impressions": 727,
+   "ctr": 1.1,
+   "position": 67.9,
+   "zeroClickDays": 3
+  },
+  {
+   "label": "W4",
+   "from": "2026-09-26",
+   "to": "2026-10-02",
+   "days": 7,
+   "clicks": 4,
+   "impressions": 1489,
+   "ctr": 0.27,
+   "position": 72.8,
+   "zeroClickDays": 3
+  },
+  {
+   "label": "W5",
+   "from": "2026-10-03",
+   "to": "2026-10-09",
+   "days": 7,
+   "clicks": 3,
+   "impressions": 2407,
+   "ctr": 0.12,
+   "position": 59.2,
+   "zeroClickDays": 5
+  },
+  {
+   "label": "W6",
+   "from": "2026-10-10",
+   "to": "2026-10-16",
+   "days": 7,
+   "clicks": 19,
+   "impressions": 2895,
+   "ctr": 0.66,
+   "position": 50.8,
+   "zeroClickDays": 2
+  },
+  {
+   "label": "W7",
+   "from": "2026-10-17",
+   "to": "2026-10-23",
+   "days": 7,
+   "clicks": 29,
+   "impressions": 4951,
+   "ctr": 0.59,
+   "position": 47.4,
+   "zeroClickDays": 0
+  },
+  {
+   "label": "W8",
+   "from": "2026-10-24",
+   "to": "2026-10-30",
+   "days": 7,
+   "clicks": 50,
+   "impressions": 11114,
+   "ctr": 0.45,
+   "position": 34.6,
+   "zeroClickDays": 0
+  },
+  {
+   "label": "W9",
+   "from": "2026-10-31",
+   "to": "2026-11-06",
+   "days": 7,
+   "clicks": 80,
+   "impressions": 24392,
+   "ctr": 0.33,
+   "position": 34.6,
+   "zeroClickDays": 0
+  },
+  {
+   "label": "W10",
+   "from": "2026-11-07",
+   "to": "2026-11-13",
+   "days": 7,
+   "clicks": 101,
+   "impressions": 35261,
+   "ctr": 0.29,
+   "position": 33.4,
+   "zeroClickDays": 0
+  },
+  {
+   "label": "W11",
+   "from": "2026-11-14",
+   "to": "2026-11-20",
+   "days": 7,
+   "clicks": 167,
+   "impressions": 60389,
+   "ctr": 0.28,
+   "position": 21.4,
+   "zeroClickDays": 0
+  },
+  {
+   "label": "W12",
+   "from": "2026-11-21",
+   "to": "2026-11-27",
+   "days": 7,
+   "clicks": 259,
+   "impressions": 74651,
+   "ctr": 0.35,
+   "position": 18.9,
+   "zeroClickDays": 0
+  },
+  {
+   "label": "W13",
+   "from": "2026-11-28",
+   "to": "2026-12-04",
+   "days": 7,
+   "clicks": 351,
+   "impressions": 98916,
+   "ctr": 0.35,
+   "position": 17.8,
+   "zeroClickDays": 0
+  }
+ ],
+ "months": [
+  {
+   "label": "September",
+   "from": "2026-09-05",
+   "to": "2026-09-30",
+   "days": 26,
+   "clicks": 12,
+   "impressions": 1563,
+   "ctr": 0.77,
+   "position": 69.7,
+   "zeroClickDays": 18
+  },
+  {
+   "label": "October",
+   "from": "2026-10-01",
+   "to": "2026-10-31",
+   "days": 31,
+   "clicks": 110,
+   "impressions": 24300,
+   "ctr": 0.45,
+   "position": 42.3,
+   "zeroClickDays": 7
+  },
+  {
+   "label": "November",
+   "from": "2026-11-01",
+   "to": "2026-11-30",
+   "days": 30,
+   "clicks": 734,
+   "impressions": 232944,
+   "ctr": 0.32,
+   "position": 23.2,
+   "zeroClickDays": 0
+  },
+  {
+   "label": "December",
+   "from": "2026-12-01",
+   "to": "2026-12-04",
+   "days": 4,
+   "clicks": 217,
+   "impressions": 58389,
+   "ctr": 0.37,
+   "position": 17.3,
+   "zeroClickDays": 0
+  }
+ ],
+ "windows": {
+  "baseline": {
+   "label": "Baseline: 5 Sep – 4 Oct",
+   "from": "2026-09-05",
+   "to": "2026-10-04",
+   "days": 30,
+   "clicks": 16,
+   "impressions": 2734,
+   "ctr": 0.59,
+   "position": 70.7,
+   "zeroClickDays": 19
+  },
+  "middle": {
+   "label": "5 Oct – 3 Nov",
+   "from": "2026-10-05",
+   "to": "2026-11-03",
+   "days": 30,
+   "clicks": 140,
+   "impressions": 33215,
+   "ctr": 0.42,
+   "position": 39.6,
+   "zeroClickDays": 6
+  },
+  "latest": {
+   "label": "Latest: 5 Nov – 4 Dec",
+   "from": "2026-11-05",
+   "to": "2026-12-04",
+   "days": 30,
+   "clicks": 903,
+   "impressions": 277218,
+   "ctr": 0.33,
+   "position": 21.3,
+   "zeroClickDays": 0
+  }
+ },
+ "bestDays": {
+  "clicks": {
+   "d": "2026-12-01",
+   "c": 62,
+   "i": 15473,
+   "p": 16.7
+  },
+  "impressions": {
+   "d": "2026-11-30",
+   "c": 52,
+   "i": 16421,
+   "p": 20
+  }
+ },
+ "pages": {
+  "exportRows": 1000,
+  "withClicks": 237,
+  "with100Impressions": 408,
+  "top10With100Impressions": 100,
+  "bySection": {
+   "blog": {
+    "pages": 125,
+    "clicks": 650,
+    "impressions": 135568
+   },
+   "institute": {
+    "pages": 38,
+    "clicks": 168,
+    "impressions": 62095
+   },
+   "coding-bootcamps": {
+    "pages": 1,
+    "clicks": 18,
+    "impressions": 6994
+   },
+   "home": {
+    "pages": 2,
+    "clicks": 10,
+    "impressions": 748
+   },
+   "courses": {
+    "pages": 823,
+    "clicks": 228,
+    "impressions": 150925
+   },
+   "mentors": {
+    "pages": 3,
+    "clicks": 5,
+    "impressions": 618
+   },
+   "authors": {
+    "pages": 3,
+    "clicks": 4,
+    "impressions": 72
+   },
+   "about": {
+    "pages": 1,
+    "clicks": 1,
+    "impressions": 637
+   },
+   "institutes": {
+    "pages": 1,
+    "clicks": 1,
+    "impressions": 270
+   },
+   "for-institutes": {
+    "pages": 1,
+    "clicks": 0,
+    "impressions": 378
+   },
+   "faq": {
+    "pages": 1,
+    "clicks": 0,
+    "impressions": 60
+   },
+   "contact": {
+    "pages": 1,
+    "clicks": 0,
+    "impressions": 41
+   }
+  },
+  "top": [
+   {
+    "url": "https://www.bootcampguide.com/blog/scaler-forward-deployed-engineer-course-review",
+    "path": "/blog/scaler-forward-deployed-engineer-course-review",
+    "clicks": 108,
+    "impressions": 8481,
+    "position": 5.66
+   },
+   {
+    "url": "https://www.bootcampguide.com/blog/cs-course-fees",
+    "path": "/blog/cs-course-fees",
+    "clicks": 67,
+    "impressions": 10105,
+    "position": 6.75
+   },
+   {
+    "url": "https://www.bootcampguide.com/blog/ai-course-fees-india",
+    "path": "/blog/ai-course-fees-india",
+    "clicks": 42,
+    "impressions": 7221,
+    "position": 9.06
+   },
+   {
+    "url": "https://www.bootcampguide.com/blog/cs-salary-in-india",
+    "path": "/blog/cs-salary-in-india",
+    "clicks": 35,
+    "impressions": 7500,
+    "position": 6.29
+   },
+   {
+    "url": "https://www.bootcampguide.com/blog/scaler-academy-fees",
+    "path": "/blog/scaler-academy-fees",
+    "clicks": 34,
+    "impressions": 4826,
+    "position": 7.22
+   },
+   {
+    "url": "https://www.bootcampguide.com/blog/data-analyst-course-fees-india",
+    "path": "/blog/data-analyst-course-fees-india",
+    "clicks": 33,
+    "impressions": 9812,
+    "position": 10.89
+   },
+   {
+    "url": "https://www.bootcampguide.com/blog/top-ai-courses-india",
+    "path": "/blog/top-ai-courses-india",
+    "clicks": 27,
+    "impressions": 6225,
+    "position": 37.47
+   },
+   {
+    "url": "https://www.bootcampguide.com/blog/best-ca-coaching-india",
+    "path": "/blog/best-ca-coaching-india",
+    "clicks": 27,
+    "impressions": 4134,
+    "position": 8.63
+   },
+   {
+    "url": "https://www.bootcampguide.com/blog/best-cfa-coaching-india",
+    "path": "/blog/best-cfa-coaching-india",
+    "clicks": 23,
+    "impressions": 3486,
+    "position": 23.74
+   },
+   {
+    "url": "https://www.bootcampguide.com/institute/pw-skills",
+    "path": "/institute/pw-skills",
+    "clicks": 22,
+    "impressions": 5677,
+    "position": 8.88
+   }
+  ]
+ },
+ "sitemap": {
+  "total": 1321,
+  "sections": {
+   "home": 1,
+   "about": 1,
+   "contact": 1,
+   "blog": 44,
+   "institutes": 1,
+   "coding-bootcamps": 1,
+   "for-institutes": 1,
+   "faq": 1,
+   "privacy": 1,
+   "terms": 1,
+   "authors": 3,
+   "mentors": 3,
+   "institute": 47,
+   "courses": 1215
+  },
+  "checked": "2026-12-06"
+ },
+ "blog": {
+  "listed": 43,
+  "sinceOct1": 41,
+  "byMonth": {
+   "2026-09": 2,
+   "2026-10": 20,
+   "2026-11": 21
+  },
+  "first": "2026-09-18",
+  "last": "2026-11-30",
+  "titles": [
+   "CA Final Syllabus 2027: Subjects, SPOM, Weightage",
+   "CA Inter Syllabus 2027: Subjects, Groups, Weightage",
+   "CA Foundation Syllabus 2027: Subjects, Marks, Books",
+   "Tally Course Fees 2027: Duration, Syllabus, GST",
+   "CFA Level 1 Syllabus 2027: Topics, Weights, PDF",
+   "AI Engineer Salary in India 2027: Fresher, Per Month",
+   "Cyber Security Salary in India 2027: Per Month, Role",
+   "Data Science Course Syllabus: What 16 Courses Teach",
+   "CS Salary in India 2027: Fresher, Per Month, PSU",
+   "ACCA Salary in India 2027: Fresher, Per Month, Big 4",
+   "CS Course Fees 2027: CSEET, Executive, Professional",
+   "CFA Salary in India 2027: Level 1, Fresher, Per Month",
+   "CA Salary in India 2027: Fresher, Per Month, Big 4",
+   "CMA Course Fees 2027: CMA India and US CMA in Rupees",
+   "Best CA Coaching in India 2027: Institutes Compared",
+   "Best ACCA Coaching in India 2027: Institutes Compared",
+   "Best CFA Coaching in India 2027: 9 Institutes Compared",
+   "CFA Course Fees in India 2027: Level 1, 2, 3 in Rupees",
+   "CA Course Fees 2027: Registration, Exam, Total Cost",
+   "ACCA Course Fees in India 2026: Exam, Coaching, Total",
+   "Data Analyst Course Syllabus: What 14 Courses Teach",
+   "AI Course Fees in India (2026): Free to IIT, Compared",
+   "Data Analyst Salary in India 2026: Fresher, Per Month",
+   "Cyber Security Course Syllabus: What 12 Courses Teach",
+   "SOC Analyst Salary in India (2026): Fresher to L3",
+   "Data Analyst Course Fees in India (2026): Free to IIM",
+   "Cyber Security Course Fees in India 2026: Free to IIT",
+   "Is a Coding Bootcamp Worth It in India in 2026?",
+   "Coding Bootcamp vs Degree in India: Which to Choose?",
+   "Coding Ninjas Job Bootcamp: Fees and Review (2026)",
+   "Digital Marketing Course Fees India 2026: Free to IIM",
+   "Masai School Review 2026: Fees and Pay After Placement",
+   "Top AI Courses in India 2026: Fees and What They Teach",
+   "Top 10 Data Science Institutes in India (2026)",
+   "Scaler Academy Fees 2026: EMI, Refund, Worth It?",
+   "The Bootcamp Guide: 9 Steps to Choosing One in India",
+   "Scaler Forward Deployed Engineer Course Review (2026)",
+   "upGrad vs Great Learning vs AlmaBetter vs AccioJob",
+   "What Is a Bootcamp? Definition, Duration and Use Cases",
+   "What coding bootcamps in India actually cost in 2026",
+   "Masai School vs AccioJob: Which Fits You in 2026?",
+   "Pay After Placement Bootcamps in India: What You Pay",
+   "Scaler Academy vs Masai School: Which Fits in 2026?"
+  ]
+ },
+ "countries": {
+  "withImpressions": 188,
+  "withClicks": 38,
+  "top": [
+   {
+    "country": "India",
+    "clicks": 947,
+    "impressions": 281947,
+    "position": 24.71
+   },
+   {
+    "country": "United States",
+    "clicks": 24,
+    "impressions": 10481,
+    "position": 22.54
+   },
+   {
+    "country": "Canada",
+    "clicks": 16,
+    "impressions": 864,
+    "position": 16.09
+   },
+   {
+    "country": "United Arab Emirates",
+    "clicks": 12,
+    "impressions": 1125,
+    "position": 13.58
+   },
+   {
+    "country": "United Kingdom",
+    "clicks": 10,
+    "impressions": 2782,
+    "position": 9.6
+   },
+   {
+    "country": "Nepal",
+    "clicks": 6,
+    "impressions": 502,
+    "position": 9.33
+   }
+  ]
+ },
+ "devices": [
+  {
+   "device": "Mobile",
+   "clicks": 686,
+   "impressions": 150015,
+   "position": 13.7
+  },
+  {
+   "device": "Desktop",
+   "clicks": 373,
+   "impressions": 163736,
+   "position": 32.95
+  },
+  {
+   "device": "Tablet",
+   "clicks": 14,
+   "impressions": 3445,
+   "position": 29.77
+  }
+ ],
+ "ai": {
+  "tool": "Fourward AI visibility check",
+  "checkedAt": "2026-12-06",
+  "score": 65,
+  "grade": "Fair",
+  "categories": {
+   "crawl": [
+    25,
+    25
+   ],
+   "page": [
+    19,
+    20
+   ],
+   "schema": [
+    7,
+    10
+   ],
+   "entity": [
+    2,
+    23
+   ],
+   "content": [
+    10,
+    18
+   ]
+  },
+  "facts": [
+   "ChatGPT search can read you",
+   "Perplexity can read you",
+   "Gemini can use you",
+   "Claude search can read you",
+   "1,321 URLs in sitemap",
+   "llms.txt found (1,154 links)",
+   "Server answers in 82 ms",
+   "970 words readable without JavaScript",
+   "7 comparison or best-of pages",
+   "Sitemap dates its pages (lastmod)"
+  ]
+ },
+ "schema": [
+  "Course",
+  "CourseInstance",
+  "EducationalOrganization",
+  "FAQPage (Answer)",
+  "BreadcrumbList",
+  "CollectionPage",
+  "ItemList"
+ ],
+ "leads": {
+  "reportedPerDay": [
+   6,
+   7
+  ],
+  "note": "Reported by the BootcampGuide team, December 2026",
+  "perWeek": [
+   42,
+   49
+  ],
+  "perMonth": [
+   180,
+   210
+  ]
+ }
+}
