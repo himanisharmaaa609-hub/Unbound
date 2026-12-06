@@ -1,5 +1,6 @@
-/* UNBOUND case studies: count-ups, chart draw-on, heatmap, crosshair tooltip, marquee, tilt.
-   Everything degrades: without this file the page is complete and static. */
+/* UNBOUND case studies v2: hero word reveal + odometer, evidence stack, chapter rail,
+   interactive timeline (drag / autoplay, synced calendar + readout), count-ups,
+   lightbox, drag gallery, marquee. Without this file the page is complete and static. */
 (function () {
   'use strict';
   var html = document.documentElement;
@@ -9,107 +10,174 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var ease = function (t) { return 1 - Math.pow(1 - t, 3); };
-  var fmt = function (n, dec) { return n.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec }); };
+  var fmt = function (n, dec) { return Number(n).toLocaleString('en-US', { minimumFractionDigits: dec || 0, maximumFractionDigits: dec || 0 }); };
+  var canIO = 'IntersectionObserver' in window;
 
   /* ---------- count-ups ---------- */
   function countUp(el) {
-    var to = parseFloat(el.getAttribute('data-cs-count'));
-    var dec = +(el.getAttribute('data-cs-dec') || 0);
-    var dur = +(el.getAttribute('data-cs-dur') || 1800);
-    var prefix = el.getAttribute('data-cs-prefix') || '';
-    var suffix = el.getAttribute('data-cs-suffix') || '';
+    var to = parseFloat(el.getAttribute('data-cs-count')), from = parseFloat(el.getAttribute('data-cs-from') || 0);
+    var dec = +(el.getAttribute('data-cs-dec') || 0), dur = +(el.getAttribute('data-cs-dur') || 1800);
+    var prefix = el.getAttribute('data-cs-prefix') || '', suffix = el.getAttribute('data-cs-suffix') || '';
     if (still || isNaN(to)) { el.textContent = prefix + fmt(to, dec) + suffix; return; }
     var t0 = null;
-    function step(ts) {
+    (function step(ts) {
       if (t0 === null) t0 = ts;
       var p = Math.min(1, (ts - t0) / dur);
-      el.textContent = prefix + fmt(to * ease(p), dec) + suffix;
+      el.textContent = prefix + fmt(from + (to - from) * ease(p), dec) + suffix;
       if (p < 1) requestAnimationFrame(step); else el.textContent = prefix + fmt(to, dec) + suffix;
-    }
-    requestAnimationFrame(step);
+    })(performance.now());
   }
 
-  /* ---------- line lengths for draw-on ---------- */
-  $$('.cs-chart .ln').forEach(function (p) {
-    try { var len = Math.ceil(p.getTotalLength()); p.style.setProperty('--len', len); } catch (e) {}
-  });
-
-  /* ---------- reveal everything that needs an is-in ---------- */
-  var watch = $$('.cs-chart, .cs-heat, .cs-table, .cs-reach, .cs-anim');
-  var counters = $$('[data-cs-count]');
-  if (still || !('IntersectionObserver' in window)) {
-    watch.forEach(function (el) { el.classList.add('is-in'); });
-    counters.forEach(countUp);
-  } else {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (!en.isIntersecting) return;
-        en.target.classList.add('is-in');
-        io.unobserve(en.target);
+  /* ---------- hero: split words, reveal, odometer ---------- */
+  var hero = $('.cs-hero');
+  if (hero) {
+    $$('.cs-h1 [data-split]', hero).forEach(function (node) {
+      var words = node.textContent.trim().split(/\s+/);
+      node.textContent = '';
+      words.forEach(function (w, i) {
+        var m = document.createElement('span'); m.className = 'w';
+        var s = document.createElement('span'); s.textContent = w; s.style.setProperty('--i', i);
+        m.appendChild(s); node.appendChild(m); node.appendChild(document.createTextNode(' '));
       });
-    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.15 });
-    watch.forEach(function (el) { io.observe(el); });
-    var co = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (!en.isIntersecting) return;
-        countUp(en.target);
-        co.unobserve(en.target);
-      });
-    }, { threshold: 0.6 });
-    counters.forEach(function (el) { co.observe(el); });
-  }
-
-  /* ---------- crosshair tooltip on series charts ---------- */
-  $$('.cs-chart[data-series]').forEach(function (box) {
-    var data;
-    try { data = JSON.parse(box.getAttribute('data-series')); } catch (e) { return; }
-    var svg = $('svg', box); if (!svg) return;
-    var vb = svg.viewBox.baseVal;
-    var hit = document.createElement('div'); hit.className = 'cs-hit';
-    var cross = document.createElement('div'); cross.className = 'cs-cross';
-    var tip = document.createElement('div'); tip.className = 'cs-tip';
-    box.appendChild(cross); box.appendChild(tip); box.appendChild(hit);
-    var xs = data.x, n = xs.length;
-    function move(ev) {
-      var r = svg.getBoundingClientRect();
-      var sx = (ev.clientX - r.left) / r.width * vb.width;
-      var best = 0, bd = 1e9;
-      for (var i = 0; i < n; i++) { var d = Math.abs(xs[i] - sx); if (d < bd) { bd = d; best = i; } }
-      var px = r.left - box.getBoundingClientRect().left + xs[best] / vb.width * r.width;
-      cross.style.left = px + 'px'; cross.style.top = (r.top - box.getBoundingClientRect().top) + 'px'; cross.style.height = r.height + 'px';
-      tip.style.left = px + 'px';
-      tip.style.top = (r.top - box.getBoundingClientRect().top + r.height * 0.42) + 'px';
-      var rows = data.rows.map(function (row) {
-        return '<div><i class="d' + (row.v ? ' v' : '') + '"></i>' + row.label + ' <b>' + fmt(row.values[best], row.dec || 0) + (row.suffix || '') + '</b></div>';
-      }).join('');
-      tip.innerHTML = '<small>' + data.labels[best] + '</small>' + rows;
-      cross.style.opacity = 1; tip.style.opacity = 1;
-      var tr = tip.getBoundingClientRect(), br = box.getBoundingClientRect();
-      if (tr.left < br.left + 8) tip.style.transform = 'translate(-8%,calc(-100% - 14px))';
-      else if (tr.right > br.right - 8) tip.style.transform = 'translate(-92%,calc(-100% - 14px))';
-      else tip.style.transform = '';
-    }
-    hit.addEventListener('pointermove', move);
-    hit.addEventListener('pointerleave', function () { cross.style.opacity = 0; tip.style.opacity = 0; });
-  });
-
-  /* ---------- marquee: duplicate the track once for a seamless loop ---------- */
-  $$('.cs-mq-track').forEach(function (t) {
-    t.innerHTML += t.innerHTML;
-    var w = t.scrollWidth / 2;
-    t.style.setProperty('--dur', Math.max(40, Math.round(w / 38)) + 's');
-  });
-
-  /* ---------- gentle tilt on screenshots (fine pointers only) ---------- */
-  if (!still && window.matchMedia && window.matchMedia('(pointer:fine)').matches) {
-    $$('.cs-shot').forEach(function (card) {
-      card.addEventListener('pointermove', function (ev) {
-        var r = card.getBoundingClientRect();
-        var x = (ev.clientX - r.left) / r.width - 0.5, y = (ev.clientY - r.top) / r.height - 0.5;
-        card.style.transform = 'perspective(1200px) rotateX(' + (-y * 4).toFixed(2) + 'deg) rotateY(' + (x * 5).toFixed(2) + 'deg) translateY(-2px)';
-      });
-      card.addEventListener('pointerleave', function () { card.style.transform = ''; });
+    });
+    var odo = $('.cs-h1 .odo', hero);
+    requestAnimationFrame(function () {
+      hero.classList.add('is-in');
+      if (odo) setTimeout(function () { countUp(odo); }, still ? 0 : 500);
     });
   }
 
+  /* ---------- reveal + count-up observers ---------- */
+  var watch = $$('.cs-ledger, .cs-cal, .cs-table, .cs-kpis, .cs-anim');
+  var counters = $$('[data-cs-count]:not(.odo)');
+  if (still || !canIO) {
+    watch.forEach(function (el) { el.classList.add('is-in'); });
+    counters.forEach(countUp);
+  } else {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -10% 0px', threshold: 0.12 });
+    watch.forEach(function (el) { io.observe(el); });
+    var co = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { countUp(e.target); co.unobserve(e.target); } }); }, { threshold: 0.6 });
+    counters.forEach(function (el) { co.observe(el); });
+  }
+
+  /* ---------- chapter rail ---------- */
+  var rail = $('.cs-rail');
+  if (rail && canIO) {
+    var links = $$('a', rail), map = {};
+    links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+    var secs = Object.keys(map).map(function (id) { return document.getElementById(id); }).filter(Boolean);
+    var ro = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { links.forEach(function (a) { a.classList.remove('is-active'); }); map[e.target.id].classList.add('is-active'); } });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    secs.forEach(function (s) { ro.observe(s); });
+  }
+
+  /* ---------- interactive timeline ---------- */
+  var tl = $('.cs-tl');
+  var dataEl = $('#cs-data');
+  if (tl && dataEl) {
+    var D; try { D = JSON.parse(dataEl.textContent); } catch (e) { D = null; }
+    if (D) {
+      var days = D.daily, N = days.length, xs = D.x, startIdx = D.startIdx;
+      var posts = D.posts.slice().sort(function (a, b) { return a.d < b.d ? -1 : 1; });
+      var svg = $('svg', tl), ph = $('.ph', svg), phLine = $('line', ph), phDot = $('circle', ph), phBox = $('rect', ph), phTxt = $('text', ph), cover = $('.cover', svg);
+      var vb = svg.viewBox.baseVal;
+      var out = {
+        date: $('[data-tl=date]', tl), tag: $('[data-tl=tag]', tl), clicks: $('[data-tl=clicks]', tl), impr: $('[data-tl=impr]', tl),
+        avg: $('[data-tl=avg]', tl), cum: $('[data-tl=cum]', tl), posts: $('[data-tl=posts]', tl), latest: $('[data-tl=latest]', tl), latestDate: $('[data-tl=latestdate]', tl),
+      };
+      var cal = $('.cs-cal'), cells = cal ? $$('.cs-heat i[data-d]', cal) : [];
+      var cur = -1, playing = null;
+      function dayLabel(d) { var t = new Date(d + 'T00:00:00Z'); return t.getUTCDate() + ' ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][t.getUTCMonth()]; }
+      function setIdx(i, soft) {
+        i = Math.max(0, Math.min(N - 1, Math.round(i)));
+        if (i === cur) return; cur = i;
+        var d = days[i], x = xs[i];
+        phLine.setAttribute('x1', x); phLine.setAttribute('x2', x);
+        phDot.setAttribute('cx', x); phDot.setAttribute('cy', D.yc[i]);
+        var label = dayLabel(d.d), w = label.length * 7 + 18, bx = Math.min(vb.width - w - 2, Math.max(2, x - w / 2));
+        phBox.setAttribute('x', bx); phBox.setAttribute('width', w); phTxt.setAttribute('x', bx + 9); phTxt.textContent = label;
+        cover.setAttribute('x', x); cover.setAttribute('width', Math.max(0, vb.width - x));
+        var sum7 = 0, n7 = 0; for (var k = Math.max(0, i - 6); k <= i; k++) { sum7 += days[k].c; n7++; }
+        var cum = 0; for (var c = startIdx; c <= i; c++) cum += days[c].c;
+        var live = posts.filter(function (p) { return p.d <= d.d; });
+        out.date.textContent = label + ' 2026';
+        out.tag.textContent = i < startIdx ? 'Before UNBOUND' : 'Week ' + (Math.floor((i - startIdx) / 7) + 1) + ' with UNBOUND';
+        out.tag.classList.toggle('on', i >= startIdx);
+        out.clicks.textContent = fmt(d.c); out.clicks.classList.toggle('hot', d.c >= 30);
+        out.impr.textContent = fmt(d.i);
+        out.avg.textContent = fmt(sum7 / n7, 1);
+        out.cum.textContent = i < startIdx ? '0' : fmt(cum);
+        out.posts.textContent = fmt(live.length);
+        if (live.length) { out.latest.textContent = live[live.length - 1].t; out.latestDate.textContent = 'Latest article · ' + dayLabel(live[live.length - 1].d); }
+        else { out.latest.textContent = 'No articles yet.'; out.latestDate.textContent = 'Articles live'; }
+        cells.forEach(function (cell) { var cd = cell.getAttribute('data-d'); cell.classList.toggle('future', cd > d.d); cell.classList.toggle('now', cd === d.d); });
+      }
+      function idxFromEvent(ev) {
+        var r = svg.getBoundingClientRect();
+        var sx = (ev.clientX - r.left) / r.width * vb.width;
+        var best = 0, bd = 1e9;
+        for (var i = 0; i < N; i++) { var dd = Math.abs(xs[i] - sx); if (dd < bd) { bd = dd; best = i; } }
+        return best;
+      }
+      function stop() { if (playing) { cancelAnimationFrame(playing); playing = null; } }
+      function play(ms) {
+        stop(); var t0 = performance.now();
+        (function frame(ts) { var p = Math.min(1, (ts - t0) / ms); setIdx(ease(p) * (N - 1)); if (p < 1) playing = requestAnimationFrame(frame); else playing = null; })(t0);
+      }
+      var chart = $('.cs-tl-chart', tl), down = false;
+      chart.addEventListener('pointerdown', function (ev) { down = true; stop(); chart.setPointerCapture(ev.pointerId); setIdx(idxFromEvent(ev)); });
+      chart.addEventListener('pointermove', function (ev) { if (down || ev.pointerType === 'mouse') { if (down) setIdx(idxFromEvent(ev)); } });
+      chart.addEventListener('pointerup', function () { down = false; });
+      chart.addEventListener('pointercancel', function () { down = false; });
+      chart.setAttribute('tabindex', '0');
+      chart.addEventListener('keydown', function (ev) { if (ev.key === 'ArrowRight') { stop(); setIdx(cur + 1); ev.preventDefault(); } if (ev.key === 'ArrowLeft') { stop(); setIdx(cur - 1); ev.preventDefault(); } });
+      var replay = $('[data-tl=replay]', tl);
+      if (replay) replay.addEventListener('click', function () { setIdx(0); play(7000); });
+      setIdx(N - 1);
+      if (!still && canIO) {
+        var played = false;
+        new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting && !played) { played = true; setIdx(0); setTimeout(function () { play(7000); }, 350); } }); }, { threshold: 0.45 }).observe(tl);
+      }
+    }
+  }
+
+  /* ---------- lightbox ---------- */
+  var lb = $('.cs-lb');
+  if (lb) {
+    var lbImg = $('img', lb), lbTitle = $('.top b', lb), lbMeta = $('.top .mono', lb), lbCap = $('figcaption', lb);
+    function openLb(a) {
+      lbImg.src = a.getAttribute('data-full') || a.getAttribute('href'); lbImg.alt = a.getAttribute('data-alt') || '';
+      lbTitle.textContent = a.getAttribute('data-title') || ''; lbMeta.textContent = a.getAttribute('data-meta') || ''; lbCap.textContent = a.getAttribute('data-caption') || '';
+      lb.classList.add('open'); document.body.style.overflow = 'hidden'; $('button', lb).focus();
+    }
+    function closeLb() { lb.classList.remove('open'); document.body.style.overflow = ''; }
+    $$('[data-full]').forEach(function (a) { a.addEventListener('click', function (ev) { ev.preventDefault(); openLb(a); }); });
+    lb.addEventListener('click', function (ev) { if (ev.target === lb || ev.target.closest('button')) closeLb(); });
+    document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && lb.classList.contains('open')) closeLb(); });
+  }
+
+  /* ---------- drag gallery ---------- */
+  $$('.cs-gal').forEach(function (g) {
+    var isDown = false, sx = 0, sl = 0, moved = false;
+    g.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse') return; isDown = true; moved = false; sx = e.clientX; sl = g.scrollLeft; g.classList.add('dragging'); });
+    g.addEventListener('pointermove', function (e) { if (!isDown) return; var dx = e.clientX - sx; if (Math.abs(dx) > 4) moved = true; g.scrollLeft = sl - dx; });
+    ['pointerup', 'pointerleave', 'pointercancel'].forEach(function (t) { g.addEventListener(t, function () { isDown = false; g.classList.remove('dragging'); }); });
+    g.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); } }, true);
+  });
+
+  /* ---------- marquee ---------- */
+  $$('.cs-mq-track').forEach(function (t) { t.innerHTML += t.innerHTML; t.style.setProperty('--dur', Math.max(50, Math.round(t.scrollWidth / 2 / 34)) + 's'); });
+
+  /* ---------- evidence stack: pointer parallax (fine pointers) ---------- */
+  if (!still && window.matchMedia && window.matchMedia('(pointer:fine)').matches) {
+    $$('.cs-stack').forEach(function (st) {
+      st.addEventListener('pointermove', function (ev) {
+        var r = st.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width - 0.5, y = (ev.clientY - r.top) / r.height - 0.5;
+        $$('.cs-stack-card', st).forEach(function (c, i) { c.style.setProperty('--y', (y * 10 * (i + 1)).toFixed(1) + 'px'); });
+        st.style.setProperty('--px', x);
+      });
+      st.addEventListener('pointerleave', function () { $$('.cs-stack-card', st).forEach(function (c) { c.style.removeProperty('--y'); }); });
+    });
+  }
 })();
