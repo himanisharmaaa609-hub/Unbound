@@ -9,7 +9,7 @@
  },
  "engagementStart": "2026-10-01",
  "totals": {
-  "label": "Whole period",
+  "label": "Whole export (5 Sep – 4 Dec)",
   "from": "2026-09-05",
   "to": "2026-12-04",
   "days": 91,
@@ -541,174 +541,150 @@
    "c": 52,
    "i": 16421,
    "p": 20
-  },
-  {
-   "d": "2026-12-01",
-   "c": 62,
-   "i": 15473,
-   "p": 16.7
-  },
-  {
-   "d": "2026-12-02",
-   "c": 61,
-   "i": 14139,
-   "p": 15.5
-  },
-  {
-   "d": "2026-12-03",
-   "c": 49,
-   "i": 14005,
-   "p": 16.1
-  },
-  {
-   "d": "2026-12-04",
-   "c": 45,
-   "i": 14772,
-   "p": 20.6
   }
  ],
  "weeks": [
   {
-   "label": "W1",
+   "label": "partial",
    "from": "2026-09-05",
-   "to": "2026-09-11",
-   "days": 7,
+   "to": "2026-09-07",
+   "days": 3,
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 9,
-   "zeroClickDays": 7
+   "zeroClickDays": 3
   },
   {
-   "label": "W2",
-   "from": "2026-09-12",
-   "to": "2026-09-18",
+   "label": "week",
+   "from": "2026-09-08",
+   "to": "2026-09-14",
+   "days": 7,
+   "clicks": 1,
+   "impressions": 1,
+   "ctr": 100,
+   "position": 1,
+   "zeroClickDays": 6
+  },
+  {
+   "label": "week",
+   "from": "2026-09-15",
+   "to": "2026-09-21",
    "days": 7,
    "clicks": 2,
-   "impressions": 3,
-   "ctr": 66.67,
-   "position": 1.3,
+   "impressions": 38,
+   "ctr": 5.26,
+   "position": 20.7,
    "zeroClickDays": 5
   },
   {
-   "label": "W3",
-   "from": "2026-09-19",
-   "to": "2026-09-25",
+   "label": "week",
+   "from": "2026-09-22",
+   "to": "2026-09-28",
    "days": 7,
    "clicks": 8,
-   "impressions": 727,
-   "ctr": 1.1,
-   "position": 67.9,
+   "impressions": 1156,
+   "ctr": 0.69,
+   "position": 70.7,
    "zeroClickDays": 3
   },
   {
-   "label": "W4",
-   "from": "2026-09-26",
-   "to": "2026-10-02",
+   "label": "week",
+   "from": "2026-09-29",
+   "to": "2026-10-05",
    "days": 7,
-   "clicks": 4,
-   "impressions": 1489,
-   "ctr": 0.27,
-   "position": 72.8,
+   "clicks": 5,
+   "impressions": 1996,
+   "ctr": 0.25,
+   "position": 70.7,
    "zeroClickDays": 3
   },
   {
-   "label": "W5",
-   "from": "2026-10-03",
-   "to": "2026-10-09",
+   "label": "week",
+   "from": "2026-10-06",
+   "to": "2026-10-12",
    "days": 7,
-   "clicks": 3,
-   "impressions": 2407,
-   "ctr": 0.12,
-   "position": 59.2,
-   "zeroClickDays": 5
+   "clicks": 13,
+   "impressions": 2231,
+   "ctr": 0.58,
+   "position": 50.5,
+   "zeroClickDays": 3
   },
   {
-   "label": "W6",
-   "from": "2026-10-10",
-   "to": "2026-10-16",
+   "label": "week",
+   "from": "2026-10-13",
+   "to": "2026-10-19",
    "days": 7,
-   "clicks": 19,
-   "impressions": 2895,
-   "ctr": 0.66,
-   "position": 50.8,
+   "clicks": 18,
+   "impressions": 3963,
+   "ctr": 0.45,
+   "position": 52.4,
    "zeroClickDays": 2
   },
   {
-   "label": "W7",
-   "from": "2026-10-17",
-   "to": "2026-10-23",
+   "label": "week",
+   "from": "2026-10-20",
+   "to": "2026-10-26",
    "days": 7,
-   "clicks": 29,
-   "impressions": 4951,
-   "ctr": 0.59,
-   "position": 47.4,
+   "clicks": 34,
+   "impressions": 6164,
+   "ctr": 0.55,
+   "position": 41.2,
    "zeroClickDays": 0
   },
   {
-   "label": "W8",
-   "from": "2026-10-24",
-   "to": "2026-10-30",
+   "label": "week",
+   "from": "2026-10-27",
+   "to": "2026-11-02",
    "days": 7,
-   "clicks": 50,
-   "impressions": 11114,
-   "ctr": 0.45,
-   "position": 34.6,
+   "clicks": 63,
+   "impressions": 16272,
+   "ctr": 0.39,
+   "position": 34.3,
    "zeroClickDays": 0
   },
   {
-   "label": "W9",
-   "from": "2026-10-31",
-   "to": "2026-11-06",
+   "label": "week",
+   "from": "2026-11-03",
+   "to": "2026-11-09",
    "days": 7,
-   "clicks": 80,
-   "impressions": 24392,
-   "ctr": 0.33,
-   "position": 34.6,
+   "clicks": 77,
+   "impressions": 28441,
+   "ctr": 0.27,
+   "position": 35.2,
    "zeroClickDays": 0
   },
   {
-   "label": "W10",
-   "from": "2026-11-07",
-   "to": "2026-11-13",
+   "label": "week",
+   "from": "2026-11-10",
+   "to": "2026-11-16",
    "days": 7,
-   "clicks": 101,
-   "impressions": 35261,
-   "ctr": 0.29,
-   "position": 33.4,
-   "zeroClickDays": 0
-  },
-  {
-   "label": "W11",
-   "from": "2026-11-14",
-   "to": "2026-11-20",
-   "days": 7,
-   "clicks": 167,
-   "impressions": 60389,
+   "clicks": 129,
+   "impressions": 46385,
    "ctr": 0.28,
-   "position": 21.4,
+   "position": 28.2,
    "zeroClickDays": 0
   },
   {
-   "label": "W12",
-   "from": "2026-11-21",
-   "to": "2026-11-27",
+   "label": "week",
+   "from": "2026-11-17",
+   "to": "2026-11-23",
    "days": 7,
-   "clicks": 259,
-   "impressions": 74651,
-   "ctr": 0.35,
-   "position": 18.9,
+   "clicks": 199,
+   "impressions": 65068,
+   "ctr": 0.31,
+   "position": 19.5,
    "zeroClickDays": 0
   },
   {
-   "label": "W13",
-   "from": "2026-11-28",
-   "to": "2026-12-04",
+   "label": "week",
+   "from": "2026-11-24",
+   "to": "2026-11-30",
    "days": 7,
-   "clicks": 351,
-   "impressions": 98916,
+   "clicks": 307,
+   "impressions": 87091,
    "ctr": 0.35,
-   "position": 17.8,
+   "position": 18.4,
    "zeroClickDays": 0
   }
  ],
@@ -745,17 +721,6 @@
    "ctr": 0.32,
    "position": 23.2,
    "zeroClickDays": 0
-  },
-  {
-   "label": "December",
-   "from": "2026-12-01",
-   "to": "2026-12-04",
-   "days": 4,
-   "clicks": 217,
-   "impressions": 58389,
-   "ctr": 0.37,
-   "position": 17.3,
-   "zeroClickDays": 0
   }
  ],
  "windows": {
@@ -782,14 +747,14 @@
    "zeroClickDays": 6
   },
   "latest": {
-   "label": "Latest: 5 Nov – 4 Dec",
-   "from": "2026-11-05",
-   "to": "2026-12-04",
+   "label": "Latest: 1 – 30 Nov",
+   "from": "2026-11-01",
+   "to": "2026-11-30",
    "days": 30,
-   "clicks": 903,
-   "impressions": 277218,
-   "ctr": 0.33,
-   "position": 21.3,
+   "clicks": 734,
+   "impressions": 232944,
+   "ctr": 0.32,
+   "position": 23.2,
    "zeroClickDays": 0
   }
  },
@@ -1440,6 +1405,10 @@
   "ItemList"
  ],
  "leads": {
+  "reportedPerWeek": [
+   40,
+   50
+  ],
   "reportedPerDay": [
    5,
    7
@@ -1471,5 +1440,10 @@
    "caption": "The AI Overview is sourced from the BootcampGuide comparison, which leads the sources panel ahead of Reddit.",
    "alt": "Google India results for masai school vs acciojob: the AI Overview cites www.bootcampguide.com as its source"
   }
- ]
+ ],
+ "series": {
+  "from": "2026-09-05",
+  "to": "2026-11-30",
+  "note": "Daily, weekly and monthly figures stop at 30 November; December is excluded as a partial month. Page, country and device breakdowns cover the whole export."
+ }
 }
