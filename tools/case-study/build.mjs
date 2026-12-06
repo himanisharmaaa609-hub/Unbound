@@ -212,7 +212,7 @@ function studyPage() {
         <div class="cs-hero-cta"><a class="btn btn-dark ub-magnet" href="#curve">Scrub the nine weeks <svg><use href="#i-arrow"/></svg></a><a class="btn btn-ghost ub-magnet" href="#proof">See the Google captures</a></div>
       </div>
       <div class="cs-stack" aria-label="Three Google result pages where the AI Overview cites bootcampguide.com">
-        ${D.evidence.map((e) => evidenceCard(e)).join('')}
+        ${[D.evidence[1], D.evidence[0], D.evidence[2]].map((e) => evidenceCard(e)).join('')}
       </div>
     </div>
     <div class="cs-hero-foot">
@@ -250,7 +250,7 @@ function studyPage() {
       <div class="cs-tl-chart" aria-label="Timeline chart, drag to scrub. Use the left and right arrow keys to move one day.">
         <div class="cs-tl-head"><div><b>Daily clicks and impressions</b><small>Google Search Console · www.bootcampguide.com · ${day(D.source.from)} to ${day(D.source.to)} 2026</small></div><div class="cs-legend"><span><i></i>Clicks</span><span><i class="v"></i>Impressions</span><span><i class="k"></i>UNBOUND starts</span></div></div>
         ${tlc.svg}
-        <div class="cs-tl-hint"><span>Drag anywhere on the chart · arrow keys move a day</span><button type="button" data-tl="replay">Replay <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></button></div>
+        <div class="cs-tl-hint"><span class="hint-d">Drag anywhere on the chart · arrow keys move a day</span><span class="hint-m">Swipe left or right across the chart</span><button type="button" data-tl="replay">Replay <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></button></div>
       </div>
       <div class="cs-tl-read" aria-live="polite">
         <div class="cs-tl-date"><span class="mono">Selected day</span><b data-tl="date">${day(D.daily.at(-1).d)} 2026</b><span class="ph-tag on" data-tl="tag">Week 10 with UNBOUND</span></div>
@@ -271,10 +271,10 @@ function studyPage() {
       <table>
         <thead><tr><th>Month</th><th class="r">Clicks</th><th class="r">Impressions</th><th class="r">Avg. position</th><th class="r">Zero-click days</th><th class="r">Change</th></tr></thead>
         <tbody>
-          <tr><td><span class="lbl">September</span><span class="sub">5 to 30 Sep · before UNBOUND</span></td><td class="r big">${sep.clicks}</td><td class="r">${num(sep.impressions)}</td><td class="r">${sep.position}</td><td class="r">${sep.zeroClickDays} of ${sep.days}</td><td class="r"><span class="cs-delta neutral">baseline</span></td></tr>
-          <tr><td><span class="lbl">October</span><span class="sub">UNBOUND starts</span></td><td class="r big">${oct.clicks}</td><td class="r">${num(oct.impressions)}</td><td class="r">${oct.position}</td><td class="r">${oct.zeroClickDays} of ${oct.days}</td><td class="r">${delta(octVsSep, '× Sep')}</td></tr>
-          <tr><td><span class="lbl">November</span><span class="sub">month on month</span></td><td class="r big">${num(nov.clicks)}</td><td class="r">${num(nov.impressions)}</td><td class="r">${nov.position}</td><td class="r">${nov.zeroClickDays} of ${nov.days}</td><td class="r">${delta(momClicks)} clicks · ${delta(momImpr)} impr.</td></tr>
-          <tr class="now"><td><span class="lbl">December</span><span class="sub">first ${dec.days} days</span></td><td class="r big">${dec.clicks}</td><td class="r">${num(dec.impressions)}</td><td class="r">${dec.position}</td><td class="r">${dec.zeroClickDays} of ${dec.days}</td><td class="r">${delta(decVsOct, '× all of October', 'hot')}</td></tr>
+          <tr><td><span class="lbl">September</span><span class="sub">5 to 30 Sep · before UNBOUND</span></td><td class="r big" data-th="Clicks">${sep.clicks}</td><td class="r" data-th="Impressions">${num(sep.impressions)}</td><td class="r" data-th="Avg. position">${sep.position}</td><td class="r" data-th="Zero-click days">${sep.zeroClickDays} of ${sep.days}</td><td class="r" data-th="Change"><span class="cs-delta neutral">baseline</span></td></tr>
+          <tr><td><span class="lbl">October</span><span class="sub">UNBOUND starts</span></td><td class="r big" data-th="Clicks">${oct.clicks}</td><td class="r" data-th="Impressions">${num(oct.impressions)}</td><td class="r" data-th="Avg. position">${oct.position}</td><td class="r" data-th="Zero-click days">${oct.zeroClickDays} of ${oct.days}</td><td class="r" data-th="Change">${delta(octVsSep, '× Sep')}</td></tr>
+          <tr><td><span class="lbl">November</span><span class="sub">month on month</span></td><td class="r big" data-th="Clicks">${num(nov.clicks)}</td><td class="r" data-th="Impressions">${num(nov.impressions)}</td><td class="r" data-th="Avg. position">${nov.position}</td><td class="r" data-th="Zero-click days">${nov.zeroClickDays} of ${nov.days}</td><td class="r" data-th="Change">${delta(momClicks)} clicks · ${delta(momImpr)} impr.</td></tr>
+          <tr class="now"><td><span class="lbl">December</span><span class="sub">first ${dec.days} days</span></td><td class="r big" data-th="Clicks">${dec.clicks}</td><td class="r" data-th="Impressions">${num(dec.impressions)}</td><td class="r" data-th="Avg. position">${dec.position}</td><td class="r" data-th="Zero-click days">${dec.zeroClickDays} of ${dec.days}</td><td class="r" data-th="Change">${delta(decVsOct, '× all of October', 'hot')}</td></tr>
         </tbody>
       </table>
     </div>
@@ -282,7 +282,7 @@ function studyPage() {
       <table>
         <thead><tr><th>Week</th><th class="r">Clicks</th><th class="r">Impressions</th><th class="r">Avg. position</th><th>Week on week</th></tr></thead>
         <tbody>
-          ${wk.map((w, i) => { const prev = wk[i - 1]; const d = prev && prev.clicks ? Math.round((w.clicks / prev.clicks - 1) * 100) : null; const pre = w.to < D.engagementStart; return `<tr${i === wk.length - 1 ? ' class="now"' : ''}><td><span class="lbl">${day(w.from)} to ${day(w.to)}</span><span class="sub">${pre ? 'before UNBOUND' : `week ${i - 3} with UNBOUND`}</span></td><td class="r big">${w.clicks}</td><td class="r">${num(w.impressions)}</td><td class="r">${w.impressions >= 500 ? w.position : '–'}</td><td><div style="display:flex;align-items:center;gap:12px"><div class="cs-bar" style="flex:1"><i class="${pre ? 'pre' : ''}" style="--w:${Math.round(100 * w.clicks / wk.at(-1).clicks)}%;--i:${i}"></i></div>${d !== null && !pre && w.clicks >= 10 ? delta(d) : ''}</div></td></tr>`; }).join('')}
+          ${wk.map((w, i) => { const prev = wk[i - 1]; const d = prev && prev.clicks ? Math.round((w.clicks / prev.clicks - 1) * 100) : null; const pre = w.from < D.engagementStart; return `<tr${i === wk.length - 1 ? ' class="now"' : ''}><td><span class="lbl">${day(w.from)} to ${day(w.to)}</span><span class="sub">${pre ? 'before UNBOUND' : `week ${i - 3} with UNBOUND`}</span></td><td class="r big" data-th="Clicks">${w.clicks}</td><td class="r" data-th="Impressions">${num(w.impressions)}</td><td class="r" data-th="Avg. position">${w.impressions >= 500 ? w.position : '–'}</td><td data-th="Week on week"><div style="display:flex;align-items:center;gap:12px"><div class="cs-bar" style="flex:1"><i class="${pre ? 'pre' : ''}" style="--w:${Math.round(100 * w.clicks / wk.at(-1).clicks)}%;--i:${i}"></i></div>${d !== null && !pre && w.clicks >= 10 ? delta(d) : '<span class="cs-note">–</span>'}</div></td></tr>`; }).join('')}
         </tbody>
       </table>
     </div>
@@ -302,7 +302,7 @@ function studyPage() {
       <table>
         <thead><tr><th>Page and primary search</th><th class="r">Clicks</th><th class="r">Impressions</th><th>Avg. position</th><th>Share of top-8 clicks</th></tr></thead>
         <tbody>
-          ${topPages.map((p, i) => `<tr><td><span class="lbl">${esc(kwOf(p))}</span><span class="sub">bootcampguide.com${esc(p.path)}</span></td><td class="r big">${num(p.clicks)}</td><td class="r">${num(p.impressions)}</td><td><span class="cs-pos${p.position <= 3 ? ' top' : p.position > 10 ? ' mid' : ''}">${p.position.toFixed(1)}</span></td><td><div class="cs-bar"><i style="--w:${Math.round(100 * p.clicks / maxTop)}%;--i:${i}"></i></div></td></tr>`).join('')}
+          ${topPages.map((p, i) => `<tr><td><span class="lbl">${esc(kwOf(p))}</span><span class="sub">bootcampguide.com${esc(p.path)}</span></td><td class="r big" data-th="Clicks">${num(p.clicks)}</td><td class="r" data-th="Impressions">${num(p.impressions)}</td><td data-th="Avg. position"><span class="cs-pos${p.position <= 3 ? ' top' : p.position > 10 ? ' mid' : ''}">${p.position.toFixed(1)}</span></td><td data-th="Share of top-8 clicks" class="barcell"><div class="cs-bar"><i style="--w:${Math.round(100 * p.clicks / maxTop)}%;--i:${i}"></i></div></td></tr>`).join('')}
         </tbody>
       </table>
     </div>

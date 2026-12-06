@@ -125,11 +125,21 @@
         stop(); var t0 = performance.now();
         (function frame(ts) { var p = Math.min(1, (ts - t0) / ms); setIdx(ease(p) * (N - 1)); if (p < 1) playing = requestAnimationFrame(frame); else playing = null; })(t0);
       }
-      var chart = $('.cs-tl-chart', tl), down = false;
-      chart.addEventListener('pointerdown', function (ev) { down = true; stop(); chart.setPointerCapture(ev.pointerId); setIdx(idxFromEvent(ev)); });
-      chart.addEventListener('pointermove', function (ev) { if (down || ev.pointerType === 'mouse') { if (down) setIdx(idxFromEvent(ev)); } });
-      chart.addEventListener('pointerup', function () { down = false; });
-      chart.addEventListener('pointercancel', function () { down = false; });
+      // Mouse scrubs on press. Touch scrubs only after a clear horizontal swipe, so vertical scrolling over the chart never moves the playhead.
+      var chart = $('.cs-tl-chart', tl), down = false, armed = false, sx = 0, sy = 0;
+      chart.addEventListener('pointerdown', function (ev) {
+        down = true; sx = ev.clientX; sy = ev.clientY; armed = ev.pointerType === 'mouse';
+        if (armed) { stop(); try { chart.setPointerCapture(ev.pointerId); } catch (e) {} setIdx(idxFromEvent(ev)); }
+      });
+      chart.addEventListener('pointermove', function (ev) {
+        if (!down) return;
+        if (!armed) {
+          var dx = ev.clientX - sx, dy = ev.clientY - sy;
+          if (Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy) * 1.2) { armed = true; stop(); try { chart.setPointerCapture(ev.pointerId); } catch (e) {} } else return;
+        }
+        setIdx(idxFromEvent(ev));
+      });
+      ['pointerup', 'pointercancel'].forEach(function (t) { chart.addEventListener(t, function () { down = false; armed = false; }); });
       chart.setAttribute('tabindex', '0');
       chart.addEventListener('keydown', function (ev) { if (ev.key === 'ArrowRight') { stop(); setIdx(cur + 1); ev.preventDefault(); } if (ev.key === 'ArrowLeft') { stop(); setIdx(cur - 1); ev.preventDefault(); } });
       var replay = $('[data-tl=replay]', tl);
