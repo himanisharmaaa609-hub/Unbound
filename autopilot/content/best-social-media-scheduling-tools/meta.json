@@ -1,0 +1,31 @@
+{
+  "slug": "best-social-media-scheduling-tools",
+  "title": "Which Are the Best Social Media Scheduling Tools?",
+  "description": "Buffer, Metricool, Later, Zoho Social, SocialPilot, Hootsuite and Sprout Social, ranked by team size, with listed prices and limits for Indian startups.",
+  "category": "Listicle",
+  "format": "listicle",
+  "keyword": "best social media scheduling tools",
+  "coverAlt": "Cover for the article Which Are the Best Social Media Scheduling Tools",
+  "faq": [
+    {
+      "q": "Which social media scheduling tool is best for a solo founder?",
+      "a": "Buffer and Metricool both offer free plans that suit a founder posting alone. Pick Buffer for a simple calendar. Pick Metricool if you want analytics, but note that its free plan excludes LinkedIn and Twitter."
+    },
+    {
+      "q": "Which scheduling tool does not charge per user?",
+      "a": "Zoho Social prices its plans flat, with every teammate included. Buffer charges per channel instead of per user. Hootsuite and Sprout Social charge per user or per seat on most plans."
+    },
+    {
+      "q": "Can I try these tools before paying?",
+      "a": "Yes. Buffer, Metricool and Zoho Social have free plans. Later, Hootsuite and Sprout Social list free trials, and Zoho Social also offers an all-access free trial."
+    },
+    {
+      "q": "Which tool suits an agency managing client accounts?",
+      "a": "SocialPilot is built with agencies in mind and offers client approval and white label reports on its Premium plan. Metricool also offers roles and an approval system for working with clients."
+    }
+  ],
+  "cta": {
+    "heading": "Want a team to plan and run your social media?",
+    "text": "UNBOUND is an outsourced marketing department that covers social media, content and brand on one retainer."
+  }
+}

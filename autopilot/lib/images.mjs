@@ -3,7 +3,8 @@ import sharp from 'sharp';
 import { chromium } from 'playwright';
 
 export async function launch() {
-  return chromium.launch({ args: ['--font-render-hinting=none'] });
+  // AUTOPILOT_CHROMIUM points at a preinstalled browser when it differs from the pinned Playwright version.
+  return chromium.launch({ args: ['--font-render-hinting=none'], executablePath: process.env.AUTOPILOT_CHROMIUM || undefined });
 }
 
 // Encode to WebP at `width`, lowering quality until the file is under maxKB.

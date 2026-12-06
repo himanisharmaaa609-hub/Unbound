@@ -1,0 +1,31 @@
+{
+  "slug": "best-free-social-media-scheduling-tools",
+  "title": "What Are the Best Free Social Media Scheduling Tools?",
+  "description": "Buffer, Zoho Social and Metricool have free plans for scheduling posts. Sprout Social, Hootsuite and Later offer free trials of paid tools.",
+  "category": "Listicle",
+  "format": "listicle",
+  "keyword": "best free social media scheduling tools",
+  "coverAlt": "Cover for the article What Are the Best Free Social Media Scheduling Tools",
+  "faq": [
+    {
+      "q": "Which social media scheduler is free forever?",
+      "a": "Buffer describes its free plan as free forever on its own homepage. Zoho Social and Metricool also list free plans rather than timed trials, though each free plan has channel and brand limits."
+    },
+    {
+      "q": "Is a free trial the same as a free plan?",
+      "a": "No. A free plan stays free for as long as you keep within its limits. A free trial gives you a paid plan for a set period, then asks you to pay or stop."
+    },
+    {
+      "q": "Which free scheduler works best for LinkedIn?",
+      "a": "Check each free plan's list of networks first. Metricool's free plan excludes LinkedIn, so a B2B founder should compare Buffer and Zoho Social and confirm LinkedIn is supported before signing up."
+    },
+    {
+      "q": "When should a startup move to a paid scheduling tool?",
+      "a": "Move when the free plan's caps start to slow your posting, or when you add a teammate. Compare whether each paid plan charges per seat, per channel or as a flat fee before you pay."
+    }
+  ],
+  "cta": {
+    "heading": "Have a scheduler but no social media plan?",
+    "text": "UNBOUND is an outsourced marketing department for startups. One retainer covers social media, content, brand and more, led by a senior team."
+  }
+}

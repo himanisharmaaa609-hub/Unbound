@@ -1,0 +1,31 @@
+{
+  "slug": "buffer-alternatives",
+  "title": "What Are the Best Buffer Alternatives?",
+  "description": "The best Buffer alternatives are Metricool, Zoho Social, SocialPilot, Later, Hootsuite and Sprout Social, each adding channels, reports or client features.",
+  "category": "Listicle",
+  "format": "listicle",
+  "keyword": "buffer alternatives",
+  "coverAlt": "Cover for the article What Are the Best Buffer Alternatives",
+  "faq": [
+    {
+      "q": "Which Buffer alternative has a free plan?",
+      "a": "Metricool and Zoho Social both list a free plan for one brand. The free Metricool plan excludes LinkedIn and Twitter, so check your networks before you sign up."
+    },
+    {
+      "q": "Which Buffer alternative suits a small agency?",
+      "a": "SocialPilot is built with agencies in mind, with automated PDF reports, client approval and white label reports on its Premium plan. Metricool also offers roles and an approval system for client work."
+    },
+    {
+      "q": "Is Hootsuite or Sprout Social better than Buffer for a small team?",
+      "a": "Hootsuite and Sprout Social offer more depth, but both charge per user or per seat on most plans. A small team should pick them only when bulk scheduling or leadership reporting justifies the higher cost."
+    },
+    {
+      "q": "Can I try these tools before paying?",
+      "a": "Yes. Hootsuite, Later, Zoho Social and Sprout Social all list a free trial on their own websites. Run a trial with real posts for a full week before you commit."
+    }
+  ],
+  "cta": {
+    "heading": "Want someone to own your social media plan?",
+    "text": "UNBOUND runs social media alongside brand, content and reporting, as your outsourced marketing department on one retainer."
+  }
+}

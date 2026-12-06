@@ -1,0 +1,31 @@
+{
+  "slug": "best-social-media-tools-for-agencies",
+  "title": "Which Social Media Tools Work Best for Agencies?",
+  "description": "SocialPilot and Metricool suit agencies on approvals, reports and price. Zoho Social, Hootsuite and Sprout Social fit big teams; Later and Buffer suit freelancers.",
+  "category": "Listicle",
+  "format": "listicle",
+  "keyword": "best social media management tools for agencies",
+  "coverAlt": "Cover for the article Which Social Media Tools Work Best for Agencies",
+  "faq": [
+    {
+      "q": "Which social media tools let clients approve posts?",
+      "a": "SocialPilot lists client approval on its Premium plan. Metricool lets agencies assign roles and use an approval system with clients."
+    },
+    {
+      "q": "Which tool avoids per-user pricing for a growing agency team?",
+      "a": "Zoho Social says it offers one flat plan with every teammate included. Hootsuite and Sprout Social price their main plans per user or per seat, so the bill grows as the team grows."
+    },
+    {
+      "q": "Can a freelancer start with a free social media tool?",
+      "a": "Yes. Buffer, Metricool and Zoho Social each list a free plan. The free plans are small, so a freelancer with several clients usually moves to a paid plan quickly."
+    },
+    {
+      "q": "Do agencies need white-label reports?",
+      "a": "White-label reports carry the agency's branding instead of the tool's branding. They help an agency look consistent to clients. SocialPilot lists white label reports on its Premium plan."
+    }
+  ],
+  "cta": {
+    "heading": "Want social media run as part of one marketing plan?",
+    "text": "UNBOUND is an outsourced marketing department that covers social media, content, SEO and more on one retainer, led by a senior team."
+  }
+}
