@@ -1,5 +1,5 @@
 # Google Search Console verification: serve the token at the exact URL with a 200, bypassing the .html clean-URL redirect.
-/googleeffba6ab97f6da5e.html /gsc/googleeffba6ab97f6da5e.txt 200
+/googlebef8cb4001a3f0dc.html /gsc/googlebef8cb4001a3f0dc.txt 200
 # Keep the bot's source files off the public site (Cloudflare Pages serves the whole repo).
 /autopilot/* / 302
 /autopilot / 302
