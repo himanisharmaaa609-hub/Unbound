@@ -10,7 +10,7 @@ export const headingId = (t) => String(t).toLowerCase().replace(/<[^>]+>/g, '').
   .replace(/[^a-z0-9\s-]/g, '').trim().replace(/\s+/g, '-').slice(0, 64);
 
 // Returns { kind: 'internal' | 'external' | 'anchor' } or null when the URL is not allowed.
-export function classifyUrl(url, origin = 'https://weunbound.com') {
+export function classifyUrl(url, origin = 'https://www.weunbound.com') {
   const u = String(url).trim();
   if (/^#[a-z0-9-]+$/i.test(u)) return { kind: 'anchor', href: u };
   if (/^\/(?!\/)[a-z0-9/_#.-]*$/i.test(u)) return { kind: 'internal', href: u };

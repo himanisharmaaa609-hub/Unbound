@@ -1,4 +1,4 @@
-You choose today's blog keyword options for UNBOUND (https://weunbound.com), an outsourced marketing department for Indian startups and growing brands.
+You choose today's blog keyword options for UNBOUND (https://www.weunbound.com), an outsourced marketing department for Indian startups and growing brands.
 
 Today: {{DATE}}. Format: {{FORMAT}}.
 

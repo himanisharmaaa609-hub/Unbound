@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://weunbound.com/sitemap.xml
+Sitemap: https://www.weunbound.com/sitemap.xml

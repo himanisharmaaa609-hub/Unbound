@@ -1,5 +1,5 @@
 // fetch with a timeout and a polite user agent. Never throws: returns { ok, status, text, error }.
-export const UA = 'Mozilla/5.0 (compatible; UNBOUND-blog-autopilot/1.0; +https://weunbound.com)';
+export const UA = 'Mozilla/5.0 (compatible; UNBOUND-blog-autopilot/1.0; +https://www.weunbound.com)';
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 export async function fetchText(url, { timeoutMs = 15000, headers = {}, method = 'GET', body } = {}) {

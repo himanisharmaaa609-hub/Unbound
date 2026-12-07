@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '..', '..');
 const D = JSON.parse(readFileSync(path.join(HERE, 'bootcampguide.json'), 'utf8'));
-const ORIGIN = 'https://weunbound.com';
+const ORIGIN = 'https://www.weunbound.com';
 const V = 'cs5';
 const IMG = 'assets/case-studies/bootcampguide';
 const IMGDIR = path.join(ROOT, IMG);

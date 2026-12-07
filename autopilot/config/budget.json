@@ -7,7 +7,7 @@
   "auth": "subscription",
   "claudeCodeVersion": "2.1.317",
   "owner": "himanisharmaaa609-hub",
-  "site": { "origin": "https://weunbound.com", "name": "UNBOUND" },
+  "site": { "origin": "https://www.weunbound.com", "name": "UNBOUND" },
   "research": { "maxSearches": 8, "maxFetches": 12 },
   "stages": {
     "pick": {
