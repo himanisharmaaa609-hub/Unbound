@@ -121,7 +121,7 @@
     "claim": "Sprout Social's message approval workflow is available on Professional and Advanced plans.",
     "quote": "Message Approval Workflow Available in the following plans: Professional Plan | Advanced Plan",
     "url": "https://sproutsocial.com/features/",
-    "title": "Social Media Management Features | Sprout Social",
+    "title": "Social Media Features | Sprout Social",
     "publisher": "Sprout Social",
     "date": "2026-12-08"
   },
@@ -130,7 +130,7 @@
     "claim": "Sprout Social's external approval workflow is available on the Advanced plan.",
     "quote": "External Approval Workflow Available in the following plans: Advanced Plan",
     "url": "https://sproutsocial.com/features/",
-    "title": "Social Media Management Features | Sprout Social",
+    "title": "Social Media Features | Sprout Social",
     "publisher": "Sprout Social",
     "date": "2026-12-08"
   },
@@ -139,7 +139,7 @@
     "claim": "Sprout Social bulk scheduling handles up to 350 messages on Professional and Advanced plans.",
     "quote": "Bulk Scheduling Available in the following plans: Professional Plan | Advanced Plan Create and plan up to 350 messages all at once using a .CSV upload",
     "url": "https://sproutsocial.com/features/",
-    "title": "Social Media Management Features | Sprout Social",
+    "title": "Social Media Features | Sprout Social",
     "publisher": "Sprout Social",
     "date": "2026-12-08"
   },
@@ -148,7 +148,7 @@
     "claim": "Sprout Social's scheduled report delivery is available on the Advanced plan.",
     "quote": "Report Scheduled Delivery Available in the following plans: Advanced Plan Set up recurring weekly or monthly delivery of any report via email in PDF format.",
     "url": "https://sproutsocial.com/features/",
-    "title": "Social Media Management Features | Sprout Social",
+    "title": "Social Media Features | Sprout Social",
     "publisher": "Sprout Social",
     "date": "2026-12-08"
   },
@@ -157,7 +157,7 @@
     "claim": "Sprout Social's competitor reports are available on Professional and Advanced plans.",
     "quote": "Competitor Report Available in the following plans: Professional Plan | Advanced Plan",
     "url": "https://sproutsocial.com/features/",
-    "title": "Social Media Management Features | Sprout Social",
+    "title": "Social Media Features | Sprout Social",
     "publisher": "Sprout Social",
     "date": "2026-12-08"
   },
@@ -166,7 +166,7 @@
     "claim": "Sprout Social's Optimal Send Times examines 16 weeks of audience data.",
     "quote": "Optimal Send Times examines 16 weeks",
     "url": "https://sproutsocial.com/features/social-media-publishing/",
-    "title": "Social Media Publishing Tools | Sprout Social",
+    "title": "Social Media Scheduling & Publishing | Sprout Social",
     "publisher": "Sprout Social",
     "date": "2026-12-08"
   },
@@ -175,7 +175,7 @@
     "claim": "Sprout Social imports assets from Canva, Bynder, Adobe Experience Manager, Dropbox or Google Drive.",
     "quote": "Create new assets in Sprout or import from Canva, Bynder, Adobe Experience Manager, Dropbox or Google Drive.",
     "url": "https://sproutsocial.com/features/social-media-publishing/",
-    "title": "Social Media Publishing Tools | Sprout Social",
+    "title": "Social Media Scheduling & Publishing | Sprout Social",
     "publisher": "Sprout Social",
     "date": "2026-12-08"
   },
@@ -184,7 +184,7 @@
     "claim": "Sprout Social reports on Instagram, Facebook, X, Bluesky, Threads, TikTok, LinkedIn, YouTube and Pinterest.",
     "quote": "Analyze individual network profile performance across Instagram, Facebook, X, Bluesky, Threads, TikTok, LinkedIn, YouTube and Pinterest.",
     "url": "https://sproutsocial.com/features/social-media-analytics/",
-    "title": "Social Media Analytics Tools | Sprout Social",
+    "title": "Social Media Analytics and Reporting Tools | Sprout Social",
     "publisher": "Sprout Social",
     "date": "2026-12-08"
   },
@@ -193,7 +193,7 @@
     "claim": "Sprout Social schedules and publishes Snapchat content.",
     "quote": "Plan, schedule and automatically publish your Snapchat content in Sprout to streamline and centralize workflows.",
     "url": "https://sproutsocial.com/integrations/",
-    "title": "Networks and Integrations | Sprout Social",
+    "title": "Social Media Integrations | Sprout Social",
     "publisher": "Sprout Social",
     "date": "2026-12-08"
   },
@@ -202,7 +202,7 @@
     "claim": "Sprout Social publishes to and engages on an owned subreddit on Reddit.",
     "quote": "listen, publish content and engage on your owned subreddit to turn Reddit conversations into actionable intelligence.",
     "url": "https://sproutsocial.com/integrations/",
-    "title": "Networks and Integrations | Sprout Social",
+    "title": "Social Media Integrations | Sprout Social",
     "publisher": "Sprout Social",
     "date": "2026-12-08"
   },
@@ -211,7 +211,7 @@
     "claim": "Sprout Social manages WhatsApp messages in its Smart Inbox.",
     "quote": "managing and replying to WhatsApp messages in your Smart Inbox.",
     "url": "https://sproutsocial.com/integrations/",
-    "title": "Networks and Integrations | Sprout Social",
+    "title": "Social Media Integrations | Sprout Social",
     "publisher": "Sprout Social",
     "date": "2026-12-08"
   },
@@ -220,7 +220,7 @@
     "claim": "Sprout Social says listening queries need no prior boolean knowledge.",
     "quote": "Easily build queries to track millions of conversations happening around key topics, without prior boolean knowledge or experience needed.",
     "url": "https://sproutsocial.com/features/social-media-listening/",
-    "title": "Social Media Listening Tools | Sprout Social",
+    "title": "Social Media Listening | Sprout Social",
     "publisher": "Sprout Social",
     "date": "2026-12-08"
   },
@@ -229,7 +229,7 @@
     "claim": "Sprout Social lets agencies organise profiles into client-specific groups.",
     "quote": "Organize your profiles into client-specific groups to separately manage permissions, reporting and social networks.",
     "url": "https://sproutsocial.com/agencies/",
-    "title": "Sprout for Agencies | Sprout Social",
+    "title": "Social Media Management for Agencies | Sprout Social",
     "publisher": "Sprout Social",
     "date": "2026-12-08"
   },
@@ -463,16 +463,16 @@
     "claim": "Hootsuite Listening covers 30+ social networks and 150 million websites.",
     "quote": "search and monitor conversations and trends across 30+ social networks and 150 million websites",
     "url": "https://www.hootsuite.com/platform/integrations",
-    "title": "Hootsuite Integrations",
+    "title": "Hootsuite Integrations, Apps, and Social Media Networks",
     "publisher": "Hootsuite",
     "date": "2026-12-08"
   },
   {
     "id": "F53",
-    "claim": "Hootsuite schedules Bluesky posts and drafts Threads posts.",
+    "claim": "Hootsuite schedules Bluesky posts and tracks mentions there.",
     "quote": "Schedule Bluesky posts and track mentions, discover trends, and find influencers.",
     "url": "https://www.hootsuite.com/platform/integrations",
-    "title": "Hootsuite Integrations",
+    "title": "Hootsuite Integrations, Apps, and Social Media Networks",
     "publisher": "Hootsuite",
     "date": "2026-12-08"
   },
@@ -481,7 +481,7 @@
     "claim": "Hootsuite publishes, schedules and drafts Threads posts.",
     "quote": "Publish, schedule, and draft Threads posts from the Hootsuite dashboard.",
     "url": "https://www.hootsuite.com/platform/integrations",
-    "title": "Hootsuite Integrations",
+    "title": "Hootsuite Integrations, Apps, and Social Media Networks",
     "publisher": "Hootsuite",
     "date": "2026-12-08"
   },
@@ -490,7 +490,7 @@
     "claim": "Hootsuite's inbox covers Facebook, Instagram, WhatsApp, LinkedIn, X and TikTok.",
     "quote": "Respond to comments and DMs across Facebook, Instagram, WhatsApp, LinkedIn, X (Twitter), and TikTok.",
     "url": "https://www.hootsuite.com/platform/social-media-inbox",
-    "title": "Hootsuite Inbox",
+    "title": "Social Media Inbox | Manage All Messages in One Place",
     "publisher": "Hootsuite",
     "date": "2026-12-08"
   }

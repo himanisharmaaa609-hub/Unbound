@@ -1,0 +1,6 @@
+[
+  { "key": "sprout", "name": "Sprout Social", "url": "https://sproutsocial.com/", "alt": "Homepage of Sprout Social, a social media management tool priced per seat" },
+  { "key": "hootsuite", "name": "Hootsuite", "url": "https://www.hootsuite.com/", "alt": "Homepage of Hootsuite, a social media management and listening tool" },
+  { "key": "sproutpricing", "name": "Sprout Social pricing", "url": "https://sproutsocial.com/pricing/", "alt": "Sprout Social pricing page showing the Standard, Professional and Advanced plans" },
+  { "key": "hootsuitepricing", "name": "Hootsuite pricing", "url": "https://www.hootsuite.com/plans", "alt": "Hootsuite plans page showing the Essentials, Standard, Professional and Advanced plans" }
+]
