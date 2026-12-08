@@ -4,7 +4,7 @@ The best Sprout Social alternatives and competitors for a growing brand are Zoho
 
 Sprout Social is a social media management platform that bundles publishing, engagement and reporting for teams. Sprout Social pitches analytics that tie social work to business goals [F1]. Sprout Social also offers a free trial for 30 days with no credit card [F2].
 
-The catch for a smaller team is the pricing model. Sprout Social charges per seat, not per company. On 6 December 2026, Sprout Social Essentials was listed at $79 per seat a month billed yearly, or $99 per seat billed monthly, in United States (US) dollars [F3]. The higher plans were listed at $299 and $399 per seat a month [F4].
+The catch for a smaller team is the pricing model. Sprout Social charges per seat, not per company. On 8 December 2026, Sprout Social Essentials was listed at $79 per seat a month billed yearly, or $99 per seat billed monthly, in United States (US) dollars [F3]. Standard was listed at $199 per seat a month [F43]. Professional was listed at $299 [F4] and Advanced at $399 [F44].
 
 Per-seat pricing grows with your headcount. A founder, a content writer, a designer and a performance marketer each need a login. Add an agency partner or a regional hire, and the monthly bill climbs again. A startup in Bengaluru or Pune that is still finding product-market fit may not want that cost curve.
 
@@ -22,7 +22,7 @@ Each tool on this list had to meet a few plain criteria:
 - **Public facts:** the vendor must publish its features and prices on its own website.
 - **Free start:** the tool must offer a free plan or a free trial, so a team can check the fit before paying.
 
-Every feature and price below comes from the vendor's own website, as listed on 6 December 2026. Prices change often, so confirm them before you buy.
+Every feature and price below comes from the vendor's own website, as listed on 6 December 2026. Sprout Social's prices were checked again on 8 December 2026. Prices change often, so confirm them before you buy.
 
 ## 1. Zoho Social: teams that want every teammate included
 

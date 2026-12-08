@@ -24,16 +24,16 @@
     "url": "https://sproutsocial.com/pricing/",
     "title": "Sprout Social Pricing - How Much Does Sprout Social Cost?",
     "publisher": "Sprout Social",
-    "date": "2026-12-06"
+    "date": "2026-12-08"
   },
   {
     "id": "F4",
-    "claim": "Sprout Social's higher plans are listed at $299 and $399 per seat a month.",
-    "quote": "Plan features $299 per seat/month Get started Advanced Built for the challenges of cross-functional teams and workflows Plan features $399 per seat/month",
-    "url": "https://sproutsocial.com/",
-    "title": "Sprout Social: Social Media Management Tool",
+    "claim": "Sprout Social Professional is listed at $299 per seat a month.",
+    "quote": "Professional Best for teams handling a lot of profiles with high engagement $ 299 per seat/month",
+    "url": "https://sproutsocial.com/pricing/",
+    "title": "Sprout Social Pricing - How Much Does Sprout Social Cost?",
     "publisher": "Sprout Social",
-    "date": "2026-12-06"
+    "date": "2026-12-08"
   },
   {
     "id": "F5",
@@ -376,5 +376,23 @@
     "title": "Pricing | Buffer",
     "publisher": "Buffer",
     "date": "2026-12-06"
+  },
+  {
+    "id": "F43",
+    "claim": "Sprout Social Standard is listed at $199 per seat a month.",
+    "quote": "Standard Perfect for small teams managing a few profiles across social networks $ 199 per seat/month",
+    "url": "https://sproutsocial.com/pricing/",
+    "title": "Sprout Social Pricing - How Much Does Sprout Social Cost?",
+    "publisher": "Sprout Social",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F44",
+    "claim": "Sprout Social Advanced is listed at $399 per seat a month.",
+    "quote": "Advanced Built for the challenges of cross-functional teams and workflows $ 399 per seat/month",
+    "url": "https://sproutsocial.com/pricing/",
+    "title": "Sprout Social Pricing - How Much Does Sprout Social Cost?",
+    "publisher": "Sprout Social",
+    "date": "2026-12-08"
   }
 ]
