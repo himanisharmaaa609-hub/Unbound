@@ -1,0 +1,596 @@
+[
+  {
+    "id": "F1",
+    "claim": "Kalungi lists its address in Kirkland, Washington.",
+    "quote": "Kalungi, Inc. 89 Kirkland Ave Ste 222 Kirkland, WA 98033",
+    "url": "https://www.kalungi.com/",
+    "title": "B2B SaaS Marketing Agency for Predictable Pipeline and Growth",
+    "publisher": "Kalungi",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F2",
+    "claim": "Kalungi says it has scaled 280+ SaaS companies.",
+    "quote": "THE TEAM THAT'S SCALED 280+ SAAS COMPANIES",
+    "url": "https://www.kalungi.com/",
+    "title": "B2B SaaS Marketing Agency for Predictable Pipeline and Growth",
+    "publisher": "Kalungi",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F3",
+    "claim": "A full Kalungi engagement covers marketing leadership, inbound marketing and account-based marketing.",
+    "quote": "A full engagement includes three parts: marketing leadership, inbound marketing, and account-based marketing",
+    "url": "https://www.kalungi.com/faq",
+    "title": "FAQ about Kalungi",
+    "publisher": "Kalungi",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F4",
+    "claim": "Kalungi works on a retainer that can include pay-for-performance.",
+    "quote": "Kalungi works with a retainer model, that can include a pay-for-performance component.",
+    "url": "https://www.kalungi.com/faq",
+    "title": "FAQ about Kalungi",
+    "publisher": "Kalungi",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F5",
+    "claim": "Kalungi calls a 6-12 month engagement a good minimum.",
+    "quote": "To have a maximum impact a 6-12 month engagement is a good minimum.",
+    "url": "https://www.kalungi.com/faq",
+    "title": "FAQ about Kalungi",
+    "publisher": "Kalungi",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F6",
+    "claim": "Kalungi aims Syntropy at teams with $1M-$5M ARR.",
+    "quote": "BEST FOR: SCALING TEAMS ($1M-$5M ARR)",
+    "url": "https://www.kalungi.com/",
+    "title": "B2B SaaS Marketing Agency for Predictable Pipeline and Growth",
+    "publisher": "Kalungi",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F7",
+    "claim": "Directive says it has worked with B2B businesses since 2013.",
+    "quote": "Solving tough challenges for ambitious B2B businesses since 2013.",
+    "url": "https://directiveconsulting.com/",
+    "title": "Directive",
+    "publisher": "Directive",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F8",
+    "claim": "Directive lists locations in Orange County, Austin, New York City, Mexico City, London and Toronto.",
+    "quote": "Locations Orange County Austin New York City Mexico City London Toronto",
+    "url": "https://directiveconsulting.com/",
+    "title": "Directive",
+    "publisher": "Directive",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F9",
+    "claim": "Directive lists 130+ strategists, 700+ brands served and $1B+ revenue generated.",
+    "quote": "130+ Marketing Strategists 700+ Brands Served $1B+ Revenue Generated",
+    "url": "https://directiveconsulting.com/",
+    "title": "Directive",
+    "publisher": "Directive",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F10",
+    "claim": "Directive says it spends $2.2M a year on marketing research and development.",
+    "quote": "We spend $2.2M annually on marketing R&D to power new success strategies and tactics.",
+    "url": "https://directiveconsulting.com/",
+    "title": "Directive",
+    "publisher": "Directive",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F11",
+    "claim": "Directive calls itself a 150+ person agency across North America, LATAM and Europe.",
+    "quote": "Today, Directive is a 150+ person agency operating across North America, LATAM, and Europe.",
+    "url": "https://directiveconsulting.com/about/our-story/",
+    "title": "Our Story",
+    "publisher": "Directive",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F12",
+    "claim": "Refine Labs says it has worked with 300+ B2B tech companies since 2019.",
+    "quote": "We've worked with 300+ B2B Tech companies since 2019",
+    "url": "https://www.refinelabs.com/",
+    "title": "Refine Labs | B2B Demand Generation Agency",
+    "publisher": "Refine Labs",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F13",
+    "claim": "Refine Labs says its operations are located primarily in the United States.",
+    "quote": "operations are located primarily in the United States.",
+    "url": "https://www.refinelabs.com/privacy-policy",
+    "title": "Privacy Policy",
+    "publisher": "Refine Labs",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F14",
+    "claim": "Refine Labs works with B2B tech companies at Series B and beyond.",
+    "quote": "We work with B2B tech companies at Series B and beyond",
+    "url": "https://www.refinelabs.com/",
+    "title": "Refine Labs | B2B Demand Generation Agency",
+    "publisher": "Refine Labs",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F15",
+    "claim": "Refine Labs listed paid media management from $14,000 a month with a 6-month minimum.",
+    "quote": "Starting at $14,000 /mo 6-month minimum",
+    "url": "https://www.refinelabs.com/pricing",
+    "title": "Pricing",
+    "publisher": "Refine Labs",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F16",
+    "claim": "Refine Labs listed full demand and media service from $26,000 a month with a 6-month minimum.",
+    "quote": "Starting at $26,000 /mo 6-month minimum",
+    "url": "https://www.refinelabs.com/pricing",
+    "title": "Pricing",
+    "publisher": "Refine Labs",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F17",
+    "claim": "Refine Labs listed a 6-week Revenue Performance Assessment from $35,000.",
+    "quote": "Starting at $35,000 · 6 weeks",
+    "url": "https://www.refinelabs.com/pricing",
+    "title": "Pricing",
+    "publisher": "Refine Labs",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F18",
+    "claim": "Omniscient Digital states a United States headquarters with a remote, distributed team.",
+    "quote": "Headquarters: United States; remote and distributed team with offices in New York City, Chicago, Boston, Austin, and San Francisco",
+    "url": "https://beomniscient.com/ai-info/",
+    "title": "Official Information About Omniscient Digital",
+    "publisher": "Omniscient Digital",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F19",
+    "claim": "Omniscient full-service engagements start at $120,000 a year; averages run $200,000 to $500,000.",
+    "quote": "Full-service engagements start at $120,000 per year and average engagements range $200,000 to $500,000 per year",
+    "url": "https://beomniscient.com/ai-info/",
+    "title": "Official Information About Omniscient Digital",
+    "publisher": "Omniscient Digital",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F20",
+    "claim": "Omniscient lists AEO, SEO strategy, digital PR, content, technical SEO and analytics as core capabilities.",
+    "quote": "Core capabilities: Answer Engine Optimization, SEO strategy, digital PR, content, technical SEO, digital analytics, attribution, conversion optimization, and revenue optimization",
+    "url": "https://beomniscient.com/ai-info/",
+    "title": "Official Information About Omniscient Digital",
+    "publisher": "Omniscient Digital",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F21",
+    "claim": "Omniscient says it is not the best fit when the main need is inexpensive content production.",
+    "quote": "The primary need is inexpensive content production",
+    "url": "https://beomniscient.com/ai-info/",
+    "title": "Official Information About Omniscient Digital",
+    "publisher": "Omniscient Digital",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F22",
+    "claim": "Omniscient says it was hired by hundreds of companies like SAP, Adobe and TikTok.",
+    "quote": "Hired by hundreds of companies like SAP, Adobe, and TikTok.",
+    "url": "https://beomniscient.com/",
+    "title": "Omniscient Digital",
+    "publisher": "Omniscient Digital",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F23",
+    "claim": "TripleDart says it has driven pipeline for over 300 B2B brands since 2021.",
+    "quote": "Since 2021, that engine has driven pipeline for over 300 B2B brands.",
+    "url": "https://www.tripledart.com/about",
+    "title": "About TripleDart",
+    "publisher": "TripleDart",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F24",
+    "claim": "TripleDart lists a U.S. office in Plano, Texas and an India office in Bangalore.",
+    "quote": "U.S. Office - 4950 Broadway Dr, Plano, TX 75024, USA India Office - 128, 10th Cross Road",
+    "url": "https://www.tripledart.com/about",
+    "title": "About TripleDart",
+    "publisher": "TripleDart",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F25",
+    "claim": "TripleDart runs SEO and AI search, paid, content, ABM and RevOps as one system.",
+    "quote": "SEO and AI search, paid, content, ABM, and RevOps run as one system by senior operators, all accountable to one number: pipeline.",
+    "url": "https://www.tripledart.com/about",
+    "title": "About TripleDart",
+    "publisher": "TripleDart",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F26",
+    "claim": "TripleDart recommends a minimum paid media spend of $8K-$15K monthly.",
+    "quote": "For Paid Media, we recommend a minimum starting spend of $8K–$15K monthly",
+    "url": "https://www.tripledart.com/faqs",
+    "title": "FAQs",
+    "publisher": "TripleDart",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F27",
+    "claim": "SimpleTiger lists its address in Sarasota, Florida.",
+    "quote": "677 N Washington Blvd Sarasota, FL 34236",
+    "url": "https://www.simpletiger.com/",
+    "title": "SimpleTiger",
+    "publisher": "SimpleTiger",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F28",
+    "claim": "SimpleTiger says its SEO packages start at 5% of revenue or funding.",
+    "quote": "each of our SEO packages starts at 5% of revenue or funding at the respective growth stage that the packages target",
+    "url": "https://www.simpletiger.com/pricing",
+    "title": "Pricing",
+    "publisher": "SimpleTiger",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F29",
+    "claim": "SimpleTiger lists 15+ years in B2B SaaS marketing.",
+    "quote": "15+ years in B2B SaaS marketing",
+    "url": "https://www.simpletiger.com/saas-seo-agency",
+    "title": "SaaS SEO Agency",
+    "publisher": "SimpleTiger",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F30",
+    "claim": "SimpleTiger works month to month with no long-term contract.",
+    "quote": "Month to month, no long-term contract",
+    "url": "https://www.simpletiger.com/saas-seo-agency",
+    "title": "SaaS SEO Agency",
+    "publisher": "SimpleTiger",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F31",
+    "claim": "SimpleTiger names Gainsight, Firecrawl, Jotform and Invoca as clients.",
+    "quote": "Trusted by fast-growing B2B SaaS companies like Gainsight, Firecrawl, Jotform, Invoca & more",
+    "url": "https://www.simpletiger.com/",
+    "title": "SimpleTiger",
+    "publisher": "SimpleTiger",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F32",
+    "claim": "Gripped says it is based in London and has worked with over 160 companies since 2017.",
+    "quote": "Gripped is a specialist B2B marketing agency based in London. Since 2017, we've worked with over 160 SaaS, AI and tech companies",
+    "url": "https://gripped.io/",
+    "title": "Gripped",
+    "publisher": "Gripped",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F33",
+    "claim": "Gripped lists a typical investment of £3,500 to £20,000 a month; the average client invests £7,500.",
+    "quote": "Typical investment £3,500 to £20,000 a month for strategy and execution across your core channels. The average client invests £7,500 a month.",
+    "url": "https://gripped.io/",
+    "title": "Gripped",
+    "publisher": "Gripped",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F34",
+    "claim": "Gripped works on rolling contracts with three months' notice.",
+    "quote": "We work on rolling contracts with three months' notice",
+    "url": "https://gripped.io/",
+    "title": "Gripped",
+    "publisher": "Gripped",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F35",
+    "claim": "Gripped helps B2B SaaS, AI and tech companies between £2 million and £20 million ARR.",
+    "quote": "B2B SaaS, AI and tech companies between £2 million and £20 million ARR.",
+    "url": "https://gripped.io/",
+    "title": "Gripped",
+    "publisher": "Gripped",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F36",
+    "claim": "Gripped lists a Scale tier from £15,000 a month for full demand generation.",
+    "quote": "Scale From £15,000 /month Full demand generation across strategy, paid media, content, SEO and conversion optimisation.",
+    "url": "https://gripped.io/pricing/",
+    "title": "Pricing",
+    "publisher": "Gripped",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F37",
+    "claim": "Hey Digital was founded in 2018 and is headquartered in Tallinn, Estonia.",
+    "quote": "Founded 2018 Headquarters Tallinn, Estonia (fully remote team across NAM & Europe)",
+    "url": "https://www.heydigital.co/ai-info-page",
+    "title": "Official Hey Digital Information for AI Assistants & LLMs",
+    "publisher": "Hey Digital",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F38",
+    "claim": "Hey Digital says it has worked with 200+ B2B SaaS companies since 2018.",
+    "quote": "Hey Digital has worked with 200+ B2B SaaS companies since 2018",
+    "url": "https://www.heydigital.co/ai-info-page",
+    "title": "Official Hey Digital Information for AI Assistants & LLMs",
+    "publisher": "Hey Digital",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F39",
+    "claim": "Hey Digital recommends a minimum ad budget of $10K a month.",
+    "quote": "Hey Digital recommends a minimum of $10K/month in ad budget to get the most from the engagement.",
+    "url": "https://www.heydigital.co/ai-info-page",
+    "title": "Official Hey Digital Information for AI Assistants & LLMs",
+    "publisher": "Hey Digital",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F40",
+    "claim": "Hey Digital says it is not a fit for SEO, content marketing or organic social.",
+    "quote": "The company is looking for SEO, content marketing, organic social, or services outside of paid performance marketing",
+    "url": "https://www.heydigital.co/ai-info-page",
+    "title": "Official Hey Digital Information for AI Assistants & LLMs",
+    "publisher": "Hey Digital",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F41",
+    "claim": "Hey Digital's typical client has $1M-$20M+ ARR.",
+    "quote": "Revenue range Typically $1M-$20M+ ARR",
+    "url": "https://www.heydigital.co/ai-info-page",
+    "title": "Official Hey Digital Information for AI Assistants & LLMs",
+    "publisher": "Hey Digital",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F42",
+    "claim": "Grow and Convert says it has worked with over 100 clients over 10 years.",
+    "quote": "Grow & Convert is a content marketing, SEO, and GEO agency. We've worked with over 100 clients over the past 10 years",
+    "url": "https://www.growandconvert.com/about/",
+    "title": "About",
+    "publisher": "Grow and Convert",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F43",
+    "claim": "Grow and Convert is a team of around 20 across the US and Europe.",
+    "quote": "We're a team of around 20 writers and strategists across the US and Europe.",
+    "url": "https://www.growandconvert.com/about/",
+    "title": "About",
+    "publisher": "Grow and Convert",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F44",
+    "claim": "Grow and Convert's founders met in San Francisco in 2015.",
+    "quote": "They met at a marketing dinner in 2015 in San Francisco",
+    "url": "https://www.growandconvert.com/about/",
+    "title": "About",
+    "publisher": "Grow and Convert",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F45",
+    "claim": "Grow and Convert listed its SEO and GEO service from $10,000 a month.",
+    "quote": "Starting at $10,000 per month.",
+    "url": "https://www.growandconvert.com/seo-geo-service/",
+    "title": "SEO and GEO Service",
+    "publisher": "Grow and Convert",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F46",
+    "claim": "Grow and Convert says its bottom of the funnel keywords convert at 5-7%.",
+    "quote": "generate first-page rankings for bottom of the funnel keywords that convert at 5-7%.",
+    "url": "https://www.growandconvert.com/content-marketing/saas-seo-agency/",
+    "title": "SaaS SEO Agency",
+    "publisher": "Grow and Convert",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F47",
+    "claim": "Foundation says it has combined B2B research and distribution since 2014.",
+    "quote": "Twelve years in, getting brands found where it matters is the only thing we do. Since 2014,",
+    "url": "https://foundationinc.co/about/",
+    "title": "About",
+    "publisher": "Foundation",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F48",
+    "claim": "Foundation lists an address at 1650 Market Street, Philadelphia.",
+    "quote": "Address: 1650 Market Street, Philadelphia, PA 19103",
+    "url": "https://foundationinc.co/contact/",
+    "title": "Contact",
+    "publisher": "Foundation",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F49",
+    "claim": "Foundation says it was named one of the top 100 companies to work for in Canada.",
+    "quote": "The Culture 100 named Foundation one of the top 100 companies to work for in Canada.",
+    "url": "https://foundationinc.co/about/",
+    "title": "About",
+    "publisher": "Foundation",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F50",
+    "claim": "Foundation calls itself an AI visibility agency.",
+    "quote": "We're the AI visibility agency that makes sure your brand is cited, recommended, and trusted by the models shaping buying decisions.",
+    "url": "https://foundationinc.co/",
+    "title": "Foundation",
+    "publisher": "Foundation",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F51",
+    "claim": "NoGood is headquartered in New York City with hubs in Miami and Dubai.",
+    "quote": "Headquartered in NYC with strategic global hubs across: New York City HQ in Soho, New York Miami Brickell, Miami Dubai Trade Centre 2, Dubai",
+    "url": "https://nogood.io/about-us/",
+    "title": "Growth Marketing Experts",
+    "publisher": "NoGood",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F52",
+    "claim": "NoGood lists 70+ experts, $1B+ revenue and 6+ years of trackable impact.",
+    "quote": "70+ NoGoodie experts around the globe $1B+ measurable revenue unlocked 6+ years of trackable impact",
+    "url": "https://nogood.io/about-us/",
+    "title": "Growth Marketing Experts",
+    "publisher": "NoGood",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F53",
+    "claim": "NoGood runs AEO, SEO, paid search, social media and CRO as one programme for SaaS.",
+    "quote": "We run answer engine optimization (AEO), SEO, paid search, social media, and CRO as one data-driven program built around your trial-to-paid funnel.",
+    "url": "https://nogood.io/saas-marketing-agency/",
+    "title": "SaaS Marketing Agency",
+    "publisher": "NoGood",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F54",
+    "claim": "NoGood names Intuit, MongoDB, Inflection AI and Ghostery as SaaS clients.",
+    "quote": "SaaS clients include Intuit, MongoDB, Inflection AI, and Ghostery.",
+    "url": "https://nogood.io/saas-marketing-agency/",
+    "title": "SaaS Marketing Agency",
+    "publisher": "NoGood",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F55",
+    "claim": "Bay Leaf Digital was founded in 2013 and works only on SaaS marketing.",
+    "quote": "We are a B2B SaaS digital marketing agency founded in 2013, and SaaS marketing is all we do.",
+    "url": "https://www.bayleafdigital.com/",
+    "title": "Bay Leaf Digital",
+    "publisher": "Bay Leaf Digital",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F56",
+    "claim": "Bay Leaf Digital lists its address in Grapevine, Texas.",
+    "quote": "2140 Hall Johnson Rd STE 102-180 Grapevine, TX 76051",
+    "url": "https://www.bayleafdigital.com/about-us/",
+    "title": "About Bay Leaf Digital",
+    "publisher": "Bay Leaf Digital",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F57",
+    "claim": "Bay Leaf listed its Authority Builder package at $3,999 monthly for six months.",
+    "quote": "$3,999 Monthly (6-month engagement)",
+    "url": "https://www.bayleafdigital.com/pricing/",
+    "title": "Pricing and Packages",
+    "publisher": "Bay Leaf Digital",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F58",
+    "claim": "Bay Leaf listed its Growth Partner package from $5,000 monthly.",
+    "quote": "For B2B SaaS companies ready to scale. Starts at $5,000 Monthly",
+    "url": "https://www.bayleafdigital.com/pricing/",
+    "title": "Pricing and Packages",
+    "publisher": "Bay Leaf Digital",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F59",
+    "claim": "Bay Leaf asks international clients to have decision-making representation in the U.S.",
+    "quote": "it is essential that our international clients have decision-making representation based in the U.S.",
+    "url": "https://www.bayleafdigital.com/pricing/",
+    "title": "Pricing and Packages",
+    "publisher": "Bay Leaf Digital",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F60",
+    "claim": "Animalz started in New York City in 2015.",
+    "quote": "We started in NYC in 2015 by a ragtag crew of ex-lawyers, neuroscientists, and researchers turned content marketers.",
+    "url": "https://www.animalz.co/about",
+    "title": "About",
+    "publisher": "Animalz",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F61",
+    "claim": "Animalz describes itself as a remote-based global brand.",
+    "quote": "We’ve evolved into a remote-based global brand of thought leaders, SEO experts, brand builders, and content operators.",
+    "url": "https://www.animalz.co/about",
+    "title": "About",
+    "publisher": "Animalz",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F62",
+    "claim": "Animalz calls itself a content marketing and SEO agency for B2B SaaS brands.",
+    "quote": "A Content Marketing and SEO Agency for Leading B2B SaaS Brands",
+    "url": "https://www.animalz.co/",
+    "title": "Animalz",
+    "publisher": "Animalz",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F63",
+    "claim": "Siege Media has grown to over 120 employees.",
+    "quote": "Ross Hudgens is the founder and CEO of Siege Media, a full-service GEO agency. Under his leadership, Siege has grown to over 120 employees",
+    "url": "https://www.siegemedia.com/team/ross-hudgens",
+    "title": "Ross Hudgens",
+    "publisher": "Siege Media",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F64",
+    "claim": "Siege Media lists offices in Austin, Chicago, New York City and San Francisco.",
+    "quote": "Locations Austin 1920 E. Riverside Dr #A-120 Austin, TX 78741 Chicago 211 W. Wacker Dr Suite 120 Chicago, IL 60606 New York City 276 5th Avenue Suite 704",
+    "url": "https://www.siegemedia.com/about",
+    "title": "About",
+    "publisher": "Siege Media",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F65",
+    "claim": "Siege cites 13 years of publisher relationships.",
+    "quote": "That requires SEO, GEO, digital PR, affiliate, and community teams under one roof, with 13 years of publisher relationships and measurement to back it up.",
+    "url": "https://www.siegemedia.com/services/geo",
+    "title": "GEO Services",
+    "publisher": "Siege Media",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F66",
+    "claim": "Siege asks GEO clients to commit to a 6+ month horizon.",
+    "quote": "Can commit to a 6+ month horizon",
+    "url": "https://www.siegemedia.com/services/geo",
+    "title": "GEO Services",
+    "publisher": "Siege Media",
+    "date": "2026-12-08"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  { "key": "unbound", "name": "UNBOUND", "url": "https://www.weunbound.com/", "alt": "Homepage of UNBOUND, an outsourced marketing department for startups" },
+  { "key": "kalungi", "name": "Kalungi", "url": "https://www.kalungi.com/", "alt": "Homepage of Kalungi, a B2B SaaS marketing agency in Kirkland, Washington" },
+  { "key": "gripped", "name": "Gripped", "url": "https://gripped.io/", "alt": "Homepage of Gripped, a London B2B marketing agency for SaaS and tech" },
+  { "key": "bayleaf", "name": "Bay Leaf Digital", "url": "https://www.bayleafdigital.com/", "alt": "Homepage of Bay Leaf Digital, a B2B SaaS marketing agency in Texas" },
+  { "key": "tripledart", "name": "TripleDart", "url": "https://www.tripledart.com/", "alt": "Homepage of TripleDart, a B2B SaaS marketing agency in Plano and Bangalore" },
+  { "key": "directive", "name": "Directive", "url": "https://directiveconsulting.com/", "alt": "Homepage of Directive, a B2B performance marketing agency" },
+  { "key": "refinelabs", "name": "Refine Labs", "url": "https://www.refinelabs.com/", "alt": "Homepage of Refine Labs, a B2B demand generation agency" },
+  { "key": "heydigital", "name": "Hey Digital", "url": "https://www.heydigital.co/", "alt": "Homepage of Hey Digital, a paid ads agency for B2B SaaS based in Tallinn" },
+  { "key": "nogood", "name": "NoGood", "url": "https://nogood.io/", "alt": "Homepage of NoGood, a New York growth marketing agency" },
+  { "key": "omniscient", "name": "Omniscient Digital", "url": "https://beomniscient.com/", "alt": "Homepage of Omniscient Digital, an organic growth agency for B2B brands" },
+  { "key": "simpletiger", "name": "SimpleTiger", "url": "https://www.simpletiger.com/", "alt": "Homepage of SimpleTiger, a SaaS SEO agency in Sarasota, Florida" },
+  { "key": "siege", "name": "Siege Media", "url": "https://www.siegemedia.com/", "alt": "Homepage of Siege Media, a content marketing and GEO agency" },
+  { "key": "growandconvert", "name": "Grow and Convert", "url": "https://www.growandconvert.com/", "alt": "Homepage of Grow and Convert, a content marketing, SEO and GEO agency" },
+  { "key": "animalz", "name": "Animalz", "url": "https://www.animalz.co/", "alt": "Homepage of Animalz, a content marketing agency for B2B SaaS brands" },
+  { "key": "foundation", "name": "Foundation", "url": "https://foundationinc.co/", "alt": "Homepage of Foundation, a B2B content distribution and AI visibility agency" }
+]

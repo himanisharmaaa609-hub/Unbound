@@ -284,5 +284,57 @@
     "published": true,
     "words": 1677,
     "readMin": 8
+  },
+  {
+    "slug": "sprout-social-vs-hootsuite",
+    "title": "Sprout Social vs Hootsuite: Which Is Better?",
+    "description": "Hootsuite is better for solo marketers and small teams on a budget. Sprout Social is better for teams that need approval workflows. Prices checked 8 December 2026.",
+    "category": "Comparison",
+    "format": "comparison",
+    "keyword": "sprout social vs hootsuite",
+    "date": "2026-12-08",
+    "updated": "2026-12-08",
+    "published": true,
+    "words": 2085,
+    "readMin": 9
+  },
+  {
+    "slug": "b2b-saas-marketing-agencies",
+    "title": "15 Best B2B SaaS Marketing Agencies in 2027",
+    "description": "The best B2B SaaS marketing agencies for 2027, grouped by specialism, with locations, published prices and fit caveats quoted from each agency's own site.",
+    "category": "Listicle",
+    "format": "listicle",
+    "keyword": "best b2b saas marketing agencies",
+    "date": "2026-12-08",
+    "updated": "2026-12-08",
+    "published": true,
+    "words": 4187,
+    "readMin": 19
+  },
+  {
+    "slug": "b2b-saas-marketing-agencies-uk",
+    "title": "9 Best B2B SaaS Marketing Agencies in the UK (2027)",
+    "description": "The best B2B SaaS marketing agencies in the UK include Gripped, Team 4, Lever Digital and Rocket SaaS. Compare prices in pounds, fit by stage and UK data rules.",
+    "category": "Listicle",
+    "format": "listicle",
+    "keyword": "b2b saas marketing agencies uk",
+    "date": "2026-12-08",
+    "updated": "2026-12-08",
+    "published": true,
+    "words": 4196,
+    "readMin": 19
+  },
+  {
+    "slug": "b2b-saas-marketing-agencies-us",
+    "title": "12 Best B2B SaaS Marketing Agencies in the US (2027)",
+    "description": "The best B2B SaaS marketing agencies in the US include Kalungi, Directive, Refine Labs and Omniscient Digital. Compare cities, prices in USD and fit.",
+    "category": "Listicle",
+    "format": "listicle",
+    "keyword": "b2b saas marketing agencies us",
+    "date": "2026-12-08",
+    "updated": "2026-12-08",
+    "published": true,
+    "words": 4204,
+    "readMin": 19
   }
 ]
