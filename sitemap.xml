@@ -1,16 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.weunbound.com/</loc><priority>1.0</priority></url>
-  <url><loc>https://www.weunbound.com/contact/</loc><priority>0.6</priority></url>
-  <url><loc>https://www.weunbound.com/case-studies/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.weunbound.com/</loc><lastmod>2026-12-08</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.weunbound.com/contact/</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.weunbound.com/services/</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.weunbound.com/services/geo-aeo/</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.weunbound.com/services/seo/</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.weunbound.com/services/outsourced-marketing/</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.weunbound.com/services/fractional-cmo/</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.weunbound.com/services/social-media/</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.weunbound.com/services/pr/</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.weunbound.com/case-studies/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.weunbound.com/case-studies/bootcampguide/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.weunbound.com/blog/</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.weunbound.com/authors/deepak-sharma/</loc><lastmod>2026-12-08</lastmod><priority>0.5</priority></url>
   <url><loc>https://www.weunbound.com/blog/aeo-geo-agencies-india/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.weunbound.com/blog/aeo-vs-geo-vs-seo/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.weunbound.com/blog/digital-marketing-agencies-india/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.weunbound.com/blog/fractional-cmo-vs-full-time-cmo/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.weunbound.com/blog/geo-agencies/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.weunbound.com/blog/how-to-choose-an-seo-agency/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.weunbound.com/blog/in-house-vs-outsourced-marketing/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.weunbound.com/blog/outsourced-marketing-agencies-startups/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.weunbound.com/blog/seo-agencies-india/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.weunbound.com/blog/what-is-a-fractional-cmo/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.weunbound.com/blog/what-is-geo/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.weunbound.com/blog/best-free-social-media-scheduling-tools/</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.weunbound.com/blog/best-social-media-scheduling-tools/</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.weunbound.com/blog/best-social-media-tools-for-agencies/</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>

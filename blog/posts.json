@@ -193,5 +193,83 @@
     "published": true,
     "words": 2198,
     "readMin": 10
+  },
+  {
+    "slug": "what-is-geo",
+    "title": "What Is Generative Engine Optimisation (GEO)?",
+    "description": "Generative engine optimisation (GEO) is the work of getting a brand named and cited in AI answers from ChatGPT, Gemini, Perplexity and Google AI Overviews.",
+    "category": "Guide",
+    "format": "guide",
+    "keyword": "what is generative engine optimisation",
+    "date": "2026-12-08",
+    "updated": "2026-12-08",
+    "published": true,
+    "words": 1618,
+    "readMin": 7
+  },
+  {
+    "slug": "aeo-vs-geo-vs-seo",
+    "title": "AEO vs GEO vs SEO: What Is the Difference?",
+    "description": "SEO wins rankings in search results, AEO wins the direct answer, and GEO wins mentions inside AI answers. All three share the same base of clear, trusted content.",
+    "category": "Comparison",
+    "format": "comparison",
+    "keyword": "aeo vs geo vs seo",
+    "date": "2026-12-08",
+    "updated": "2026-12-08",
+    "published": true,
+    "words": 1772,
+    "readMin": 8
+  },
+  {
+    "slug": "how-to-choose-an-seo-agency",
+    "title": "How to Choose an SEO Agency in India",
+    "description": "Choose an SEO agency in India by goal, method and reporting: ask set questions, reject ranking guarantees, compare pricing models and add AI search to the brief.",
+    "category": "Guide",
+    "format": "guide",
+    "keyword": "how to choose an seo agency in india",
+    "date": "2026-12-08",
+    "updated": "2026-12-08",
+    "published": true,
+    "words": 1621,
+    "readMin": 7
+  },
+  {
+    "slug": "in-house-vs-outsourced-marketing",
+    "title": "In-House vs Outsourced Marketing: Which Is Better?",
+    "description": "Outsourced marketing suits startups that need many skills fast. In-house suits stable budgets and complex products. A hybrid often works best for Indian firms.",
+    "category": "Comparison",
+    "format": "comparison",
+    "keyword": "in-house vs outsourced marketing",
+    "date": "2026-12-08",
+    "updated": "2026-12-08",
+    "published": true,
+    "words": 1739,
+    "readMin": 8
+  },
+  {
+    "slug": "what-is-a-fractional-cmo",
+    "title": "What Is a Fractional CMO and When Do You Need One?",
+    "description": "A fractional CMO is a part-time senior marketing leader on contract. Startups hire one when marketing outgrows the founder but a full-time CMO is too early.",
+    "category": "Guide",
+    "format": "guide",
+    "keyword": "what is a fractional cmo",
+    "date": "2026-12-08",
+    "updated": "2026-12-08",
+    "published": true,
+    "words": 1632,
+    "readMin": 7
+  },
+  {
+    "slug": "fractional-cmo-vs-full-time-cmo",
+    "title": "Fractional CMO vs Full-Time CMO: Which Fits Your Startup?",
+    "description": "A fractional CMO is a part-time leader on contract; a full-time CMO is a permanent executive. Most startups start fractional and switch as the team grows.",
+    "category": "Comparison",
+    "format": "comparison",
+    "keyword": "fractional cmo vs full time cmo",
+    "date": "2026-12-08",
+    "updated": "2026-12-08",
+    "published": true,
+    "words": 1615,
+    "readMin": 7
   }
 ]
