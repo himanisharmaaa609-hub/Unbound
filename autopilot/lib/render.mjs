@@ -252,7 +252,14 @@ export function renderPost(slug, { drafts = false } = {}) {
 
   const s = shell({ depth: 2, title: `${meta.title} · UNBOUND`, description: meta.description, canonical: url, ogImage: og, ogType: 'article', jsonld, noindex: !row.published, active: true });
   const toc = r.headings.filter((h) => h.level === 2);
-  const related = visible(rows, drafts).filter((p) => p.slug !== slug).slice(0, 3);
+  // Related posts: same topic first (shared meaningful words in slug, title and keyword), newest as tie-break.
+  const STOP = new Set(['best', 'the', 'for', 'and', 'in', 'of', 'a', 'to', 'vs', 'what', 'is', 'how', 'are', 'which', 'your', 'india', 'tools', 'alternatives']);
+  const toks = (r) => new Set(`${r.slug} ${r.title} ${r.keyword || ''} ${/social|buffer|hootsuite|later|metricool|sprout|zoho/.test(r.slug) ? 'socialtools' : 'agencytopic'}`.toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 2 && !STOP.has(w)));
+  const mine = toks({ ...row, keyword: meta.keyword });
+  const related = visible(rows, drafts).filter((p) => p.slug !== slug)
+    .map((p, i) => ({ p, i, score: [...toks(p)].filter((w) => mine.has(w)).length }))
+    .sort((a, b) => b.score - a.score || b.p.date.localeCompare(a.p.date) || a.i - b.i)
+    .slice(0, 3).map((x) => x.p);
   const inline = (t) => renderMarkdown(t, { origin: ORIGIN }).html.replace(/^<p>|<\/p>$/g, '');
 
   const html = `${s.before}<main id="top" class="bp">

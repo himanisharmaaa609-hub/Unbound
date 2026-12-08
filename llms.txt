@@ -20,6 +20,16 @@ UNBOUND is based in India. Brands work with UNBOUND through a monthly brand part
 - Creative and design: campaign ideas, design and video, brand identity, templates.
 - Tech-savvy: AI integrated into research, content, media and reporting. Monthly report delivered as a PPT deck.
 
+## Service pages
+
+- [All services](https://www.weunbound.com/services/): Every UNBOUND service, planned by one senior-led team on one retainer.
+- [GEO and AEO agency in India](https://www.weunbound.com/services/geo-aeo/): Generative and answer engine optimisation to get brands cited in ChatGPT, Perplexity and Google AI Overviews.
+- [SEO agency in India](https://www.weunbound.com/services/seo/): Technical SEO, SEM, content that ranks and a lead engine that turns search traffic into leads.
+- [Outsourced marketing agency for startups](https://www.weunbound.com/services/outsourced-marketing/): A full outsourced marketing department on one retainer, from fractional CMO to website.
+- [Fractional CMO services in India](https://www.weunbound.com/services/fractional-cmo/): Senior marketing leadership for positioning, go-to-market and measurement, with the team that runs the plan.
+- [Social media marketing agency in India](https://www.weunbound.com/services/social-media/): Social strategy, content and reels, creators, community management and paid social.
+- [PR agency for startups in India](https://www.weunbound.com/services/pr/): Media relations, press launches, founder profiling, crisis communication and reputation management.
+
 ## Case studies
 
 - [BootcampGuide: Google clicks up 567%, impressions up 859%, month on month](https://www.weunbound.com/case-studies/bootcampguide/)
