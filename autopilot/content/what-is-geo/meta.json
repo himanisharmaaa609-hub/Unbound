@@ -1,0 +1,35 @@
+{
+  "slug": "what-is-geo",
+  "title": "What Is Generative Engine Optimisation (GEO)?",
+  "description": "Generative engine optimisation (GEO) is the work of getting a brand named and cited in AI answers from ChatGPT, Gemini, Perplexity and Google AI Overviews.",
+  "category": "Guide",
+  "format": "guide",
+  "keyword": "what is generative engine optimisation",
+  "coverAlt": "Cover for the article What Is Generative Engine Optimisation (GEO)",
+  "faq": [
+    {
+      "q": "Is GEO the same as AEO?",
+      "a": "Generative engine optimisation (GEO) and answer engine optimisation (AEO) both aim to get a brand into AI answers. Agencies such as iPullRank and NoGood treat the two terms as one discipline, though some use AEO for featured snippets and voice answers as well."
+    },
+    {
+      "q": "Does GEO replace SEO?",
+      "a": "No. Seer Interactive calls SEO and GEO two different but complementary channels, and says a strong SEO base is one of the best starting points for GEO. AI tools still need to crawl, read and trust a website."
+    },
+    {
+      "q": "How long does GEO take to work?",
+      "a": "Expect months rather than weeks. Siege Media, for example, asks GEO clients to commit to a horizon of six months or more. Fixing wrong facts about a brand can show up sooner than new mentions."
+    },
+    {
+      "q": "Which AI tools does GEO cover?",
+      "a": "GEO usually covers ChatGPT, Gemini, Claude, Perplexity, Microsoft Copilot and Google AI Overviews. Pick the tools your buyers actually use and track a fixed set of prompts in each one."
+    },
+    {
+      "q": "Can a startup do GEO without an agency?",
+      "a": "Yes. A small team can list buyer questions, check AI answers, fix wrong facts on its own site and rewrite key pages to answer questions directly. Outside help becomes useful when PR, reviews and tracking need regular work."
+    }
+  ],
+  "cta": {
+    "heading": "Want your brand named in AI answers?",
+    "text": "UNBOUND plans GEO alongside SEO, content and PR, as your outsourced marketing department on one retainer."
+  }
+}

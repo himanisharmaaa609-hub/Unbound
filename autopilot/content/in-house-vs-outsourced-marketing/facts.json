@@ -1,0 +1,182 @@
+[
+  {
+    "id": "F1",
+    "claim": "Kalungi says full in-house SaaS marketing coverage needs 8 to 12 hires costing $558k+ a year.",
+    "quote": "Requires 8–12 hires to cover all capabilities. $558k+ annual cost before taxes/benefits. 6–12 month ramp time. High mis-hire risk.",
+    "url": "https://www.kalungi.com/services/full-service",
+    "title": "Full Service B2B SaaS Marketing",
+    "publisher": "Kalungi",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F2",
+    "claim": "Kalungi says outsourcing marketing to it typically costs less than a full-time team.",
+    "quote": "When you outsource your Marketing function to Kalungi, you will typically pay less than hiring a marketing team of full-time employees.",
+    "url": "https://www.kalungi.com/faq",
+    "title": "FAQ about Kalungi",
+    "publisher": "Kalungi",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F3",
+    "claim": "Kalungi says full-service clients spend 2 to 5 hours a week on reviews and syncs.",
+    "quote": "You’ll spend 2-5 hours per week on exec reviews and syncs.",
+    "url": "https://www.kalungi.com/services/full-service",
+    "title": "Full Service B2B SaaS Marketing",
+    "publisher": "Kalungi",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F4",
+    "claim": "Kalungi calls a 6 to 12 month engagement a good minimum.",
+    "quote": "To have a maximum impact a 6-12 month engagement is a good minimum.",
+    "url": "https://www.kalungi.com/faq",
+    "title": "FAQ about Kalungi",
+    "publisher": "Kalungi",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F5",
+    "claim": "Kalungi offers to help clients hire and train a permanent in-house team later.",
+    "quote": "When the time is right, we’ll help you find, hire, and train your permanent in-house team",
+    "url": "https://www.kalungi.com/services/saas-cmo",
+    "title": "SaaS CMO-as-a-Service",
+    "publisher": "Kalungi",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F6",
+    "claim": "upGrowth estimates a three-person in-house SEO team in India at INR 32 to 52 lakh a year in salary.",
+    "quote": "Total salary band: INR 32-52 lakh per year before you have spent a rupee on tools.",
+    "url": "https://upgrowth.in/agency-vs-in-house-seo-roi-comparison-india/",
+    "title": "Agency vs In-House SEO: Which Model Drives Better ROI for Indian Businesses in 2026?",
+    "publisher": "upGrowth",
+    "date": "2026-07-03"
+  },
+  {
+    "id": "F7",
+    "claim": "upGrowth says a new SEO hire needs 60 to 90 days before producing publishable output.",
+    "quote": "A new SEO hire, even a strong one, needs 60-90 days to understand your product, your ICP, and your existing content inventory before producing output worth publishing.",
+    "url": "https://upgrowth.in/agency-vs-in-house-seo-roi-comparison-india/",
+    "title": "Agency vs In-House SEO: Which Model Drives Better ROI for Indian Businesses in 2026?",
+    "publisher": "upGrowth",
+    "date": "2026-07-03"
+  },
+  {
+    "id": "F8",
+    "claim": "upGrowth puts the average tenure of an SEO professional in India at 18 to 24 months.",
+    "quote": "The average tenure of an SEO professional in India right now sits between 18 and 24 months.",
+    "url": "https://upgrowth.in/agency-vs-in-house-seo-roi-comparison-india/",
+    "title": "Agency vs In-House SEO: Which Model Drives Better ROI for Indian Businesses in 2026?",
+    "publisher": "upGrowth",
+    "date": "2026-07-03"
+  },
+  {
+    "id": "F9",
+    "claim": "upGrowth puts full-service SEO agency retainers in India at INR 80,000 to INR 3 lakh a month.",
+    "quote": "A full-service SEO agency in India covering technical SEO, content, and link-building runs INR 80,000 to INR 3 lakh per month",
+    "url": "https://upgrowth.in/agency-vs-in-house-seo-roi-comparison-india/",
+    "title": "Agency vs In-House SEO: Which Model Drives Better ROI for Indian Businesses in 2026?",
+    "publisher": "upGrowth",
+    "date": "2026-07-03"
+  },
+  {
+    "id": "F10",
+    "claim": "upGrowth's hybrid model pairs an in-house SEO owner with an agency for technical work and scale.",
+    "quote": "one in-house SEO owner or head of content for brand context and internal alignment, with an agency managing technical SEO, link acquisition, and content scaling.",
+    "url": "https://upgrowth.in/agency-vs-in-house-seo-roi-comparison-india/",
+    "title": "Agency vs In-House SEO: Which Model Drives Better ROI for Indian Businesses in 2026?",
+    "publisher": "upGrowth",
+    "date": "2026-07-03"
+  },
+  {
+    "id": "F11",
+    "claim": "upGrowth says in a hybrid model the agency keeps work going when an in-house hire leaves.",
+    "quote": "When an in-house SEO leaves, the agency maintains program continuity while the replacement hire ramps.",
+    "url": "https://upgrowth.in/agency-vs-in-house-seo-roi-comparison-india/",
+    "title": "Agency vs In-House SEO: Which Model Drives Better ROI for Indian Businesses in 2026?",
+    "publisher": "upGrowth",
+    "date": "2026-07-03"
+  },
+  {
+    "id": "F12",
+    "claim": "upGrowth lists less direct control and possible culture misalignment as agency drawbacks.",
+    "quote": "Less direct control, potential misalignment with company culture.",
+    "url": "https://upgrowth.in/diy-agency-in-house-digital-marketing-costs-roi/",
+    "title": "DIY vs Agency vs In-House Digital Marketing: Costs and ROI",
+    "publisher": "upGrowth",
+    "date": "2025-11-20"
+  },
+  {
+    "id": "F13",
+    "claim": "upGrowth lists agency hidden costs: onboarding, strategy revisions, reporting delays and extra fees.",
+    "quote": "Onboarding, strategy revisions, reporting delays, and extra fees for additional services.",
+    "url": "https://upgrowth.in/diy-agency-in-house-digital-marketing-costs-roi/",
+    "title": "DIY vs Agency vs In-House Digital Marketing: Costs and ROI",
+    "publisher": "upGrowth",
+    "date": "2025-11-20"
+  },
+  {
+    "id": "F14",
+    "claim": "upGrowth lists full control, direct communication and alignment as in-house advantages.",
+    "quote": "Full control, direct communication, deep alignment with business strategy.",
+    "url": "https://upgrowth.in/diy-agency-in-house-digital-marketing-costs-roi/",
+    "title": "DIY vs Agency vs In-House Digital Marketing: Costs and ROI",
+    "publisher": "upGrowth",
+    "date": "2025-11-20"
+  },
+  {
+    "id": "F15",
+    "claim": "upGrowth says adding channels in-house requires hiring more staff.",
+    "quote": "Adding new channels or campaigns requires hiring more staff.",
+    "url": "https://upgrowth.in/diy-agency-in-house-digital-marketing-costs-roi/",
+    "title": "DIY vs Agency vs In-House Digital Marketing: Costs and ROI",
+    "publisher": "upGrowth",
+    "date": "2025-11-20"
+  },
+  {
+    "id": "F16",
+    "claim": "upGrowth says few in-house teams have deep expertise across all digital marketing channels.",
+    "quote": "Digital marketing spans SEO, paid media, content marketing, CRO, social media, email, and analytics. Few in-house teams have deep expertise across all these areas",
+    "url": "https://upgrowth.in/digital-marketing-agency-vs-in-house/",
+    "title": "Digital Marketing Agency vs In-House Team",
+    "publisher": "upGrowth",
+    "date": "2025-12-17"
+  },
+  {
+    "id": "F17",
+    "claim": "TripleDart says agencies scale on short notice while in-house teams need hiring cycles.",
+    "quote": "Agencies scale up or down with your needs on short notice. In-house teams require hiring cycles and training investment to expand.",
+    "url": "https://www.tripledart.com/blog/inhouse-vs-agency",
+    "title": "In-House SEO vs Agency",
+    "publisher": "TripleDart",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F18",
+    "claim": "TripleDart says in-house teams know the business deeply but lack breadth.",
+    "quote": "In-house teams know your business deeply but lack breadth.",
+    "url": "https://www.tripledart.com/blog/inhouse-vs-agency",
+    "title": "In-House SEO vs Agency",
+    "publisher": "TripleDart",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F19",
+    "claim": "TripleDart says many B2B firms keep strategy in-house and outsource execution.",
+    "quote": "Many B2B companies combine both, keeping strategy in-house while outsourcing execution to an agency for the strongest results.",
+    "url": "https://www.tripledart.com/blog/inhouse-vs-agency",
+    "title": "In-House SEO vs Agency",
+    "publisher": "TripleDart",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F20",
+    "claim": "upGrowth says an in-house SEO close to developers can ship technical fixes within one sprint.",
+    "quote": "An in-house SEO with a trusted relationship with the dev team can get a schema markup change, a canonical tag fix, or a Core Web Vitals optimization prioritized and shipped within a single sprint.",
+    "url": "https://upgrowth.in/agency-vs-in-house-seo-roi-comparison-india/",
+    "title": "Agency vs In-House SEO: Which Model Drives Better ROI for Indian Businesses in 2026?",
+    "publisher": "upGrowth",
+    "date": "2026-07-03"
+  }
+]

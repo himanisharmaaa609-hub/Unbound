@@ -1,0 +1,191 @@
+[
+  {
+    "id": "F1",
+    "claim": "Google's algorithms weigh query words, page relevance and usability, source expertise, location and settings.",
+    "quote": "Search algorithms look at many factors and signals, including the words of your query, relevance and usability of pages, expertise of sources, and your location and settings.",
+    "url": "https://www.google.com/search/howsearchworks/how-search-works/ranking-results/",
+    "title": "How Does Google Determine Ranking Results - Google Search",
+    "publisher": "Google",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F2",
+    "claim": "Google says links or references from prominent websites are one quality factor.",
+    "quote": "one of the factors used to determine quality is understanding if other prominent websites link or refer to the content.",
+    "url": "https://www.google.com/search/howsearchworks/how-search-works/ranking-results/",
+    "title": "How Does Google Determine Ranking Results - Google Search",
+    "publisher": "Google",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F3",
+    "claim": "Google looks at page experience, such as mobile-friendly content that loads quickly.",
+    "quote": "our systems look at page experience aspects like mobile-friendly content that loads quickly",
+    "url": "https://www.google.com/search/howsearchworks/how-search-works/ranking-results/",
+    "title": "How Does Google Determine Ranking Results - Google Search",
+    "publisher": "Google",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F4",
+    "claim": "Google says featured snippets prominently display a page's description.",
+    "quote": "Featured snippets are where we prominently display a page's description",
+    "url": "https://www.google.com/search/howsearchworks/features/",
+    "title": "Features - How Google Search Works",
+    "publisher": "Google",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F5",
+    "claim": "Google says featured snippets especially help people on mobile or searching by voice.",
+    "quote": "It’s especially helpful for those on mobile or searching by voice.",
+    "url": "https://www.google.com/search/howsearchworks/features/",
+    "title": "Features - How Google Search Works",
+    "publisher": "Google",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F6",
+    "claim": "NoGood defines AEO as getting a brand cited and recommended in AI-generated answers.",
+    "quote": "Answer engine optimization (AEO) is the practice of getting your brand cited and recommended in AI-generated answers.",
+    "url": "https://nogood.io/answer-engine-optimization-aeo/",
+    "title": "Answer Engine Optimization (AEO) Services",
+    "publisher": "NoGood",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F7",
+    "claim": "NoGood says AEO builds on SEO but targets the answer itself.",
+    "quote": "AEO builds on SEO but targets the answer itself, where searchers asking high-intent questions are often closer to buying.",
+    "url": "https://nogood.io/answer-engine-optimization-aeo/",
+    "title": "Answer Engine Optimization (AEO) Services",
+    "publisher": "NoGood",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F8",
+    "claim": "NoGood says GEO usually means AI chat tools, while AEO also covers AI Overviews and voice.",
+    "quote": "GEO usually refers to generative AI chat tools, while AEO also covers Google AI Overviews, AI Mode, and voice assistants, and focuses on being the recommended answer.",
+    "url": "https://nogood.io/answer-engine-optimization-aeo/",
+    "title": "Answer Engine Optimization (AEO) Services",
+    "publisher": "NoGood",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F9",
+    "claim": "NoGood treats AEO and GEO as one discipline.",
+    "quote": "At NoGood, we treat them as one discipline.",
+    "url": "https://nogood.io/answer-engine-optimization-aeo/",
+    "title": "Answer Engine Optimization (AEO) Services",
+    "publisher": "NoGood",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F10",
+    "claim": "iPullRank says GEO and AEO are the same thing with different names.",
+    "quote": "They’re the same thing, just with different names.",
+    "url": "https://ipullrank.com/services/geo",
+    "title": "Generative Engine Optimization (GEO) Services - iPullRank",
+    "publisher": "iPullRank",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F11",
+    "claim": "iPullRank defines GEO as optimising a site and content for AI search visibility.",
+    "quote": "In a nutshell, GEO (Generative Engine Optimization) is the strategy for optimizing your website and content for visibility in AI Search.",
+    "url": "https://ipullrank.com/services/geo",
+    "title": "Generative Engine Optimization (GEO) Services - iPullRank",
+    "publisher": "iPullRank",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F12",
+    "claim": "iPullRank says citation choice rests on trust signals, clarity and depth, not rankings.",
+    "quote": "From everything retrieved, the model chooses which sources to actually cite or draw from in its answer, and that choice is based on trust signals, clarity, and depth, not rankings.",
+    "url": "https://ipullrank.com/services/geo",
+    "title": "Generative Engine Optimization (GEO) Services - iPullRank",
+    "publisher": "iPullRank",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F13",
+    "claim": "iPullRank cites Zip Tie data: a top-ten ranking gives a 25% chance of an AI Overview.",
+    "quote": "They showed that if you rank in the top ten, you have a twenty five percent chance of being in the AI overview.",
+    "url": "https://ipullrank.com/services/geo",
+    "title": "Generative Engine Optimization (GEO) Services - iPullRank",
+    "publisher": "iPullRank",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F14",
+    "claim": "Seer calls SEO and GEO two different but complementary channels.",
+    "quote": "SEO and GEO are two different channels. But they are incredibly complementary.",
+    "url": "https://www.seerinteractive.com/generative-engine-optimization",
+    "title": "Generative Engine Optimization - Updated August 2026",
+    "publisher": "Seer Interactive",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F15",
+    "claim": "Seer says a strong SEO foundation is one of the best starting points for GEO.",
+    "quote": "A strong SEO foundation is still one of the best starting points for GEO.",
+    "url": "https://www.seerinteractive.com/generative-engine-optimization",
+    "title": "Generative Engine Optimization - Updated August 2026",
+    "publisher": "Seer Interactive",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F16",
+    "claim": "First Page Sage says high Google and Bing rankings strongly influence AI recommendations.",
+    "quote": "High rankings on Google and Bing have a big influence on how highly companies appear in generative AI recommendations",
+    "url": "https://firstpagesage.com/generative-engine-optimization/",
+    "title": "Generative Engine Optimization (GEO) Services | First Page Sage",
+    "publisher": "First Page Sage",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F17",
+    "claim": "NoGood measures mention frequency, citation rate, share of voice, sentiment accuracy and recommendation position.",
+    "quote": "On the AI side: mention frequency, citation rate, share of voice versus competitors, sentiment accuracy and position in recommendations.",
+    "url": "https://nogood.io/answer-engine-optimization-aeo/",
+    "title": "Answer Engine Optimization (AEO) Services",
+    "publisher": "NoGood",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F18",
+    "claim": "Siege tracks LLM share of voice in category prompts monthly.",
+    "quote": "LLM share of voice in your category prompts, tracked monthly",
+    "url": "https://www.siegemedia.com/services/geo",
+    "title": "Generative Engine Optimization (GEO) Services",
+    "publisher": "Siege Media",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F19",
+    "claim": "Siege tests each asset for ranking, links and AI visibility, so one piece pays three ways.",
+    "quote": "When all three line up, one piece of work pays for itself three ways.",
+    "url": "https://www.siegemedia.com/services/geo",
+    "title": "Generative Engine Optimization (GEO) Services",
+    "publisher": "Siege Media",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F20",
+    "claim": "Seer says LLMs gather information from site content, PR, social presence and reviews.",
+    "quote": "It has introduced new platforms (LLMs) that aggregate information from all over the web, including your site content, your PR, your social presence, your reviews.",
+    "url": "https://www.seerinteractive.com/generative-engine-optimization",
+    "title": "Generative Engine Optimization - Updated August 2026",
+    "publisher": "Seer Interactive",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "F21",
+    "claim": "iPullRank notes LLM output is probabilistic, so answers can differ every time.",
+    "quote": "the output of LLMs is probabilistic, meaning the answers you receive can be different every time.",
+    "url": "https://ipullrank.com/services/geo",
+    "title": "Generative Engine Optimization (GEO) Services - iPullRank",
+    "publisher": "iPullRank",
+    "date": "2026-12-08"
+  }
+]

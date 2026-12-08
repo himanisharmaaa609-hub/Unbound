@@ -1,0 +1,35 @@
+{
+  "slug": "aeo-vs-geo-vs-seo",
+  "title": "AEO vs GEO vs SEO: What Is the Difference?",
+  "description": "SEO wins rankings in search results, AEO wins the direct answer, and GEO wins mentions inside AI answers. All three share the same base of clear, trusted content.",
+  "category": "Comparison",
+  "format": "comparison",
+  "keyword": "aeo vs geo vs seo",
+  "coverAlt": "Cover for the article AEO vs GEO vs SEO: What Is the Difference",
+  "faq": [
+    {
+      "q": "Is SEO still worth doing if AI answers are growing?",
+      "a": "Yes. Seer Interactive says a strong SEO foundation is one of the best starting points for GEO, and First Page Sage says high Google and Bing rankings influence AI recommendations. AI tools still need to crawl and trust a site."
+    },
+    {
+      "q": "Are AEO and GEO the same thing?",
+      "a": "Mostly. iPullRank says they are the same thing with different names, and NoGood treats them as one discipline. AEO also covers featured snippets and voice answers, while GEO is used mostly for AI chat tools."
+    },
+    {
+      "q": "Does a small business need separate SEO, AEO and GEO agencies?",
+      "a": "Usually not. The three share the same pages, facts and PR, so one team running them together avoids repeated work. Ask any agency how it reports rankings and AI mentions in the same report."
+    },
+    {
+      "q": "How do I check whether my brand appears in AI answers?",
+      "a": "List the questions buyers ask, then ask each one in ChatGPT, Gemini, Perplexity and Google. Record which brands and sources appear, and repeat the check every month, because AI answers change between runs."
+    },
+    {
+      "q": "Which metric matters most for GEO?",
+      "a": "Start with accuracy and mention rate: whether AI tools name your brand and describe it correctly. Then add share of voice against competitors and AI referral traffic, and tie both to leads and sales."
+    }
+  ],
+  "cta": {
+    "heading": "Want one plan for search and AI answers?",
+    "text": "UNBOUND runs SEO, GEO and AEO together with content and PR, as your outsourced marketing department on one retainer."
+  }
+}
