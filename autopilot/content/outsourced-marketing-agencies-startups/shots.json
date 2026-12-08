@@ -1,0 +1,11 @@
+[
+  { "key": "unbound", "name": "UNBOUND", "url": "https://www.weunbound.com/", "alt": "Homepage of UNBOUND, an outsourced marketing department for startups" },
+  { "key": "upgrowth", "name": "upGrowth", "url": "https://upgrowth.in/", "alt": "Homepage of upGrowth, a Pune growth marketing company" },
+  { "key": "tripledart", "name": "TripleDart", "url": "https://www.tripledart.com/", "alt": "Homepage of TripleDart, a B2B SaaS marketing agency" },
+  { "key": "piperocket", "name": "PipeRocket Digital", "url": "https://piperocket.digital/", "alt": "Homepage of PipeRocket Digital, a Chennai B2B SaaS marketing agency" },
+  { "key": "digiveritaz", "name": "DigiVeritaz", "url": "https://www.digiveritaz.com/", "alt": "Homepage of DigiVeritaz, a Mumbai digital marketing agency" },
+  { "key": "91ninjas", "name": "91Ninjas", "url": "https://91ninjas.com/", "alt": "Homepage of 91Ninjas, a growth marketing partner for B2B SaaS" },
+  { "key": "kalungi", "name": "Kalungi", "url": "https://www.kalungi.com/", "alt": "Homepage of Kalungi, a B2B SaaS marketing agency" },
+  { "key": "nogood", "name": "NoGood", "url": "https://nogood.io/", "alt": "Homepage of NoGood, a New York growth marketing agency" },
+  { "key": "kurve", "name": "Kurve", "url": "https://kurve.co.uk/", "alt": "Homepage of Kurve, a London app growth agency" }
+]
