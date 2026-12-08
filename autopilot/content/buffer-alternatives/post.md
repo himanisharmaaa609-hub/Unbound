@@ -42,7 +42,7 @@ Zoho Social makes the most sense for a startup that already runs Zoho tools for 
 
 SocialPilot bulk scheduling handles 500+ posts at once [F19]. SocialPilot sends automated PDF reports straight to an email inbox [F20]. The SocialPilot agency pitch covers managing 100+ social media accounts [F21]. The SocialPilot Premium plan adds client approval and white label reports for agencies [F22].
 
-SocialPilot Essentials is listed at $21 a month billed annually, against a $30 monthly figure [F23]. SocialPilot Essentials includes 7 social accounts and 1 user [F24].
+SocialPilot Essentials is listed at $25.50 a month billed annually, against a $30 monthly figure [F23]. SocialPilot Essentials includes 7 social accounts and 1 user [F24].
 
 The honest limitation: SocialPilot Essentials allows only 1 user [F24]. Client approval and white label reports sit on the Premium plan, not the entry plan [F22]. A team of two or more that serves clients should budget for a higher tier.
 
@@ -90,7 +90,7 @@ Sprout Social fits a startup after a funding round, when the board asks what soc
 |---|---|---|---|
 | Metricool | Reports and a free start | Free plan for 1 brand, no LinkedIn or Twitter | From $20 a month |
 | Zoho Social | Flat pricing and CRM link | Free plan for 1 brand, 6 channels | See Zoho pricing page |
-| SocialPilot | Small agencies | Not listed here | $21 a month billed annually |
+| SocialPilot | Small agencies | Not listed here | $25.50 a month billed annually |
 | Later | Visual D2C brands | 14-day trial | $18.75 a month billed yearly |
 | Hootsuite | Many accounts, bulk posts | 14-day trial | $69 a month, one user |
 | Sprout Social | Reporting for leadership | 30-day trial | $79 per seat a month billed yearly |

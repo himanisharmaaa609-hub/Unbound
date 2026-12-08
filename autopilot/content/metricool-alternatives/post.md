@@ -52,9 +52,9 @@ Zoho Social also covers some less common networks. Zoho Social supports Arattai 
 
 SocialPilot sends automated reports in PDF format straight to an email inbox [F20]. Automated reports save time for a lean team that sends a monthly update to leadership. SocialPilot Premium adds client approval and white label reports [F23]. White label reports carry the user's own branding instead of SocialPilot's.
 
-SocialPilot Essentials was listed at $21 a month billed annually on 6 December 2026, against a list price of $30 [F21]. SocialPilot Essentials includes seven social accounts and one user [F22].
+SocialPilot Essentials was listed at $25.50 a month billed annually on 8 December 2026, against a list price of $30 [F21]. SocialPilot Essentials includes seven social accounts and one user [F22].
 
-**Limitation:** SocialPilot Essentials allows only one user [F22]. A startup with a founder and a marketer who both post will need a higher plan. The $21 price also needs annual billing [F21].
+**Limitation:** SocialPilot Essentials allows only one user [F22]. A startup with a founder and a marketer who both post will need a higher plan. The $25.50 price also needs annual billing [F21].
 
 ## 4. Later: best for visual content and link in bio
 
@@ -92,7 +92,7 @@ Sprout Social Essentials was listed at $79 per seat a month billed yearly on 6 D
 |---|---|---|---|
 | Buffer | LinkedIn on a tight budget | Free plan, three channels | $5 a month per channel |
 | Zoho Social | Teams on Zoho CRM | Free plan, one brand | Flat price, every teammate included |
-| SocialPilot | Bulk posting and PDF reports | Check vendor site | $21 a month, billed annually |
+| SocialPilot | Bulk posting and PDF reports | Check vendor site | $25.50 a month, billed annually |
 | Later | Visual content and link in bio | 14-day trial | $18.75 a month, billed yearly |
 | Hootsuite | Larger teams, many networks | 14-day trial | $69 a month, one user |
 | Sprout Social | Analytics for leadership | 30-day trial | $79 per seat a month, billed yearly |

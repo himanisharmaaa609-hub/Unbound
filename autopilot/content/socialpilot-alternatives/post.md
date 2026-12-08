@@ -2,7 +2,7 @@ The best SocialPilot alternatives for a freelancer or small agency are Metricool
 
 ## Why teams look beyond SocialPilot
 
-[SocialPilot](https://www.socialpilot.co/) is a social media scheduling tool built with agencies in mind. Its bulk scheduling handles 500+ posts on the calendar at once [F1]. SocialPilot also pitches agency management of 100+ social media accounts [F2]. The Essentials plan was listed at $21 a month billed annually, against a $30 list price, on 6 December 2026 [F3]. SocialPilot Essentials includes 7 social media accounts and 1 user [F4]. Client approval and white label reports sit on the Premium plan [F5]. SocialPilot also emails automated PDF reports [F6].
+[SocialPilot](https://www.socialpilot.co/) is a social media scheduling tool built with agencies in mind. Its bulk scheduling handles 500+ posts on the calendar at once [F1]. SocialPilot also pitches agency management of 100+ social media accounts [F2]. The Essentials plan was listed at $25.50 a month billed annually, against a $30 list price, on 8 December 2026 [F3]. SocialPilot Essentials includes 7 social media accounts and 1 user [F4]. Client approval and white label reports sit on the Premium plan [F5]. SocialPilot also emails automated PDF reports [F6].
 
 A freelancer may still look elsewhere for a few reasons. The entry plan covers one person, so a growing team has to move up a tier. Client approval and branded reports are not on the entry plan. Some teams also want a free plan to trial a tool with a client before they commit. Others need deeper analytics, influencer tools or a link-in-bio page in the same place.
 

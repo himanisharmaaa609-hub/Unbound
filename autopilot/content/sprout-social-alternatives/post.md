@@ -42,7 +42,7 @@ Zoho Social makes the most sense for a brand that already runs sales on Zoho CRM
 
 Reporting is where SocialPilot helps a busy marketing lead. SocialPilot sends automated PDF reports straight to the email inbox [F13]. SocialPilot Premium adds client approval and white label reports, which helps if an outside agency works on your account [F14]. SocialPilot also pitches agency management of 100+ social media accounts [F15].
 
-On 6 December 2026, SocialPilot Essentials was listed at $21 a month billed annually, against a $30 list price, in US dollars [F16]. SocialPilot Essentials includes 7 social accounts and 1 user [F17].
+On 8 December 2026, SocialPilot Essentials was listed at $25.50 a month billed annually, against a $30 monthly price, in US dollars [F16]. SocialPilot Essentials includes 7 social accounts and 1 user [F17].
 
 SocialPilot works well for a brand that runs several product lines or regional pages. A marketing lead can plan a month of posts in one sitting and send a tidy report to the founder. The agency features also help if you hand some of the work to an outside team later.
 
@@ -101,7 +101,7 @@ Buffer suits a team that posts on a small set of channels and wants a short setu
 | Tool | Best for | Free option | Listed starting price (6 Dec 2026) |
 |---|---|---|---|
 | Zoho Social | Teams that want every teammate included | Free plan and 15-day trial | See pricing page |
-| SocialPilot | Bulk publishing and agency reports | Check pricing page | $21 a month billed annually |
+| SocialPilot | Bulk publishing and agency reports | Check pricing page | $25.50 a month billed annually |
 | Metricool | Analytics on a tight budget | Free plan for 1 brand | From $20 a month |
 | Hootsuite | Large teams that need scale | 14-day trial | $69 a month, one user |
 | Later | Visual and creator-led brands | 14-day trial | $18.75 a month billed yearly |

@@ -82,11 +82,11 @@ Later Starter was listed at $18.75 a month billed yearly on 6 December 2026 [F27
 
 ## 7. SocialPilot: founders who expect to manage many accounts
 
-[SocialPilot](https://www.socialpilot.co/) is a paid social media scheduling and management tool that also pitches agency use. SocialPilot suits a founder who already runs several brands or plans to manage accounts for partners. SocialPilot Essentials was listed at $21 a month billed annually, against a $30 list price, on 6 December 2026 [F30].
+[SocialPilot](https://www.socialpilot.co/) is a paid social media scheduling and management tool that also pitches agency use. SocialPilot suits a founder who already runs several brands or plans to manage accounts for partners. SocialPilot Essentials was listed at $25.50 a month billed annually, against a $30 list price, on 8 December 2026 [F30].
 
 SocialPilot Essentials includes 7 social media accounts and 1 user [F31]. SocialPilot says its calendar can handle more than 500 posts scheduled at once [F32]. SocialPilot also sends automated PDF reports to your email inbox [F33]. Emailed reports help a founder who wants to share results with an investor or a co-founder without logging in.
 
-**Honest limitation:** SocialPilot appears in this list without a free plan or a stated trial length. The entry price of $21 a month assumes annual billing [F30], and the plan includes only 1 user [F31].
+**Honest limitation:** SocialPilot appears in this list without a free plan or a stated trial length. The entry price of $25.50 a month assumes annual billing [F30], and the plan includes only 1 user [F31].
 
 ## Quick comparison
 
@@ -98,7 +98,7 @@ SocialPilot Essentials includes 7 social media accounts and 1 user [F31]. Social
 | Sprout Social | Funded teams planning to scale | 30-day free trial, no credit card | $79 per seat a month, billed yearly |
 | Hootsuite | Bulk scheduling | 14-day free trial | $69 a month, one user |
 | Later | Instagram and creator-led brands | 14-day free trial | $18.75 a month, billed yearly |
-| SocialPilot | Many accounts and reports | Not covered here | $21 a month, billed annually |
+| SocialPilot | Many accounts and reports | Not covered here | $25.50 a month, billed annually |
 
 ## How to choose
 

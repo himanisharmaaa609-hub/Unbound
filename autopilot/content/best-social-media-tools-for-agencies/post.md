@@ -22,7 +22,7 @@ SocialPilot covers the core agency jobs in one place.
 - **Automated reports:** SocialPilot sends automated PDF reports straight to the email inbox [F3].
 - **Client approval and white label reports:** SocialPilot's Premium plan lists client approval and white label reports, along with bulk scheduling and advanced analytics [F4]. A white label report carries the agency's branding instead of the tool's branding.
 
-SocialPilot Essentials was listed at $21 a month billed annually, against a $30 list price, on 6 December 2026 [F5]. SocialPilot describes Essentials as a plan for professionals who work independently [F5].
+SocialPilot Essentials was listed at $25.50 a month billed annually, against a $30 list price, on 8 December 2026 [F5]. SocialPilot describes Essentials as a plan for professionals who work independently [F5].
 
 The honest limitation is the entry plan. SocialPilot Essentials includes 7 social media accounts and 1 user [F6]. A freelancer with two or three clients can fit inside that limit. An agency that needs client approval and white label reports should look at the Premium plan instead [F4].
 
@@ -105,7 +105,7 @@ The limitation is per-channel pricing at scale. Buffer charges per channel on bo
 
 | Tool | Best for | Free option | Listed starting price (6 Dec 2026) |
 |---|---|---|---|
-| SocialPilot | Agencies needing client approval and white-label reports | Not listed | $21 a month, billed annually |
+| SocialPilot | Agencies needing client approval and white-label reports | Not listed | $25.50 a month, billed annually |
 | Metricool | Freelancers and small agencies on a budget | Free plan for 1 brand | From $20 a month |
 | Zoho Social | Growing teams that want flat pricing | Free plan for 1 brand, 15-day trial | Check the pricing page |
 | Hootsuite | Larger agencies with many accounts | 14-day trial | $69 a month, one user |

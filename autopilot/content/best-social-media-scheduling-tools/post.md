@@ -67,7 +67,7 @@ SocialPilot's bulk scheduling lets you manage a calendar with 500+ posts schedul
 
 SocialPilot's Premium plan adds client approval and white label reports [F33]. White label reports carry your brand instead of SocialPilot's, which matters for agencies sending reports to clients.
 
-SocialPilot Essentials is listed at $21 a month billed annually, against a $30 monthly list price [F31]. SocialPilot Essentials includes 7 social media accounts and 1 user [F32].
+SocialPilot Essentials is listed at $25.50 a month billed annually, against a $30 monthly list price [F31]. SocialPilot Essentials includes 7 social media accounts and 1 user [F32].
 
 **The limitation:** SocialPilot Essentials allows only 1 user [F32]. A team of two or more people will need a higher plan. Client approval and white label reports also sit on the Premium plan, not on Essentials [F33].
 
@@ -101,7 +101,7 @@ Sprout Social Essentials is listed at $79 per seat a month billed yearly, or $99
 | Metricool | Founders who want analytics | Free plan, 1 brand, no LinkedIn | From $20 a month |
 | Later | Visual and creator-led brands | 14-day trial | $18.75 a month, billed yearly |
 | Zoho Social | Growing teams, flat pricing | Free plan, 1 brand, 6 channels | Not quoted here |
-| SocialPilot | Agencies and multi-brand teams | None quoted here | $21 a month, billed annually |
+| SocialPilot | Agencies and multi-brand teams | None quoted here | $25.50 a month, billed annually |
 | Hootsuite | Mid-sized teams | 14-day trial | $69 a month, one user |
 | Sprout Social | Large teams | 30-day trial | $79 per seat a month, billed yearly |
 

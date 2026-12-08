@@ -58,7 +58,7 @@ Metricool Starter was listed from $20 a month on 6 December 2026 [F19]. Metricoo
 
 SocialPilot's bulk scheduling can place 500+ posts on the social calendar at once [F23]. SocialPilot sends automated PDF reports straight to an email inbox [F24]. SocialPilot Premium adds client approval and white label reports, which let an agency put its own brand on the reports [F25].
 
-SocialPilot Essentials was listed at $21 a month billed annually, against a $30 list price, on 6 December 2026 [F26]. SocialPilot Essentials includes 7 social media accounts [F27].
+SocialPilot Essentials was listed at $25.50 a month billed annually, against a $30 list price, on 8 December 2026 [F26]. SocialPilot Essentials includes 7 social media accounts [F27].
 
 **Limitation:** SocialPilot Essentials includes only 1 user [F27]. A team used to Zoho Social's flat plan, where every teammate is included, should check which SocialPilot plan covers its full team [F3].
 
@@ -100,7 +100,7 @@ Later Starter was listed at $18.75 a month billed yearly on 6 December 2026 [F41
 |---|---|---|---|
 | Buffer | Small teams wanting simple scheduling | Free plan, up to 3 channels | $5 a month per channel |
 | Metricool | Budget teams that want analytics | Free plan, 1 brand, no LinkedIn or Twitter | From $20 a month |
-| SocialPilot | Agencies managing many accounts | Check the vendor's site | $21 a month billed annually |
+| SocialPilot | Agencies managing many accounts | Check the vendor's site | $25.50 a month billed annually |
 | Hootsuite | Larger teams needing automation | 14-day free trial | $69 a month, one user |
 | Sprout Social | Teams reporting to leadership | 30-day free trial | $79 per seat a month billed yearly |
 | Later | Visual and D2C brands | 14-day free trial | $18.75 a month billed yearly |
