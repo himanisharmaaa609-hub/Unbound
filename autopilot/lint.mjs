@@ -25,7 +25,7 @@ const FOUNDERS = /\b(?:(?:unbound'?s?|our) (?:co-?)?founders?|(?:co-?)?founders?
 const LEAN = /^(this|that|these|those|it|they|such)\s+(is|are|was|were|means|helps|makes|gives|lets|can|will|has|have|matters)\b/i;
 const ALLOWED_ABBR = new Set(['AI', 'UNBOUND', 'CEO', 'CMO', 'USA', 'UK', 'FAQ', 'URL', 'HTML', 'PDF', 'API', 'II', 'III', 'IV', 'OK', 'TV', 'B2B', 'B2C', 'D2C', 'SaaS', 'GST', 'INR', 'USD', 'PR']);
 const CATEGORY = { guide: 'Guide', listicle: 'Listicle', comparison: 'Comparison', news: 'News' };
-const SITE_LINKS = new Set(['/', '/contact/', '/#book', '/#services', '/#story', '/#usp', '/blog/']);
+const SITE_LINKS = new Set(['/', '/contact/', '/#book', '/#services', '/#story', '/#usp', '/blog/', '/case-studies/', '/case-studies/bootcampguide/', '/services/geo-aeo/', '/services/seo/', '/services/outsourced-marketing/', '/services/fractional-cmo/', '/services/social-media/', '/services/pr/']);
 
 // Paragraphs and list items first, then sentences inside each.
 const sentencesOf = (text) => text.split(/\n\s*\n|\n(?=\s*(?:[-*]|\d+\.)\s)/)

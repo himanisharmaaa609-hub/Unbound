@@ -39,7 +39,7 @@ The house rules for every article on weunbound.com/blog. Rule IDs are referenced
 ## L: links
 
 - **L1.** Official homepage link on each named product's first mention in the body, never in headings. External links are https only. The renderer adds `nofollow noopener noreferrer` and opens them in a new tab.
-- **L2.** Internal links only to `/`, `/contact/`, `/#book`, `/#services`, `/blog/` and live posts listed in `blog/posts.json` with `"published": true`. At least one internal link per post.
+- **L2.** Internal links only to `/`, `/contact/`, `/#book`, `/#services`, `/blog/`, `/case-studies/`, `/case-studies/bootcampguide/`, the service pages `/services/geo-aeo/`, `/services/seo/`, `/services/outsourced-marketing/`, `/services/fractional-cmo/`, `/services/social-media/`, `/services/pr/`, and live posts listed in `blog/posts.json` with `"published": true`. At least one internal link per post.
 - **L3.** No affiliate links and no tracking parameters.
 
 ## I: images

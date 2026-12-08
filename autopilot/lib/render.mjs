@@ -115,7 +115,7 @@ function shell({ depth, title, description, canonical, ogImage, ogType = 'websit
   const extra = [
     noindex ? '<meta name="robots" content="noindex">' : '',
     `<link rel="alternate" type="application/rss+xml" title="UNBOUND Insights" href="${ORIGIN}/blog/feed.xml">`,
-    `<link rel="stylesheet" href="${prefix}css/blog.css?v=bp5">`,
+    `<link rel="stylesheet" href="${prefix}css/blog.css?v=bp7">`,
     ...jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`),
   ].filter(Boolean).join('\n');
   before = before.replace('</head>', `${extra}\n</head>`);
@@ -270,7 +270,7 @@ ${row.published ? '' : '<div class="bp-draft wrap"><b>Draft preview.</b> This po
     <a class="bp-pref-pill" href="${PREF_URL}" target="_blank" rel="noopener"><span class="bp-pref-g">${G_SVG}</span>Add as a preferred source on Google</a>
   </div>
 </header>
-${cover ? `<figure class="bp-cover wrap"><img src="cover.webp" alt="${esc(meta.coverAlt || meta.title)}" width="1600" height="1000" fetchpriority="high" decoding="async"></figure>` : ''}
+${cover ? `<figure class="bp-cover wrap"><img src="cover.webp" alt="${esc(meta.coverAlt || meta.title)}" width="1600" height="900" fetchpriority="high" decoding="async"></figure>` : ''}
 <div class="bp-layout wrap${toc.length > 2 ? '' : ' no-toc'}">
   ${toc.length > 2 ? `<aside class="bp-toc" aria-label="On this page"><p class="bp-rail-k">On this page</p><ol>${toc.map((h) => `<li><a href="#${h.id}" data-toc>${inline(h.text)}</a></li>`).join('')}</ol></aside>` : ''}
   <div class="bp-body">
@@ -301,7 +301,7 @@ ${related.length ? `<section class="bp-related wrap" aria-labelledby="more"><h2 
 function card(p, base) {
   const hasCover = existsSync(path.join(blogDir(p.slug), 'cover.webp'));
   return `<a class="bp-card" href="${base}${p.slug}/">` +
-    (hasCover ? `<span class="bp-card-img"><img src="${base}${p.slug}/cover.webp" alt="" width="1600" height="1000" loading="lazy" decoding="async"></span>` : '') +
+    (hasCover ? `<span class="bp-card-img"><img src="${base}${p.slug}/cover.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></span>` : '') +
     `<span class="bp-card-cat">${esc(p.category)}${p.published ? '' : ' · draft'}</span><b>${esc(p.title)}</b><span class="bp-card-desc">${esc(p.description)}</span>` +
     `<span class="bp-card-meta">${esc(authorInfo().name)} · ${longDate(p.date)} · ${p.readMin} min read</span></a>`;
 }

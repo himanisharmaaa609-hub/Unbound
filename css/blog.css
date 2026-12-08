@@ -285,3 +285,9 @@
 }
 .bp-av.has-photo{background:var(--bg-2);overflow:hidden;padding:0}
 .bp-av.has-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;border-radius:50%}
+/* v6: Obsidian covers, compact */
+.bp-article .bp-cover{max-width:1040px;margin-bottom:clamp(36px,4vw,56px)}
+.bp-article .bp-cover img{aspect-ratio:16/9;border-radius:22px}
+.bp-card-img{aspect-ratio:16/9}
+.bp-article .bp-cover{max-width:880px}
+.bp-article .bp-cover img{border-radius:18px;box-shadow:0 0 0 1px rgba(10,10,11,.05),0 24px 60px -36px rgba(10,10,11,.3)}
