@@ -66,15 +66,15 @@
   },
   {
     "slug": "sprout-social-alternatives",
-    "title": "What Are the Best Sprout Social Alternatives?",
-    "description": "The best Sprout Social alternatives are Zoho Social, SocialPilot, Metricool, Hootsuite, Later and Buffer, for teams that want analytics without per-seat costs.",
+    "title": "Best Sprout Social Alternatives and Competitors",
+    "description": "The main Sprout Social competitors and alternatives are Zoho Social, SocialPilot, Metricool, Hootsuite, Later and Buffer. See prices and who each one suits.",
     "category": "Listicle",
     "format": "listicle",
     "keyword": "sprout social alternatives",
     "date": "2026-12-06",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "published": true,
-    "words": 1905,
+    "words": 1908,
     "readMin": 9
   },
   {
@@ -271,5 +271,18 @@
     "published": true,
     "words": 1615,
     "readMin": 7
+  },
+  {
+    "slug": "what-is-unbound",
+    "title": "What Is UNBOUND? The Outsourced Marketing Agency",
+    "description": "UNBOUND is an outsourced marketing agency at weunbound.com. One retainer covers a fractional CMO, brand, PR, social media, SEO, content and website work.",
+    "category": "Guide",
+    "format": "guide",
+    "keyword": "unbound agency",
+    "date": "2026-12-08",
+    "updated": "2026-12-08",
+    "published": true,
+    "words": 1677,
+    "readMin": 8
   }
 ]
