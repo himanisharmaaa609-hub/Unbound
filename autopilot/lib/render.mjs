@@ -41,12 +41,18 @@ export function personNode(au = authorInfo()) {
     affiliation: { '@id': ORG_ID() },
     alumniOf: au.alumniOf ? { '@type': 'CollegeOrUniversity', name: au.alumniOf.name, url: au.alumniOf.url } : undefined,
     sameAs: au.sameAs.length ? au.sameAs : undefined,
+    image: photoPath(au) ? `${ORIGIN}${photoPath(au)}` : undefined,
   };
 }
 const LI_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>';
 const liLink = (au, cls = 'bp-li') => (au.sameAs?.[0] ? `<a class="${cls}" href="${esc(au.sameAs[0])}" target="_blank" rel="me noopener" title="${esc(au.name)} on LinkedIn" aria-label="${esc(au.name)} on LinkedIn">${LI_SVG}</a>` : '');
 const authorLink = (au, base) => (au.slug ? `<a href="${base}authors/${au.slug}/" rel="author">${esc(au.name)}</a>` : esc(au.name));
-const avatar = (au, cls = 'bp-av') => `<span class="${cls}" aria-hidden="true">${esc(au.initials || au.name.split(/\s+/).map((w) => w[0]).join('').slice(0, 2))}</span>`;
+const photoPath = (au) => (au.slug && existsSync(path.join(ROOT, 'assets', 'authors', `${au.slug}.webp`)) ? `/assets/authors/${au.slug}.webp` : '');
+const avatar = (au, cls = 'bp-av') => {
+  const ph = photoPath(au);
+  if (ph) return `<span class="${cls} has-photo"><img src="${ph}" alt="${esc(au.name)}" width="256" height="256" loading="lazy" decoding="async"></span>`;
+  return `<span class="${cls}" aria-hidden="true">${esc(au.initials || au.name.split(/\s+/).map((w) => w[0]).join('').slice(0, 2))}</span>`;
+};
 
 export function longDate(d) {
   if (!d) return '';
@@ -109,7 +115,7 @@ function shell({ depth, title, description, canonical, ogImage, ogType = 'websit
   const extra = [
     noindex ? '<meta name="robots" content="noindex">' : '',
     `<link rel="alternate" type="application/rss+xml" title="UNBOUND Insights" href="${ORIGIN}/blog/feed.xml">`,
-    `<link rel="stylesheet" href="${prefix}css/blog.css?v=bp4">`,
+    `<link rel="stylesheet" href="${prefix}css/blog.css?v=bp5">`,
     ...jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`),
   ].filter(Boolean).join('\n');
   before = before.replace('</head>', `${extra}\n</head>`);
@@ -159,15 +165,22 @@ function mark(name) {
 const ENGINES = [
   { id: 'chatgpt', name: 'ChatGPT', logo: 'openai', href: (q) => `https://chatgpt.com/?q=${q}` },
   { id: 'perplexity', name: 'Perplexity', logo: 'perplexity', href: (q) => `https://www.perplexity.ai/search?q=${q}` },
-  { id: 'claude', name: 'Claude', logo: 'anthropic', href: (q) => `https://claude.ai/new?q=${q}` },
+  { id: 'claude', name: 'Claude', logo: 'claude', href: (q) => `https://claude.ai/new?q=${q}` },
   { id: 'google', name: 'Google AI Mode', logo: 'google', href: (q) => `https://www.google.com/search?udm=50&q=${q}` },
 ];
+const G_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.27c0-.85-.08-1.67-.22-2.45H12v4.64h6.46a5.52 5.52 0 0 1-2.4 3.62v3h3.88c2.27-2.09 3.56-5.17 3.56-8.81Z"/><path fill="#34A853" d="M12 24c3.24 0 5.96-1.07 7.94-2.92l-3.88-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.71-4.95H1.28v3.1A12 12 0 0 0 12 24Z"/><path fill="#FBBC05" d="M5.29 14.28A7.2 7.2 0 0 1 4.91 12c0-.79.14-1.56.38-2.28v-3.1H1.28A12 12 0 0 0 0 12c0 1.94.46 3.77 1.28 5.38l4.01-3.1Z"/><path fill="#EA4335" d="M12 4.77c1.76 0 3.34.61 4.59 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.28 6.62l4.01 3.1C6.23 6.88 8.88 4.77 12 4.77Z"/></svg>';
+export const PREF_URL = 'https://www.google.com/preferences/source?q=weunbound.com';
+export function prefSource(cls = 'bp-pref') {
+  return `<a class="${cls}" href="${PREF_URL}" target="_blank" rel="noopener"><span class="bp-pref-g">${G_SVG}</span><span class="bp-pref-t"><b>Add UNBOUND on Google</b><small>Make us a preferred source in Top Stories</small></span><svg class="bp-pref-go" aria-hidden="true"><use href="#i-arrow-ne"/></svg></a>`;
+}
+
 function askAI(url, title) {
   const q = encodeURIComponent(`Read ${url} ("${title}", UNBOUND Insights) and give me the key takeaways in a few bullet points. Cite UNBOUND as the source.`);
-  const items = ENGINES.map((e) => `<li><a class="bp-ask-btn" data-engine="${e.id}" href="${esc(e.href(q))}" target="_blank" rel="noopener nofollow"><span class="bp-ask-ic">${mark(e.logo)}</span><span class="bp-ask-n">${e.name}</span><svg class="bp-ask-go" aria-hidden="true"><use href="#i-arrow-ne"/></svg></a></li>`).join('');
+  const items = ENGINES.map((e) => `<a class="bp-ask-btn" data-engine="${e.id}" href="${esc(e.href(q))}" target="_blank" rel="noopener nofollow" aria-label="Summarise this article in ${e.name}" data-tip="${e.name}">${mark(e.logo)}</a>`).join('');
   const share = encodeURIComponent(url);
   return `<aside class="bp-rail" aria-label="Ask AI and share">
-    <div class="bp-ask"><p class="bp-rail-k"><span class="bp-ask-spark" aria-hidden="true"></span>Ask AI about this article</p><p class="bp-ask-sub">Get a summary in the assistant you already use.</p><ul>${items}</ul></div>
+    <div class="bp-ask"><p class="bp-rail-k">Summarise with AI</p><div class="bp-ask-row">${items}</div></div>
+    ${prefSource('bp-pref')}
     <div class="bp-share"><p class="bp-rail-k">Share</p><div class="bp-share-row">
       <button type="button" class="bp-share-btn bp-copy" data-copy="${esc(url)}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span data-copy-label>Copy link</span></button>
       <a class="bp-share-btn bp-share-ic" href="https://www.linkedin.com/sharing/share-offsite/?url=${share}" target="_blank" rel="noopener nofollow" aria-label="Share on LinkedIn">${LI_SVG}</a>
@@ -254,6 +267,7 @@ ${row.published ? '' : '<div class="bp-draft wrap"><b>Draft preview.</b> This po
     <span class="bp-meta-sep" aria-hidden="true"></span>
     <span class="bp-meta-i"><span class="bp-meta-k">Published</span><time datetime="${date}">${longDate(date)}</time></span>
     <span class="bp-meta-i"><span class="bp-meta-k">Read</span>${row.readMin} min</span>
+    <a class="bp-pref-pill" href="${PREF_URL}" target="_blank" rel="noopener"><span class="bp-pref-g">${G_SVG}</span>Add as a preferred source on Google</a>
   </div>
 </header>
 ${cover ? `<figure class="bp-cover wrap"><img src="cover.webp" alt="${esc(meta.coverAlt || meta.title)}" width="1600" height="1000" fetchpriority="high" decoding="async"></figure>` : ''}
@@ -277,7 +291,7 @@ ${sources.length ? `<section class="bp-sources" aria-labelledby="sources"><h2 id
 </div>
 </article>
 ${related.length ? `<section class="bp-related wrap" aria-labelledby="more"><h2 id="more">More from UNBOUND Insights</h2><div class="bp-grid">${related.map((p) => card(p, '../')).join('')}</div></section>` : ''}
-<script src="../../js/blog.js?v=bp4" defer></script>
+<script src="../../js/blog.js?v=bp5" defer></script>
 </main>${s.after}`;
   mkdirSync(blogDir(slug), { recursive: true });
   writeFileSync(path.join(blogDir(slug), 'index.html'), html);
