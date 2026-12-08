@@ -1,0 +1,15 @@
+[
+  { "key": "unbound", "name": "UNBOUND", "url": "https://www.weunbound.com/", "alt": "UNBOUND homepage, an outsourced marketing department for startups" },
+  { "key": "schbang", "name": "Schbang", "url": "https://www.schbang.com/", "alt": "Schbang homepage, a creative, media and technology agency" },
+  { "key": "watconsult", "name": "WATConsult", "url": "https://www.watconsult.com/", "alt": "WATConsult homepage, a digital agency that is part of Dentsu Creative" },
+  { "key": "socialbeat", "name": "Social Beat", "url": "https://www.socialbeat.in/", "alt": "Social Beat homepage, a digital marketing agency founded in 2012" },
+  { "key": "bcwebwise", "name": "BC Web Wise", "url": "https://www.bcwebwise.com/", "alt": "BC Web Wise homepage, an independent full-service digital agency" },
+  { "key": "gozoop", "name": "Gozoop", "url": "https://www.gozoop.com/", "alt": "Gozoop homepage, a creative and customer experience company in Mumbai" },
+  { "key": "grapes", "name": "Grapes Worldwide", "url": "https://www.grapesworldwide.com/", "alt": "Grapes Worldwide homepage, an AI-first creative media agency" },
+  { "key": "webenza", "name": "Webenza", "url": "https://www.webenza.com/", "alt": "Webenza homepage, a digital marketing agency based in Bengaluru" },
+  { "key": "ethinos", "name": "Ethinos", "url": "https://www.ethinos.com/", "alt": "Ethinos Digital Marketing homepage, a B2B and omnichannel agency" },
+  { "key": "pinstorm", "name": "Pinstorm", "url": "https://www.pinstorm.com/", "alt": "Pinstorm homepage, an outcome-based marketing firm in Mumbai" },
+  { "key": "pagetraffic", "name": "PageTraffic", "url": "https://www.pagetraffic.com/", "alt": "PageTraffic homepage, an SEO company with an office in New Delhi" },
+  { "key": "wildnet", "name": "Wildnet Technologies", "url": "https://www.wildnettechnologies.com/", "alt": "Wildnet Technologies homepage, an SEO and digital marketing company in Noida" },
+  { "key": "upgrowth", "name": "upGrowth", "url": "https://upgrowth.in/", "alt": "upGrowth homepage, a GEO-first growth marketing agency in Pune" }
+]

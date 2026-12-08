@@ -1,0 +1,13 @@
+[
+  { "key": "unbound", "name": "UNBOUND", "url": "https://www.weunbound.com/", "alt": "Homepage of UNBOUND, an outsourced marketing department for startups" },
+  { "key": "seer", "name": "Seer Interactive", "url": "https://www.seerinteractive.com/", "alt": "Homepage of Seer Interactive, a Philadelphia digital marketing agency" },
+  { "key": "ipullrank", "name": "iPullRank", "url": "https://ipullrank.com/", "alt": "Homepage of iPullRank, an AI search and content marketing agency" },
+  { "key": "siege", "name": "Siege Media", "url": "https://www.siegemedia.com/", "alt": "Homepage of Siege Media, a content-led GEO agency" },
+  { "key": "firstpagesage", "name": "First Page Sage", "url": "https://firstpagesage.com/", "alt": "Homepage of First Page Sage, an SEO and GEO agency" },
+  { "key": "gofish", "name": "Go Fish Digital", "url": "https://gofishdigital.com/", "alt": "Homepage of Go Fish Digital, a digital marketing agency in Raleigh" },
+  { "key": "nogood", "name": "NoGood", "url": "https://nogood.io/", "alt": "Homepage of NoGood, a New York growth marketing agency" },
+  { "key": "exposureninja", "name": "Exposure Ninja", "url": "https://exposureninja.com/", "alt": "Homepage of Exposure Ninja, a UK search marketing agency" },
+  { "key": "riseatseven", "name": "Rise at Seven", "url": "https://riseatseven.com/", "alt": "Homepage of Rise at Seven, a search-first content marketing agency" },
+  { "key": "evergreen", "name": "Evergreen Media", "url": "https://www.evergreen.media/", "alt": "Homepage of Evergreen Media, an SEO and GEO agency in Innsbruck" },
+  { "key": "studiohawk", "name": "StudioHawk", "url": "https://studiohawk.com.au/", "alt": "Homepage of StudioHawk, an SEO and AI search agency in Melbourne" }
+]

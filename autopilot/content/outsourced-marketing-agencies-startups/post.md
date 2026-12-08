@@ -18,7 +18,7 @@ UNBOUND suits a founder who wants one partner to own strategy and execution acro
 
 ## 2. upGrowth: funded Indian startups that want a part-time CMO
 
-[upGrowth](https://upgrowth.in/) is a growth company based in Pune [F1]. The company works with funded startups and mid-market firms across India, the United Arab Emirates (UAE) and the Gulf Cooperation Council (GCC) region [F1]. upGrowth says it has operated since 2017 and was incorporated in 2018 [F2].
+[upGrowth](https://upgrowth.in/) is a growth company based in Pune [F1]. The company serves funded startups and mid-market firms in India, the United Arab Emirates and the wider Gulf region [F1]. The upGrowth team says it has operated since 2017 and was incorporated in 2018 [F2].
 
 {{SHOT:upgrowth}}
 
@@ -52,7 +52,7 @@ PipeRocket suits an Indian SaaS startup selling to US buyers that wants a small,
 
 ## 5. DigiVeritaz: Indian founders who need a part-time marketing leader
 
-[DigiVeritaz](https://www.digiveritaz.com/) is a digital marketing agency that runs CMO consulting from its Mumbai headquarters, with fractional CMO clients across India, the UK, the UAE and the US [F14]. DigiVeritaz lists 6+ years of active work on its CMO page [F17].
+[DigiVeritaz](https://www.digiveritaz.com/) is a digital marketing agency that runs CMO consulting from its Mumbai headquarters [F14]. The firm lists fractional CMO clients across India, the UK, the United Arab Emirates and the US [F14]. DigiVeritaz lists 6+ years of active work on its CMO page [F17].
 
 {{SHOT:digiveritaz}}
 
