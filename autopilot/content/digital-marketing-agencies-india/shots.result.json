@@ -1,0 +1,23 @@
+{
+  "capturedAt": "2026-12-08",
+  "ok": [
+    "unbound",
+    "schbang",
+    "watconsult",
+    "socialbeat",
+    "bcwebwise",
+    "gozoop",
+    "grapes",
+    "webenza",
+    "ethinos",
+    "pinstorm",
+    "wildnet"
+  ],
+  "failed": [
+    {
+      "key": "pagetraffic",
+      "name": "PageTraffic",
+      "reason": "HTTP 403"
+    }
+  ]
+}
