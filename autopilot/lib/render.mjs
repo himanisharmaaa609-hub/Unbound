@@ -119,7 +119,7 @@ function shell({ depth, title, description, canonical, ogImage, ogType = 'websit
     ...jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`),
   ].filter(Boolean).join('\n');
   before = before.replace('</head>', `${extra}\n</head>`);
-  if (active) before = before.replace(/(<a href="[^"]*blog\/" title="Insights")/, '$1 class="is-active"');
+  if (active) before = before.replace(/(<a href="[^"]*blog\/" title="Blog")/, '$1 class="is-active"');
   return { before, after, prefix };
 }
 
@@ -235,7 +235,7 @@ export function renderPost(slug, { drafts = false } = {}) {
     {
       '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: `${ORIGIN}/` },
-        { '@type': 'ListItem', position: 2, name: 'Insights', item: `${ORIGIN}/blog/` },
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: `${ORIGIN}/blog/` },
         { '@type': 'ListItem', position: 3, name: meta.title, item: url },
       ],
     },
@@ -266,7 +266,7 @@ export function renderPost(slug, { drafts = false } = {}) {
 ${row.published ? '' : '<div class="bp-draft wrap"><b>Draft preview.</b> This post is not live yet and is hidden from search engines.</div>\n'}<article class="bp-article">
 <div class="bp-progress" aria-hidden="true"><i data-progress></i></div>
 <header class="bp-hero wrap">
-  <nav class="bp-crumbs" aria-label="Breadcrumb"><a href="../">Insights</a><span aria-hidden="true">/</span><span>${esc(meta.category)}</span></nav>
+  <nav class="bp-crumbs" aria-label="Breadcrumb"><a href="../">Blog</a><span aria-hidden="true">/</span><span>${esc(meta.category)}</span></nav>
   <h1 class="bp-title">${esc(meta.title)}</h1>
   <p class="bp-lead">${esc(meta.description)}</p>
   <div class="bp-meta">
@@ -358,7 +358,7 @@ export function renderAuthor() {
         itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${ORIGIN}/blog/${p.slug}/`, name: p.title })) },
       { '@type': 'BreadcrumbList', '@id': `${au.url}#breadcrumb`, itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: `${ORIGIN}/` },
-        { '@type': 'ListItem', position: 2, name: 'Insights', item: `${ORIGIN}/blog/` },
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: `${ORIGIN}/blog/` },
         { '@type': 'ListItem', position: 3, name: au.name, item: au.url },
       ] },
     ] }],
@@ -366,7 +366,7 @@ export function renderAuthor() {
   const cats = [...new Set(list.map((p) => p.category))];
   const html = `${s.before}<main id="top" class="bp bp-profile">
 <header class="bp-hero wrap">
-  <nav class="bp-crumbs" aria-label="Breadcrumb"><a href="../../blog/">Insights</a><span aria-hidden="true">/</span><span>Authors</span></nav>
+  <nav class="bp-crumbs" aria-label="Breadcrumb"><a href="../../blog/">Blog</a><span aria-hidden="true">/</span><span>Authors</span></nav>
   <div class="bp-pf">
     ${avatar(au, 'bp-av xl')}
     <div>
@@ -431,8 +431,8 @@ export function renderNav(show) {
     const p = path.join(ROOT, file);
     const src = readFileSync(p, 'utf8');
     const out = src
-      .replace(NAV_RE, `<!--ap:blog-nav-->${show ? `<a href="${prefix}blog/" title="Insights">Insights</a>` : ''}<!--/ap:blog-nav-->`)
-      .replace(FOOT_RE, `<!--ap:blog-foot-->${show ? `<li><a href="${prefix}blog/" title="Insights">Insights</a></li>` : ''}<!--/ap:blog-foot-->`);
+      .replace(NAV_RE, `<!--ap:blog-nav-->${show ? `<a href="${prefix}blog/" title="Blog">Blog</a>` : ''}<!--/ap:blog-nav-->`)
+      .replace(FOOT_RE, `<!--ap:blog-foot-->${show ? `<li><a href="${prefix}blog/" title="Blog">Blog</a></li>` : ''}<!--/ap:blog-foot-->`);
     if (out !== src) writeFileSync(p, out);
   }
 }
