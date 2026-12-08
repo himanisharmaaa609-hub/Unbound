@@ -21,6 +21,33 @@ export const visible = (rows, drafts) => rows.filter((r) => r.published || draft
 
 const readOpt = (p, fallback) => (existsSync(p) ? readJson(p) : fallback);
 
+// ---------------------------------------------------------------- author + shared schema nodes
+export function authorInfo() {
+  const a = config('author');
+  const p = a.person || { name: a.byline, slug: '', bio: [], knowsAbout: [] };
+  const url = p.slug ? `${ORIGIN}/authors/${p.slug}/` : `${ORIGIN}/`;
+  return { ...p, url, id: `${url}#person`, sameAs: [p.linkedin].filter(Boolean) };
+}
+export const ORG_ID = () => `${ORIGIN}/#organization`;
+export const BLOG_ID = () => `${ORIGIN}/blog/#blog`;
+export function orgNode() {
+  return { '@type': 'Organization', '@id': ORG_ID(), name: 'UNBOUND', url: `${ORIGIN}/`, logo: { '@type': 'ImageObject', url: `${ORIGIN}/assets/logo-512.png`, width: 512, height: 512 }, email: 'connect@weunbound.com' };
+}
+export function personNode(au = authorInfo()) {
+  return {
+    '@type': 'Person', '@id': au.id, name: au.name, url: au.url, jobTitle: au.jobTitle || au.role || undefined,
+    description: (au.bio || [])[0], knowsAbout: au.knowsAbout?.length ? au.knowsAbout : undefined,
+    worksFor: au.employer ? { '@type': 'Organization', name: au.employer.name, url: au.employer.url } : undefined,
+    affiliation: { '@id': ORG_ID() },
+    alumniOf: au.alumniOf ? { '@type': 'CollegeOrUniversity', name: au.alumniOf.name, url: au.alumniOf.url } : undefined,
+    sameAs: au.sameAs.length ? au.sameAs : undefined,
+  };
+}
+const LI_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>';
+const liLink = (au, cls = 'bp-li') => (au.sameAs?.[0] ? `<a class="${cls}" href="${esc(au.sameAs[0])}" target="_blank" rel="me noopener" title="${esc(au.name)} on LinkedIn" aria-label="${esc(au.name)} on LinkedIn">${LI_SVG}</a>` : '');
+const authorLink = (au, base) => (au.slug ? `<a href="${base}authors/${au.slug}/" rel="author">${esc(au.name)}</a>` : esc(au.name));
+const avatar = (au, cls = 'bp-av') => `<span class="${cls}" aria-hidden="true">${esc(au.initials || au.name.split(/\s+/).map((w) => w[0]).join('').slice(0, 2))}</span>`;
+
 export function longDate(d) {
   if (!d) return '';
   return new Date(`${d}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
@@ -82,7 +109,7 @@ function shell({ depth, title, description, canonical, ogImage, ogType = 'websit
   const extra = [
     noindex ? '<meta name="robots" content="noindex">' : '',
     `<link rel="alternate" type="application/rss+xml" title="UNBOUND Insights" href="${ORIGIN}/blog/feed.xml">`,
-    `<link rel="stylesheet" href="${prefix}css/blog.css?v=bp1">`,
+    `<link rel="stylesheet" href="${prefix}css/blog.css?v=bp3">`,
     ...jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`),
   ].filter(Boolean).join('\n');
   before = before.replace('</head>', `${extra}\n</head>`);
@@ -128,7 +155,7 @@ export function renderPost(slug, { drafts = false } = {}) {
   if (!row) throw new Error(`no posts.json row for ${slug}`);
   const cdir = contentDir(slug);
   const meta = readJson(path.join(cdir, 'meta.json'));
-  const author = config('author');
+  const au = authorInfo();
   const facts = readOpt(path.join(cdir, 'facts.json'), []);
   const { blocks, missing } = figureBlocks(slug);
   const md = readFileSync(path.join(cdir, 'post.md'), 'utf8');
@@ -143,26 +170,45 @@ export function renderPost(slug, { drafts = false } = {}) {
   const sources = cited.map((n) => facts.find((f) => f.id === `F${n}` || f.id === n)).filter(Boolean);
 
   const faq = Array.isArray(meta.faq) ? meta.faq : [];
-  const jsonld = [
+  // Numbered H2s ("1. Buffer: ...") become an ItemList, so listicles expose their ranking to search engines.
+  const ranked = r.headings.filter((h) => h.level === 2).map((h) => ({ h, m: h.text.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/[*`]/g, "").match(/^(\d+)\.\s+([^:]+?)(?::\s*(.*))?$/) })).filter((x) => x.m);
+  const graph = [
     {
-      '@context': 'https://schema.org', '@type': 'BlogPosting', headline: meta.title, description: meta.description,
-      datePublished: date, dateModified: row.updated || date, mainEntityOfPage: url, image: og,
-      author: { '@type': 'Organization', name: author.byline, url: `${ORIGIN}/` },
-      publisher: { '@type': 'Organization', name: 'UNBOUND', url: `${ORIGIN}/`, logo: { '@type': 'ImageObject', url: `${ORIGIN}/assets/logo-512.png` } },
-      keywords: meta.keyword, articleSection: meta.category, wordCount: row.words,
+      '@type': 'WebPage', '@id': url, url, name: meta.title, description: meta.description, inLanguage: 'en-IN',
+      isPartOf: { '@type': 'WebSite', '@id': `${ORIGIN}/#website`, name: 'UNBOUND', url: `${ORIGIN}/`, publisher: { '@id': ORG_ID() } },
+      breadcrumb: { '@id': `${url}#breadcrumb` }, primaryImageOfPage: { '@id': `${url}#image` },
     },
+    { '@type': 'ImageObject', '@id': `${url}#image`, url: og, width: 1200, height: 630 },
     {
-      '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      '@type': 'BlogPosting', '@id': `${url}#article`, headline: meta.title, description: meta.description,
+      datePublished: date, dateModified: row.updated || date, inLanguage: 'en-IN',
+      mainEntityOfPage: { '@id': url }, image: { '@id': `${url}#image` },
+      author: { '@id': au.id }, publisher: { '@id': ORG_ID() }, isPartOf: { '@id': BLOG_ID() },
+      keywords: meta.keyword, articleSection: meta.category, wordCount: row.words,
+      timeRequired: `PT${row.readMin}M`,
+      citation: sources.length ? sources.map((f) => f.url) : undefined,
+      about: meta.keyword ? { '@type': 'Thing', name: meta.keyword } : undefined,
+    },
+    personNode(au),
+    orgNode(),
+    { '@type': 'Blog', '@id': BLOG_ID(), name: 'UNBOUND Insights', url: `${ORIGIN}/blog/`, publisher: { '@id': ORG_ID() } },
+    {
+      '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: `${ORIGIN}/` },
         { '@type': 'ListItem', position: 2, name: 'Insights', item: `${ORIGIN}/blog/` },
         { '@type': 'ListItem', position: 3, name: meta.title, item: url },
       ],
     },
   ];
-  if (faq.length) jsonld.push({
-    '@context': 'https://schema.org', '@type': 'FAQPage',
-    mainEntity: faq.map((q) => ({ '@type': 'Question', name: q.q, acceptedAnswer: { '@type': 'Answer', text: q.a } })),
+  if (ranked.length >= 3) graph.push({
+    '@type': 'ItemList', '@id': `${url}#list`, name: meta.title, numberOfItems: ranked.length, itemListOrder: 'https://schema.org/ItemListOrderAscending',
+    itemListElement: ranked.map(({ h, m }) => ({ '@type': 'ListItem', position: +m[1], name: m[2].trim(), url: `${url}#${h.id}`, description: m[3] ? m[3].trim() : undefined })),
   });
+  if (faq.length) graph.push({
+    '@type': 'FAQPage', '@id': `${url}#faq`, isPartOf: { '@id': url },
+    mainEntity: faq.map((q) => ({ '@type': 'Question', name: q.q, acceptedAnswer: { '@type': 'Answer', text: plainText(q.a) } })),
+  });
+  const jsonld = [{ '@context': 'https://schema.org', '@graph': graph }];
 
   const s = shell({ depth: 2, title: `${meta.title} · UNBOUND`, description: meta.description, canonical: url, ogImage: og, ogType: 'article', jsonld, noindex: !row.published, active: true });
   const toc = r.headings.filter((h) => h.level === 2);
@@ -176,7 +222,7 @@ ${row.published ? '' : '<div class="bp-draft wrap"><b>Draft preview.</b> This po
   <h1 class="bp-title">${esc(meta.title)}</h1>
   <p class="bp-lead">${esc(meta.description)}</p>
   <div class="bp-meta">
-    <span class="bp-by">By ${esc(author.byline)}</span>
+    <span class="bp-by">${avatar(au)}By ${authorLink(au, '../../')}${liLink(au)}</span>
     <span><time datetime="${date}">${longDate(date)}</time></span>
     <span>${row.readMin} min read</span>
   </div>
@@ -191,6 +237,7 @@ ${sources.length ? `<section class="bp-sources" aria-labelledby="sources"><h2 id
     const n = String(f.id).replace(/^F/, '');
     return `<li id="src-${n}"><a href="${esc(f.url)}" target="_blank" rel="nofollow noopener noreferrer">${esc(f.title || f.url)}</a>${f.publisher ? `, ${esc(f.publisher)}` : ''}${f.date ? `, ${esc(f.date)}` : ''}</li>`;
   }).join('')}</ol></section>` : ''}
+    <aside class="bp-author" aria-label="About the author">${avatar(au, 'bp-av lg')}<div><span class="bp-author-k">Written by</span><b>${authorLink(au, '../../')}${liLink(au)}</b><span class="bp-author-role">${esc(au.role || '')}</span><p>${esc((au.bio || [])[0] || '')}</p>${au.slug ? `<a class="bp-author-more" href="../../authors/${au.slug}/">More from ${esc(au.name.split(' ')[0])} <svg><use href="#i-arrow"/></svg></a>` : ''}</div></aside>
     <div class="bp-cta">
       <h2>${esc(meta.cta?.heading || 'Want a whole marketing team behind this?')}</h2>
       <p>${esc(meta.cta?.text || 'UNBOUND runs strategy, brand, PR, social, SEO and growth for you on one retainer, led by a senior team.')}</p>
@@ -211,7 +258,7 @@ function card(p, base) {
   return `<a class="bp-card" href="${base}${p.slug}/">` +
     (hasCover ? `<span class="bp-card-img"><img src="${base}${p.slug}/cover.webp" alt="" width="1600" height="1000" loading="lazy" decoding="async"></span>` : '') +
     `<span class="bp-card-cat">${esc(p.category)}${p.published ? '' : ' · draft'}</span><b>${esc(p.title)}</b><span class="bp-card-desc">${esc(p.description)}</span>` +
-    `<span class="bp-card-meta">${longDate(p.date)} · ${p.readMin} min read</span></a>`;
+    `<span class="bp-card-meta">${esc(authorInfo().name)} · ${longDate(p.date)} · ${p.readMin} min read</span></a>`;
 }
 
 // ---------------------------------------------------------------- index, feeds, nav
@@ -221,7 +268,11 @@ export function renderIndex({ drafts = false } = {}) {
     depth: 1, title: 'Insights · UNBOUND', active: true,
     description: 'Practical marketing guides from UNBOUND: strategy, brand, PR, social, SEO, growth and AI for startups and growing brands.',
     canonical: `${ORIGIN}/blog/`, ogImage: `${ORIGIN}/assets/logo-512.png`,
-    jsonld: [{ '@context': 'https://schema.org', '@type': 'Blog', name: 'UNBOUND Insights', url: `${ORIGIN}/blog/`, publisher: { '@type': 'Organization', name: 'UNBOUND', url: `${ORIGIN}/` } }],
+    jsonld: [{ '@context': 'https://schema.org', '@graph': [
+      { '@type': 'Blog', '@id': BLOG_ID(), name: 'UNBOUND Insights', url: `${ORIGIN}/blog/`, inLanguage: 'en-IN', publisher: { '@id': ORG_ID() }, author: { '@id': authorInfo().id },
+        blogPost: list.map((p) => ({ '@type': 'BlogPosting', '@id': `${ORIGIN}/blog/${p.slug}/#article`, headline: p.title, url: `${ORIGIN}/blog/${p.slug}/`, datePublished: p.date, author: { '@id': authorInfo().id } })) },
+      personNode(), orgNode(),
+    ] }],
   });
   const html = `${s.before}<main id="top" class="bp bp-index">
 <header class="bp-hero wrap">
@@ -236,13 +287,64 @@ export function renderIndex({ drafts = false } = {}) {
   return list.length;
 }
 
+export function renderAuthor() {
+  const au = authorInfo();
+  if (!au.slug) return 0;
+  const list = visible(loadPosts(), false);
+  const dir = path.join(ROOT, 'authors', au.slug);
+  const s = shell({
+    depth: 2, title: `${au.name}, ${au.role || 'author'} · UNBOUND`, active: true,
+    description: `${au.name} writes UNBOUND Insights: tool comparisons and guides for founders and marketing leads, with every claim sourced. ${list.length} articles.`,
+    canonical: au.url, ogImage: `${ORIGIN}/assets/logo-512.png`, ogType: 'profile',
+    jsonld: [{ '@context': 'https://schema.org', '@graph': [
+      { '@type': 'ProfilePage', '@id': au.url, url: au.url, name: au.name, inLanguage: 'en-IN', mainEntity: { '@id': au.id },
+        isPartOf: { '@type': 'WebSite', '@id': `${ORIGIN}/#website`, name: 'UNBOUND', url: `${ORIGIN}/` }, breadcrumb: { '@id': `${au.url}#breadcrumb` },
+        dateModified: list[0]?.updated || list[0]?.date },
+      { ...personNode(au), description: (au.bio || []).join(' '), mainEntityOfPage: { '@id': au.url } },
+      orgNode(),
+      { '@type': 'ItemList', '@id': `${au.url}#articles`, name: `Articles by ${au.name}`, numberOfItems: list.length,
+        itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${ORIGIN}/blog/${p.slug}/`, name: p.title })) },
+      { '@type': 'BreadcrumbList', '@id': `${au.url}#breadcrumb`, itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${ORIGIN}/` },
+        { '@type': 'ListItem', position: 2, name: 'Insights', item: `${ORIGIN}/blog/` },
+        { '@type': 'ListItem', position: 3, name: au.name, item: au.url },
+      ] },
+    ] }],
+  });
+  const cats = [...new Set(list.map((p) => p.category))];
+  const html = `${s.before}<main id="top" class="bp bp-profile">
+<header class="bp-hero wrap">
+  <nav class="bp-crumbs" aria-label="Breadcrumb"><a href="../../blog/">Insights</a><span aria-hidden="true">/</span><span>Authors</span></nav>
+  <div class="bp-pf">
+    ${avatar(au, 'bp-av xl')}
+    <div>
+      <span class="eyebrow">${esc(au.role || 'Author')}</span>
+      <h1 class="bp-title">${esc(au.name)}${liLink(au, 'bp-li lg')}</h1>
+    </div>
+  </div>
+  <div class="bp-pf-bio">${(au.bio || []).map((b) => `<p>${esc(b)}</p>`).join('')}</div>
+  <div class="bp-pf-meta">
+    <div><b>${list.length}</b><span>articles published</span></div>
+    <div><b>${cats.length}</b><span>${cats.length === 1 ? 'format' : 'formats'}: ${esc(cats.join(', '))}</span></div>
+    ${au.sameAs.length ? `<a class="btn btn-ghost bp-li-btn" href="${esc(au.sameAs[0])}" target="_blank" rel="me noopener" title="${esc(au.name)} on LinkedIn">${LI_SVG}Connect on LinkedIn</a>` : ''}
+  </div>
+  ${au.knowsAbout?.length ? `<ul class="bp-pf-topics" aria-label="Writes about">${au.knowsAbout.map((k) => `<li>${esc(k)}</li>`).join('')}</ul>` : ''}
+</header>
+<section class="wrap" aria-labelledby="by"><h2 id="by" class="bp-pf-h">Articles by ${esc(au.name.split(' ')[0])}</h2>
+${list.length ? `<div class="bp-grid">${list.map((p) => card(p, '../../blog/')).join('')}</div>` : '<p class="bp-empty">The first articles are on their way.</p>'}</section>
+</main>${s.after}`;
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(path.join(dir, 'index.html'), html);
+  return list.length;
+}
+
 export function renderFeed() {
   const list = visible(loadPosts(), false).slice(0, 30);
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>
 <title>UNBOUND Insights</title><link>${ORIGIN}/blog/</link><description>Marketing guides from UNBOUND.</description><language>en-in</language>
 <atom:link href="${ORIGIN}/blog/feed.xml" rel="self" type="application/rss+xml"/>
-${list.map((p) => `<item><title>${esc(p.title)}</title><link>${ORIGIN}/blog/${p.slug}/</link><guid>${ORIGIN}/blog/${p.slug}/</guid><pubDate>${new Date(`${p.date}T14:30:00Z`).toUTCString()}</pubDate><description>${esc(p.description)}</description></item>`).join('\n')}
+${list.map((p) => `<item><title>${esc(p.title)}</title><link>${ORIGIN}/blog/${p.slug}/</link><guid>${ORIGIN}/blog/${p.slug}/</guid><pubDate>${new Date(`${p.date}T14:30:00Z`).toUTCString()}</pubDate><description>${esc(p.description)}</description><dc:creator>${esc(authorInfo().name)}</dc:creator></item>`).join('\n')}
 </channel></rss>
 `;
   writeFileSync(path.join(ROOT, 'blog', 'feed.xml'), xml);
@@ -256,6 +358,7 @@ export function renderSitemap() {
     { loc: `${ORIGIN}/case-studies/`, pri: '0.8' },
     { loc: `${ORIGIN}/case-studies/bootcampguide/`, pri: '0.8', mod: '2026-12-06' },
     ...(list.length ? [{ loc: `${ORIGIN}/blog/`, pri: '0.8', mod: list[0].date }] : []),
+    ...(list.length && authorInfo().slug ? [{ loc: authorInfo().url, pri: '0.5', mod: list[0].updated || list[0].date }] : []),
     ...list.map((p) => ({ loc: `${ORIGIN}/blog/${p.slug}/`, pri: '0.7', mod: p.updated || p.date })),
   ];
   writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
@@ -305,6 +408,7 @@ export function renderAll({ drafts = false } = {}) {
     report.push(renderPost(row.slug, { drafts }));
   }
   renderIndex({ drafts });
+  renderAuthor();
   renderFeed();
   renderSitemap();
   renderLlms();

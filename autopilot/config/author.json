@@ -1,6 +1,6 @@
 {
-  "byline": "The UNBOUND team",
-  "bylineNote": "UNBOUND",
+  "byline": "Deepak Sharma",
+  "bylineNote": "Author, UNBOUND Insights",
   "organisation": {
     "name": "UNBOUND",
     "url": "https://www.weunbound.com/",
@@ -18,5 +18,36 @@
     "Never say UNBOUND or its team tested, used, reviewed or ran any tool, product or campaign.",
     "Never name a client, a client result or a case study.",
     "Never state a team size, office location, client count, revenue or growth figure for UNBOUND."
-  ]
+  ],
+  "person": {
+    "name": "Deepak Sharma",
+    "slug": "deepak-sharma",
+    "role": "Content strategist and author, UNBOUND Insights",
+    "initials": "DS",
+    "linkedin": "https://www.linkedin.com/in/deepak-sharma-4403bb227/",
+    "bio": [
+      "Deepak Sharma is a content strategist who has spent six years building SEO, AEO and GEO content that ranks in Google and gets cited in AI answers. He writes UNBOUND Insights, the agency's guides for founders and marketing leads choosing tools, channels and partners.",
+      "He is Content Lead at TestMu AI (formerly LambdaTest), where he runs content tied to revenue goals for a B2B SaaS audience. Before that he spent three years at AdPushup and its parent Geniee International, moving from content writer to content editor and leading content for Geniee's Southeast Asia expansion: market sizing, buyer personas, positioning and an inbound engine built from scratch.",
+      "Earlier he wrote across fintech, drones, EVs and retail at RattanIndia Enterprises, and SEO content at Esign Web Services. He holds a BA from the University of Delhi and certifications in content marketing, digital marketing and Google Analytics.",
+      "In his comparisons, every price, plan limit and feature claim is checked against the vendor's own pages, and each one links to its source at the foot of the article."
+    ],
+    "knowsAbout": [
+      "Search engine optimisation",
+      "Generative engine optimisation (GEO)",
+      "Answer engine optimisation (AEO)",
+      "Content strategy",
+      "B2B SaaS content marketing",
+      "Copywriting",
+      "Social media marketing tools"
+    ],
+    "jobTitle": "Content Lead",
+    "employer": {
+      "name": "TestMu AI",
+      "url": "https://testmuai.com"
+    },
+    "alumniOf": {
+      "name": "University of Delhi",
+      "url": "https://du.ac.in"
+    }
+  }
 }
