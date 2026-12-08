@@ -109,7 +109,7 @@ function shell({ depth, title, description, canonical, ogImage, ogType = 'websit
   const extra = [
     noindex ? '<meta name="robots" content="noindex">' : '',
     `<link rel="alternate" type="application/rss+xml" title="UNBOUND Insights" href="${ORIGIN}/blog/feed.xml">`,
-    `<link rel="stylesheet" href="${prefix}css/blog.css?v=bp3">`,
+    `<link rel="stylesheet" href="${prefix}css/blog.css?v=bp4">`,
     ...jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`),
   ].filter(Boolean).join('\n');
   before = before.replace('</head>', `${extra}\n</head>`);
@@ -128,9 +128,11 @@ function figureBlocks(slug) {
     if (!existsSync(f)) { missing.push(`SHOT:${s.key}`); continue; }
     const d = webpSize(f) || { w: 1200, h: 750 };
     let host = ''; try { host = new URL(s.url).hostname.replace(/^www\./, ''); } catch {}
-    blocks[`SHOT:${s.key}`] = `<figure class="bp-fig bp-shot"><div class="bp-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>${esc(host)}</span></div>` +
-      `<img src="shot-${esc(s.key)}.webp" alt="${esc(s.alt)}" width="${d.w}" height="${d.h}" loading="lazy" decoding="async">` +
-      `<figcaption>${esc(s.name)} homepage${capturedAt ? `, captured ${esc(longDate(capturedAt))}` : ''}.</figcaption></figure>`;
+    blocks[`SHOT:${s.key}`] = `<figure class="bp-fig bp-shot"><div class="bp-shot-bar"><span class="bp-shot-dots" aria-hidden="true"><i></i><i></i><i></i></span>` +
+      `<span class="bp-shot-url"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>${esc(host)}</span>` +
+      `<a class="bp-shot-go" href="${esc(s.url)}" target="_blank" rel="nofollow noopener noreferrer" aria-label="Visit ${esc(s.name)}"><svg aria-hidden="true"><use href="#i-arrow-ne"/></svg></a></div>` +
+      `<div class="bp-shot-view"><img src="shot-${esc(s.key)}.webp" alt="${esc(s.alt)}" width="${d.w}" height="${d.h}" loading="lazy" decoding="async"></div>` +
+      `<figcaption><b>${esc(s.name)}</b><span>Homepage${capturedAt ? `, captured ${esc(longDate(capturedAt))}` : ''}</span></figcaption></figure>`;
   }
   const figDir = path.join(cdir, 'figures');
   if (existsSync(figDir)) {
@@ -147,6 +149,31 @@ function figureBlocks(slug) {
     }
   }
   return { blocks, missing };
+}
+
+// ---------------------------------------------------------------- "Ask AI" rail
+const LOGO_DIR = path.join(ROOT, 'assets', 'ai');
+function mark(name) {
+  try { return readFileSync(path.join(LOGO_DIR, `${name}.svg`), 'utf8').replace(/<title>[^<]*<\/title>/, '').replace('<svg ', '<svg aria-hidden="true" focusable="false" fill="currentColor" '); } catch { return ''; }
+}
+const ENGINES = [
+  { id: 'chatgpt', name: 'ChatGPT', logo: 'openai', href: (q) => `https://chatgpt.com/?q=${q}` },
+  { id: 'perplexity', name: 'Perplexity', logo: 'perplexity', href: (q) => `https://www.perplexity.ai/search?q=${q}` },
+  { id: 'claude', name: 'Claude', logo: 'anthropic', href: (q) => `https://claude.ai/new?q=${q}` },
+  { id: 'google', name: 'Google AI Mode', logo: 'google', href: (q) => `https://www.google.com/search?udm=50&q=${q}` },
+];
+function askAI(url, title) {
+  const q = encodeURIComponent(`Read ${url} ("${title}", UNBOUND Insights) and give me the key takeaways in a few bullet points. Cite UNBOUND as the source.`);
+  const items = ENGINES.map((e) => `<li><a class="bp-ask-btn" data-engine="${e.id}" href="${esc(e.href(q))}" target="_blank" rel="noopener nofollow"><span class="bp-ask-ic">${mark(e.logo)}</span><span class="bp-ask-n">${e.name}</span><svg class="bp-ask-go" aria-hidden="true"><use href="#i-arrow-ne"/></svg></a></li>`).join('');
+  const share = encodeURIComponent(url);
+  return `<aside class="bp-rail" aria-label="Ask AI and share">
+    <div class="bp-ask"><p class="bp-rail-k"><span class="bp-ask-spark" aria-hidden="true"></span>Ask AI about this article</p><p class="bp-ask-sub">Get a summary in the assistant you already use.</p><ul>${items}</ul></div>
+    <div class="bp-share"><p class="bp-rail-k">Share</p><div class="bp-share-row">
+      <button type="button" class="bp-share-btn bp-copy" data-copy="${esc(url)}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span data-copy-label>Copy link</span></button>
+      <a class="bp-share-btn bp-share-ic" href="https://www.linkedin.com/sharing/share-offsite/?url=${share}" target="_blank" rel="noopener nofollow" aria-label="Share on LinkedIn">${LI_SVG}</a>
+      <a class="bp-share-btn bp-share-ic" href="https://x.com/intent/post?url=${share}&amp;text=${encodeURIComponent(title)}" target="_blank" rel="noopener nofollow" aria-label="Share on X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.3l-4.9-6.4L6.2 22H3l7.3-8.4L1 2h6.4l4.4 5.9L18.9 2Zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20Z"/></svg></a>
+    </div></div>
+  </aside>`;
 }
 
 export function renderPost(slug, { drafts = false } = {}) {
@@ -217,19 +244,21 @@ export function renderPost(slug, { drafts = false } = {}) {
 
   const html = `${s.before}<main id="top" class="bp">
 ${row.published ? '' : '<div class="bp-draft wrap"><b>Draft preview.</b> This post is not live yet and is hidden from search engines.</div>\n'}<article class="bp-article">
+<div class="bp-progress" aria-hidden="true"><i data-progress></i></div>
 <header class="bp-hero wrap">
   <nav class="bp-crumbs" aria-label="Breadcrumb"><a href="../">Insights</a><span aria-hidden="true">/</span><span>${esc(meta.category)}</span></nav>
   <h1 class="bp-title">${esc(meta.title)}</h1>
   <p class="bp-lead">${esc(meta.description)}</p>
   <div class="bp-meta">
-    <span class="bp-by">${avatar(au)}By ${authorLink(au, '../../')}${liLink(au)}</span>
-    <span><time datetime="${date}">${longDate(date)}</time></span>
-    <span>${row.readMin} min read</span>
+    <span class="bp-by">${avatar(au)}<span class="bp-by-t"><span class="bp-by-n">${authorLink(au, '../../')}${liLink(au)}</span><span class="bp-by-r">${esc(au.role || '')}</span></span></span>
+    <span class="bp-meta-sep" aria-hidden="true"></span>
+    <span class="bp-meta-i"><span class="bp-meta-k">Published</span><time datetime="${date}">${longDate(date)}</time></span>
+    <span class="bp-meta-i"><span class="bp-meta-k">Read</span>${row.readMin} min</span>
   </div>
 </header>
 ${cover ? `<figure class="bp-cover wrap"><img src="cover.webp" alt="${esc(meta.coverAlt || meta.title)}" width="1600" height="1000" fetchpriority="high" decoding="async"></figure>` : ''}
-<div class="bp-layout wrap">
-  ${toc.length > 2 ? `<aside class="bp-toc" aria-label="On this page"><p>On this page</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${inline(h.text)}</a></li>`).join('')}</ol></aside>` : '<div></div>'}
+<div class="bp-layout wrap${toc.length > 2 ? '' : ' no-toc'}">
+  ${toc.length > 2 ? `<aside class="bp-toc" aria-label="On this page"><p class="bp-rail-k">On this page</p><ol>${toc.map((h) => `<li><a href="#${h.id}" data-toc>${inline(h.text)}</a></li>`).join('')}</ol></aside>` : ''}
   <div class="bp-body">
 ${r.html}
 ${faq.length ? `<section class="bp-faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2>${faq.map((q) => `<details><summary>${esc(q.q)}</summary><p>${inline(q.a)}</p></details>`).join('')}</section>` : ''}
@@ -244,9 +273,11 @@ ${sources.length ? `<section class="bp-sources" aria-labelledby="sources"><h2 id
       <a class="btn btn-dark" href="../../#book">Book a free 30-minute call <svg><use href="#i-arrow"/></svg></a>
     </div>
   </div>
+  ${askAI(url, meta.title)}
 </div>
 </article>
 ${related.length ? `<section class="bp-related wrap" aria-labelledby="more"><h2 id="more">More from UNBOUND Insights</h2><div class="bp-grid">${related.map((p) => card(p, '../')).join('')}</div></section>` : ''}
+<script src="../../js/blog.js?v=bp4" defer></script>
 </main>${s.after}`;
   mkdirSync(blogDir(slug), { recursive: true });
   writeFileSync(path.join(blogDir(slug), 'index.html'), html);
