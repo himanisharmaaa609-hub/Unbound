@@ -20,7 +20,7 @@ export function coverSpec(workDir) {
   const tagline = clean(c.tagline, 48) || chips.join(' · ');
   let picks = 0;
   try { picks = (readFileSync(path.join(workDir, 'post.md'), 'utf8').match(/^## \d+\.\s/gm) || []).length; } catch {}
-  return { headline, kicker, chips, label, tagline, slug: path.basename(path.resolve(workDir)), palette: Number.isInteger(c.palette) ? c.palette : null, shotKeys: Array.isArray(c.shots) ? c.shots.map(String) : [], title: clean(meta.title, 90), format: clean(meta.format || meta.category, 20), picks };
+  return { headline, kicker, chips, label, tagline, slug: path.basename(path.resolve(workDir)), palette: Number.isInteger(c.palette) ? c.palette : null, shotKeys: Array.isArray(c.shots) ? c.shots.map(String) : [], rowsOverride: Array.isArray(c.rows) ? c.rows.map((x) => clean(x, 44)).filter(Boolean).slice(0, 5) : null, pill: clean(c.pill, 58), title: clean(meta.title, 90), format: clean(meta.format || meta.category, 20), picks };
 }
 
 // House cover theme "Preview": light grey canvas, a bold sans headline on the left, and on the right a
@@ -48,7 +48,7 @@ function html(spec, scene, w, h) {
   const fs = len <= 14 ? 124 : len <= 22 ? 104 : len <= 30 ? 90 : len <= 38 ? 80 : 70;
   const clip = (t, n) => (t.length > n ? t.slice(0, n - 1).replace(/[\s,:;]+\S*$/, '') + '…' : t);
   const { ranked, rows } = spec.rows;
-  const card = `<div class="card"><div class="pill"><i></i><span>${esc(clip(spec.title, 58))}</span></div>
+  const card = `<div class="card"><div class="pill"><i></i><span>${esc(clip(spec.pill || spec.title, 58))}</span></div>
 ${rows.map((n, i) => `<div class="row"><b>0${i + 1}</b>${ranked ? `<span class="av" style="background:${TINTS[i % TINTS.length]}">${esc(n[0].toUpperCase())}</span>` : ''}<span class="nm">${esc(clip(n, ranked ? 26 : 38))}</span>${ranked ? `<span class="bar" style="width:${px(150 - i * 22)};background:${i === 0 ? '#FF4A1C' : '#DCDCE2'}"></span>` : `<span class="dot" style="background:${i === 0 ? '#FF4A1C' : '#DCDCE2'}"></span>`}</div>`).join('')}</div>`;
   const pos = [[790, 64, -4], [1090, 150, 3], [730, 470, 2], [1050, 505, -3]];
   const fan = shots.map((d, i) => `<img src="${d}" style="left:${px(pos[i][0])};top:${px(pos[i][1])};transform:rotate(${pos[i][2]}deg)">`).join('');
@@ -89,7 +89,7 @@ export async function makeCovers(workDir, outDir, sceneId) {
   mkdirSync(outDir, { recursive: true });
   const f = String(spec.format).toLowerCase();
   spec.shots = /listicle|compar/.test(f) ? shotData(outDir, spec.shotKeys) : [];
-  spec.rows = rowsFor(workDir);
+  spec.rows = spec.rowsOverride && spec.rowsOverride.length ? { ranked: false, rows: spec.rowsOverride } : rowsFor(workDir);
   const browser = await launch();
   try {
     for (const [name, w, h, maxKB] of [['cover', 1600, 900, 150], ['og', 1200, 630, 110]]) {

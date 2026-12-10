@@ -1,0 +1,41 @@
+{
+ "type": "bars",
+ "title": "AI in marketing: near-total use, thin payoff",
+ "sub": "Share of marketers or marketing organisations, 2026 surveys.",
+ "max": 100,
+ "alt": "Bar chart contrasting AI adoption with reported impact",
+ "rows": [
+  {
+   "label": "Teams using AI",
+   "value": 98,
+   "display": "98%"
+  },
+  {
+   "label": "B2B marketers using AI content tools",
+   "value": 88,
+   "display": "88%"
+  },
+  {
+   "label": "Departments using AI agents",
+   "value": 85,
+   "display": "85%"
+  },
+  {
+   "label": "Say AI adds speed",
+   "value": 78,
+   "display": "78%"
+  },
+  {
+   "label": "Say AI adds quality",
+   "value": 17,
+   "display": "17%"
+  },
+  {
+   "label": "See significant performance impact",
+   "value": 6,
+   "display": "6%",
+   "hl": true
+  }
+ ],
+ "source": "HubSpot, Content Marketing Institute, Bain & Company, 2026"
+}

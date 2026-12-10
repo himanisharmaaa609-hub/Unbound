@@ -1,0 +1,46 @@
+{
+ "type": "bars",
+ "title": "Where US advertising grew in 2026",
+ "sub": "Projected year-on-year growth by channel.",
+ "alt": "Bar chart of 2026 US advertising growth by channel",
+ "rows": [
+  {
+   "label": "Social media",
+   "value": 16.5,
+   "display": "+16.5%",
+   "hl": true
+  },
+  {
+   "label": "Connected TV",
+   "value": 15.6,
+   "display": "+15.6%"
+  },
+  {
+   "label": "Commerce media",
+   "value": 13.6,
+   "display": "+13.6%"
+  },
+  {
+   "label": "Podcasts",
+   "value": 8.7,
+   "display": "+8.7%"
+  },
+  {
+   "label": "Paid search",
+   "value": 8.1,
+   "display": "+8.1%"
+  },
+  {
+   "label": "Digital out-of-home",
+   "value": 7,
+   "display": "+7.0%"
+  },
+  {
+   "label": "Linear TV",
+   "value": 0.3,
+   "display": "-1.5%"
+  }
+ ],
+ "source": "IAB Outlook update, September 2026",
+ "srcUrl": "https://www.iab.com/news/iab-raises-2026-u-s-ad-spend-forecast/"
+}

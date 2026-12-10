@@ -1,0 +1,38 @@
+{
+ "type": "stats",
+ "title": "The B2B buyer has already decided",
+ "sub": "Forrester buyer and marketer surveys, 2025 and 2026.",
+ "items": [
+  {
+   "value": "68",
+   "suffix": "%",
+   "label": "of buyers start with a front-runner vendor",
+   "src": "Forrester"
+  },
+  {
+   "value": "80",
+   "suffix": "%",
+   "label": "of the time that front-runner wins",
+   "src": "Forrester"
+  },
+  {
+   "value": "19",
+   "suffix": "%",
+   "label": "of marketing leaders believe buyers start with a preference",
+   "src": "Forrester"
+  },
+  {
+   "value": "13",
+   "suffix": "",
+   "label": "internal stakeholders shape a typical decision",
+   "src": "Forrester"
+  },
+  {
+   "value": "94",
+   "suffix": "%",
+   "label": "of business buyers use AI while buying",
+   "src": "Forrester"
+  }
+ ],
+ "alt": "Forrester statistics showing 68% of B2B buyers start with a front-runner vendor and that vendor wins 80% of the time"
+}

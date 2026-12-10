@@ -1,0 +1,35 @@
+{
+ "type": "bars",
+ "title": "AI visitors convert better. By how much is disputed",
+ "sub": "Conversion rate of AI-referred visitors as a multiple of organic search visitors. Haynes figure is our arithmetic from 13.8% against 3.02%.",
+ "alt": "Bar chart of AI visitor conversion multiples across five studies",
+ "rows": [
+  {
+   "label": "Ahrefs (own site)",
+   "value": 23,
+   "display": "23x",
+   "hl": true
+  },
+  {
+   "label": "Marie Haynes (100 sites)",
+   "value": 4.6,
+   "display": "4.6x"
+  },
+  {
+   "label": "Semrush",
+   "value": 4.4,
+   "display": "4.4x"
+  },
+  {
+   "label": "Adobe (US retail)",
+   "value": 1.9,
+   "display": "1.9x"
+  },
+  {
+   "label": "SEO Works (95 sites)",
+   "value": 1.18,
+   "display": "1.18x"
+  }
+ ],
+ "source": "Ahrefs, Semrush, Search Engine Journal, NoGood"
+}

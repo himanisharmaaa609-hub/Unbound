@@ -1,0 +1,32 @@
+{
+ "type": "cols",
+ "title": "Global advertising: four forecasts, one $300 billion gap",
+ "sub": "US$ trillion. Striped columns are 2027 forecasts.",
+ "alt": "Column chart of global advertising forecasts for 2026 and 2027 by forecaster",
+ "rows": [
+  {
+   "label": "WPP Media 2026",
+   "value": 1.3,
+   "display": "$1.30tn"
+  },
+  {
+   "label": "WARC 2026",
+   "value": 1.34,
+   "display": "$1.34tn"
+  },
+  {
+   "label": "Dentsu 2027",
+   "value": 1.16,
+   "display": "$1.16tn",
+   "forecast": true
+  },
+  {
+   "label": "WARC 2027",
+   "value": 1.46,
+   "display": "$1.46tn",
+   "forecast": true,
+   "hl": true
+  }
+ ],
+ "source": "WPP Media, WARC and Dentsu forecasts, 2026"
+}

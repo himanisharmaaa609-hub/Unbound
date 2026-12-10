@@ -1,0 +1,22 @@
+{
+ "type": "bars",
+ "title": "AI assistants send 0.6% of website traffic",
+ "sub": "Share of tracked website traffic by source, November 2026.",
+ "max": 30,
+ "alt": "Bar chart comparing traffic share from search engines and AI assistants",
+ "rows": [
+  {
+   "label": "Search engines",
+   "value": 26.57,
+   "display": "26.57%"
+  },
+  {
+   "label": "AI assistants",
+   "value": 0.6,
+   "display": "0.60%",
+   "hl": true
+  }
+ ],
+ "source": "Ahrefs traffic benchmark, November 2026",
+ "srcUrl": "https://ahrefs.com/benchmarks/ai-vs-search"
+}

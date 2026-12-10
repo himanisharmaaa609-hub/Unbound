@@ -1,0 +1,36 @@
+{
+ "type": "bars",
+ "title": "How much an AI Overview cuts clicks, by study",
+ "sub": "Fall in clicks or click-through rate when an AI Overview appears. Pew figure is our arithmetic from 8% against 15%.",
+ "max": 100,
+ "alt": "Bar chart of click losses from AI Overviews across five studies",
+ "rows": [
+  {
+   "label": "Ahrefs, April 2025",
+   "value": 34.5,
+   "display": "-34.5%"
+  },
+  {
+   "label": "ISB and Carnegie Mellon, 2026",
+   "value": 38,
+   "display": "-38%"
+  },
+  {
+   "label": "Pew Research Center, 2025",
+   "value": 47,
+   "display": "-47%"
+  },
+  {
+   "label": "Ahrefs, December 2025",
+   "value": 58,
+   "display": "-58%",
+   "hl": true
+  },
+  {
+   "label": "Seer Interactive, 2025",
+   "value": 61,
+   "display": "-61%"
+  }
+ ],
+ "source": "Ahrefs, Pew Research Center, Seer Interactive, Search Engine Journal"
+}

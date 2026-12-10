@@ -1,0 +1,45 @@
+{
+ "type": "stats",
+ "title": "Digital marketing in 2027, in six numbers",
+ "sub": "Forecasts and measurements from primary sources, checked 10 December 2026.",
+ "items": [
+  {
+   "prefix": "$",
+   "value": "1.46",
+   "suffix": "tn",
+   "label": "Global advertising spend forecast for 2027",
+   "src": "WARC"
+  },
+  {
+   "value": "68",
+   "suffix": "%",
+   "label": "US Google searches that end without a click",
+   "src": "SparkToro / Similarweb"
+  },
+  {
+   "value": "0.60",
+   "suffix": "%",
+   "label": "Share of website traffic from AI assistants",
+   "src": "Ahrefs"
+  },
+  {
+   "value": "7.8",
+   "suffix": "%",
+   "label": "Marketing budget as a share of company revenue",
+   "src": "Gartner"
+  },
+  {
+   "value": "80",
+   "suffix": "%",
+   "label": "B2B deals won by the buyer's day-one favourite",
+   "src": "Forrester"
+  },
+  {
+   "value": "6",
+   "suffix": "%",
+   "label": "Marketing teams seeing significant impact from AI",
+   "src": "Bain & Company"
+  }
+ ],
+ "alt": "Six headline statistics for digital marketing in 2027, including $1.46 trillion in global ad spend and 68% of Google searches ending without a click"
+}

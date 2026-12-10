@@ -1,0 +1,36 @@
+{
+ "type": "bars",
+ "title": "The measurement gap",
+ "sub": "Share of marketers, 2025 and 2026 surveys.",
+ "max": 100,
+ "alt": "Bar chart of marketing measurement confidence against capability",
+ "rows": [
+  {
+   "label": "Confident they can measure ROI",
+   "value": 85,
+   "display": "85%"
+  },
+  {
+   "label": "Run generic campaigns",
+   "value": 84,
+   "display": "84%"
+  },
+  {
+   "label": "Have high-quality audience data",
+   "value": 65,
+   "display": "65%"
+  },
+  {
+   "label": "Measure ROI across all channels",
+   "value": 32,
+   "display": "32%",
+   "hl": true
+  },
+  {
+   "label": "Use behaviour-based personalisation",
+   "value": 12.6,
+   "display": "12.6%"
+  }
+ ],
+ "source": "Nielsen, Salesforce, HubSpot"
+}
