@@ -115,7 +115,7 @@ function shell({ depth, title, description, canonical, ogImage, ogType = 'websit
   const extra = [
     noindex ? '<meta name="robots" content="noindex">' : '',
     `<link rel="alternate" type="application/rss+xml" title="UNBOUND Insights" href="${ORIGIN}/blog/feed.xml">`,
-    `<link rel="stylesheet" href="${prefix}css/blog.css?v=bp9">`,
+    `<link rel="stylesheet" href="${prefix}css/blog.css?v=bp10">`,
     ...jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`),
   ].filter(Boolean).join('\n');
   before = before.replace('</head>', `${extra}\n</head>`);

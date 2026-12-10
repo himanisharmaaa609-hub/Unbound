@@ -37,7 +37,7 @@ Inside companies, the mood is different. Gartner's 2026 survey, as reported by t
 
 Marketers still expect more money. HubSpot found that 79.2% of marketing teams expected at least a slight budget rise in 2026 [F50]. The same research found that 73% face more scrutiny of their budget than before [F51].
 
-> **What it means:** media prices follow the market, and the market is growing at 8% or more. A budget that rises 2% buys less reach each year. Plan 2027 on efficiency and owned channels, not on a bigger cheque.
+> **What it means:** media prices follow the market, and the market is growing at 8% or more. A budget that rises 2% buys less reach each year. Plan 2027 on efficiency and owned channels, not on a bigger cheque. Teams without a senior marketer to make those calls can look at [what a fractional CMO does](/blog/what-is-a-fractional-cmo/).
 
 ## 2. Three companies take most of the money, and algorithms place it
 
@@ -123,7 +123,7 @@ Google's newest surface sends even fewer clicks. Semrush measured 92% to 94% of 
 
 Not every prompt is a buying moment. SparkToro found that only 6.9% of ChatGPT prompts related to researching a brand to buy from [F100].
 
-> **What it means:** one optimisation plan no longer fits every engine. Publish original data and clear answers on your own site, appear in video, and earn mentions in the communities each engine trusts. A specialist [GEO and AEO programme](/services/geo-aeo/) covers all three.
+> **What it means:** one optimisation plan no longer fits every engine. The comparison of [AEO, GEO and SEO](/blog/aeo-vs-geo-vs-seo/) explains how the three differ. Publish original data and clear answers on your own site, appear in video, and earn mentions in the communities each engine trusts. A specialist [GEO and AEO programme](/services/geo-aeo/) covers all three.
 
 ## 7. Almost every marketer uses AI, and very few see the gain
 
@@ -157,7 +157,7 @@ The buying group is large. Forrester counts an average of 13 internal stakeholde
 
 Litmus, citing the Ehrenberg-Bass Institute, estimates that only about 5% of a list is ready to buy at any moment [F173]. The other 95% are forming the preferences that decide the next purchase. In WARC's research, as reported by the Content Marketing Institute, 55% of marketers name short-termism among their biggest concerns [F158].
 
-> **What it means:** most pipeline is won before the first form fill. Brand, category content and third-party mentions are not soft spend in B2B. They decide who is on the day-one list. This applies equally to firms choosing a [B2B SaaS marketing agency](/blog/b2b-saas-marketing-agencies/).
+> **What it means:** most pipeline is won before the first form fill. Brand, category content and third-party mentions earned through [public relations](/services/pr/) are not soft spend in B2B. They decide who is on the day-one list. This applies equally to firms choosing a [B2B SaaS marketing agency](/blog/b2b-saas-marketing-agencies/).
 
 ## 9. Attention moved to video, and trust moved to people
 
@@ -193,7 +193,7 @@ Meanwhile the tools go unused. Gartner's research, as reported by NoGood, found 
 
 India is one of the clearest growth stories in the data. DataReportal counts 1.03 billion internet users in India, a penetration of 70.0% [F128]. Much of the reported one-year jump comes from revised official figures [F131]. Social media reaches fewer people: 500 million user identities, or 34.1% of the population [F129]. YouTube alone has 500 million users in India [F130].
 
-Advertising forecasts for India differ widely. WPP Media's June 2026 forecast put India's advertising revenue at $22.5 billion for 2026 [F10]. WARC's December 2025 forecast put 2025 at $13.8 billion, with growth of 9.7% expected in 2027 [F23]. The firms measure different things, so compare growth rates, not totals.
+Advertising forecasts for India differ widely. WPP Media's June 2026 forecast put India's advertising revenue at $22.5 billion for 2026 [F10]. WARC's December 2025 forecast put 2025 at $13.8 billion, with growth of 9.7% expected in 2027 [F23]. The firms measure different things, so compare growth rates, not totals. Brands hiring locally can start with the lists of [digital marketing agencies in India](/blog/digital-marketing-agencies-india/) and [SEO agencies in India](/blog/seo-agencies-india/).
 
 Retail media is the fastest part. WPP Media forecasts India's commerce advertising at $3.9 billion in 2026, up 29.0%, with a further 21.7% in 2027 [F11]. Dentsu expects Asia-Pacific as a whole to reach 37.5% of global advertising spend in 2027 [F16].
 
@@ -217,11 +217,11 @@ Two patterns explain most of the gaps. Panels of real users give lower figures t
 
 ## What to do in 2027: a 90-day plan
 
-1. **Audit** how AI engines describe your brand. Ask the ten questions your buyers ask in ChatGPT, Gemini and Google AI Mode, and record who gets named.
-2. **Rebuild** search reporting around impressions, citations and branded search volume, next to sessions.
+1. **Audit** how AI engines describe your brand. Ask the ten questions your buyers ask in ChatGPT, Gemini and Google AI Mode, and record who gets named. A specialist from the list of [GEO agencies](/blog/geo-agencies/) can run this audit for you.
+2. **Rebuild** search reporting around impressions, citations and branded search volume, next to sessions. An [SEO programme](/services/seo/) should report on all four.
 3. **Publish** one piece of original data each quarter. Cited pages are increasingly not the top-ranked pages, so being the primary source matters more than position.
 4. **Move** some content budget into video and a newsletter you own. Both show the strongest returns in this report.
-5. **Brief** creators and customers as channels. Everyday voices are the most trusted creator type.
+5. **Brief** creators and customers as channels. Everyday voices are the most trusted creator type. A [social media scheduling tool](/blog/best-social-media-scheduling-tools/) keeps the calendar in one place.
 6. **Fund** brand in B2B. If 80% of deals go to the day-one favourite, awareness is pipeline.
 7. **Fix** measurement before adding channels. Run one incrementality test and one mix model review in the first quarter.
 8. **Set** rules for AI use. Use it for speed, and keep people on strategy, original research and final edits.
