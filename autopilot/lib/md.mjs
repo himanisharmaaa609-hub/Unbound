@@ -37,6 +37,8 @@ function inline(src, ctx) {
   });
   s = s.replace(/\[F(\d{1,3})\]/g, (_, n) => {
     ctx.cites.push(+n);
+    const src = ctx.srcMap && ctx.srcMap[n];
+    if (src) return `<a class="bp-srcl" href="${esc(src.url)}" target="_blank" rel="nofollow noopener noreferrer" title="${esc(`Source: ${src.publisher || ''}${src.year ? `, ${src.year}` : ''}`)}" aria-label="${esc(`Source: ${src.publisher || 'link'}`)}"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2h6v6M10 2 3 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>`;
     return `<sup class="bp-cite"><a href="#src-${n}" aria-label="Source ${n}">${n}</a></sup>`;
   });
   s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
@@ -46,8 +48,8 @@ function inline(src, ctx) {
 const isTableSep = (l) => /^\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)*\|?$/.test(l.trim());
 const cells = (l) => l.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map((c) => c.trim());
 
-export function renderMarkdown(md, { origin, blocks = {} } = {}) {
-  const ctx = { origin, errors: [], links: [], cites: [], headings: [], markers: [] };
+export function renderMarkdown(md, { origin, blocks = {}, srcMap = null } = {}) {
+  const ctx = { origin, srcMap, errors: [], links: [], cites: [], headings: [], markers: [] };
   const lines = String(md).replace(/\r\n/g, '\n').split('\n');
   const out = [];
   let i = 0;
@@ -59,7 +61,7 @@ export function renderMarkdown(md, { origin, blocks = {} } = {}) {
     const t = line.trim();
     if (!t) { flush(); i++; continue; }
     let m;
-    if ((m = t.match(/^\{\{(SHOT|FIG):([a-z0-9-]{1,40})\}\}$/))) {
+    if ((m = t.match(/^\{\{(SHOT|FIG|VIZ):([a-z0-9-]{1,40})\}\}$/))) {
       flush();
       ctx.markers.push({ type: m[1], key: m[2] });
       const html = blocks[`${m[1]}:${m[2]}`];

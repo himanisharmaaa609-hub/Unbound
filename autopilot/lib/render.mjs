@@ -115,12 +115,31 @@ function shell({ depth, title, description, canonical, ogImage, ogType = 'websit
   const extra = [
     noindex ? '<meta name="robots" content="noindex">' : '',
     `<link rel="alternate" type="application/rss+xml" title="UNBOUND Insights" href="${ORIGIN}/blog/feed.xml">`,
-    `<link rel="stylesheet" href="${prefix}css/blog.css?v=bp7">`,
+    `<link rel="stylesheet" href="${prefix}css/blog.css?v=bp8">`,
     ...jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`),
   ].filter(Boolean).join('\n');
   before = before.replace('</head>', `${extra}\n</head>`);
   if (active) before = before.replace(/(<a href="[^"]*blog\/" title="Blog")/, '$1 class="is-active"');
   return { before, after, prefix };
+}
+
+
+// Animated in-page data figures. figures/<name>.viz.json holds numbers and labels only; the markup is built here.
+function vizHtml(v) {
+  const cap = `<figcaption>${v.title ? `<b>${esc(v.title)}</b>` : ''}${v.sub ? `<span>${esc(v.sub)}</span>` : ''}</figcaption>`;
+  const src = v.source ? `<p class="bp-viz-src">${v.srcUrl ? `Data: <a href="${esc(v.srcUrl)}" target="_blank" rel="nofollow noopener noreferrer">${esc(v.source)}</a>` : `Data: ${esc(v.source)}`}</p>` : '';
+  const rows = Array.isArray(v.rows) ? v.rows : [];
+  const max = Number(v.max) || Math.max(1, ...rows.map((r) => Number(r.value) || 0));
+  const pct = (r) => Math.max(2, Math.min(100, ((Number(r.value) || 0) / max) * 100)).toFixed(1);
+  let body = '';
+  if (v.type === 'stats') {
+    body = `<div class="bp-stats">${(v.items || []).map((it, i) => `<div class="bp-stat" style="--i:${i}"><div class="bp-stat-n">${esc(it.prefix || '')}<span data-count="${esc(it.value)}">${esc(it.value)}</span>${esc(it.suffix || '')}</div><div class="bp-stat-l">${esc(it.label)}</div>${it.src ? `<div class="bp-stat-s">${esc(it.src)}</div>` : ''}</div>`).join('')}</div>`;
+  } else if (v.type === 'cols') {
+    body = `<div class="bp-cols" role="img" aria-label="${esc(v.alt || v.title || '')}">${rows.map((r, i) => `<div class="bp-col${r.hl ? ' is-hl' : ''}${r.forecast ? ' is-fc' : ''}" style="--i:${i}"><span class="bp-col-v">${esc(r.display ?? r.value)}</span><span class="bp-col-b" style="--h:${pct(r)}%"></span><span class="bp-col-l">${esc(r.label)}</span></div>`).join('')}</div>`;
+  } else {
+    body = `<div class="bp-bars" role="img" aria-label="${esc(v.alt || v.title || '')}">${rows.map((r, i) => `<div class="bp-bar${r.hl ? ' is-hl' : ''}" style="--i:${i}"><span class="bp-bar-l">${esc(r.label)}</span><span class="bp-bar-t"><span class="bp-bar-f" style="--w:${pct(r)}%"></span></span><span class="bp-bar-v">${esc(r.display ?? r.value)}</span></div>`).join('')}</div>`;
+  }
+  return `<figure class="bp-fig bp-viz bp-viz-${esc(v.type || 'bars')}" data-viz>${cap}${body}${src}</figure>`;
 }
 
 // ---------------------------------------------------------------- post page
@@ -143,6 +162,7 @@ function figureBlocks(slug) {
   const figDir = path.join(cdir, 'figures');
   if (existsSync(figDir)) {
     for (const f of readdirSync(figDir)) {
+      if (f.endsWith('.viz.json')) { blocks[`VIZ:${f.replace(/\.viz\.json$/, '')}`] = vizHtml(readJson(path.join(figDir, f))); continue; }
       const m = f.match(/^([a-z0-9-]+)\.(json|chart\.json)$/);
       if (!m || f.endsWith('.chart.json') && m[2] !== 'chart.json') continue;
       const name = f.replace(/\.chart\.json$|\.json$/, '');
@@ -199,7 +219,9 @@ export function renderPost(slug, { drafts = false } = {}) {
   const facts = readOpt(path.join(cdir, 'facts.json'), []);
   const { blocks, missing } = figureBlocks(slug);
   const md = readFileSync(path.join(cdir, 'post.md'), 'utf8');
-  const r = renderMarkdown(md, { origin: ORIGIN, blocks });
+  const inlineSrc = meta.sources === 'inline';
+  const srcMap = inlineSrc ? Object.fromEntries(facts.map((f) => [String(f.id).replace(/^F/, ''), f])) : null;
+  const r = renderMarkdown(md, { origin: ORIGIN, blocks, srcMap });
   if (r.errors.length) throw new Error(`post.md: ${r.errors.join('; ')}`);
 
   const url = `${ORIGIN}/blog/${slug}/`;
@@ -283,7 +305,7 @@ ${cover ? `<figure class="bp-cover wrap"><img src="cover.webp" alt="${esc(meta.c
   <div class="bp-body">
 ${r.html}
 ${faq.length ? `<section class="bp-faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2>${faq.map((q) => `<details><summary>${esc(q.q)}</summary><p>${inline(q.a)}</p></details>`).join('')}</section>` : ''}
-${sources.length ? `<section class="bp-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ol>${sources.map((f) => {
+${sources.length && !inlineSrc ? `<section class="bp-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ol>${sources.map((f) => {
     const n = String(f.id).replace(/^F/, '');
     return `<li id="src-${n}"><a href="${esc(f.url)}" target="_blank" rel="nofollow noopener noreferrer">${esc(f.title || f.url)}</a>${f.publisher ? `, ${esc(f.publisher)}` : ''}${f.date ? `, ${esc(f.date)}` : ''}</li>`;
   }).join('')}</ol></section>` : ''}
@@ -298,7 +320,7 @@ ${sources.length ? `<section class="bp-sources" aria-labelledby="sources"><h2 id
 </div>
 </article>
 ${related.length ? `<section class="bp-related wrap" aria-labelledby="more"><h2 id="more">More from UNBOUND Insights</h2><div class="bp-grid">${related.map((p) => card(p, '../')).join('')}</div></section>` : ''}
-<script src="../../js/blog.js?v=bp5" defer></script>
+<script src="../../js/blog.js?v=bp6" defer></script>
 </main>${s.after}`;
   mkdirSync(blogDir(slug), { recursive: true });
   writeFileSync(path.join(blogDir(slug), 'index.html'), html);

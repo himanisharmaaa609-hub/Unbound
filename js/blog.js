@@ -36,4 +36,26 @@
       setTimeout(() => { btn.classList.remove('is-done'); if (label) label.textContent = 'Copy link'; }, 1800);
     });
   });
+
+  // Data figures: animate in when scrolled into view; count numbers up once.
+  const vizzes = [...document.querySelectorAll('[data-viz]')];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const countUp = (el) => {
+    const raw = el.dataset.count; const end = parseFloat(raw.replace(/,/g, ''));
+    if (!isFinite(end) || reduce) return;
+    const dec = (raw.split('.')[1] || '').length; const comma = raw.includes(','); const t0 = performance.now();
+    const fmt = (n) => { const s = n.toFixed(dec); return comma ? Number(s).toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec }) : s; };
+    const step = (t) => { const p = Math.min(1, (t - t0) / 1300); el.textContent = fmt(end * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); else el.textContent = raw; };
+    requestAnimationFrame(step);
+  };
+  if (vizzes.length) {
+    if (!('IntersectionObserver' in window)) vizzes.forEach((v) => v.classList.add('is-in'));
+    else {
+      const io = new IntersectionObserver((es) => es.forEach((e) => {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('is-in'); e.target.querySelectorAll('[data-count]').forEach(countUp); io.unobserve(e.target);
+      }), { threshold: 0.25 });
+      vizzes.forEach((v) => io.observe(v));
+    }
+  }
 })();
