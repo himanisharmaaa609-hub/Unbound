@@ -97,6 +97,8 @@ Use these steps to plan the switch.
 
 For a broader shortlist of Indian firms that offer leadership inside a wider retainer, see this guide to [digital marketing agencies in India](/blog/digital-marketing-agencies-india/).
 
+If the fractional route fits, the list of [fractional CMO companies](/blog/fractional-cmo-companies/) compares the main providers by model and published price.
+
 ## How an outsourced marketing team handles CMO-level leadership
 
 An outsourced marketing team gives a startup a fractional CMO and the people to execute the plan, without hiring both separately. The same team can later help document the function for a full-time CMO.

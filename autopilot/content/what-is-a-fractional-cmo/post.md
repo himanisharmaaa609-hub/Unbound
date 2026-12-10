@@ -78,6 +78,8 @@ Agencies across India also offer fractional CMO work inside wider retainers. Thi
 
 For the budget and channel figures a marketing leader will plan against, see the report on [digital marketing in 2027](/blog/digital-marketing-2027/).
 
+Ready to shortlist? The list of [fractional CMO companies](/blog/fractional-cmo-companies/) compares firms, marketplaces and agencies by model and published price.
+
 ## How an outsourced marketing team handles the fractional CMO role
 
 A fractional CMO is most useful when the plan turns into shipped work quickly. An outsourced marketing team puts the senior leader and the execution people under one retainer, so the plan, the campaigns and the report come from the same place.

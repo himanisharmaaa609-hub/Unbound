@@ -164,6 +164,8 @@ Brainguru does not publish GEO prices [F42]. The page lists the factors that dri
 
 The [digital marketing in 2027 data report](/blog/digital-marketing-2027/) compares the published figures on AI citations and AI traffic.
 
+To check an agency's reporting, see the comparison of [AI visibility tools](/blog/ai-visibility-tools/) and what each one measures.
+
 ## How an outsourced marketing team handles AEO and GEO
 
 AEO and GEO rarely work as a stand-alone project. AI answers draw on a brand's website, its content, its press coverage and its mentions elsewhere. Those pieces usually sit with different vendors. An outsourced marketing team can run them as one plan, so the same questions shape the website, blog posts and PR pitches. At UNBOUND, SEO, content, PR and the website sit inside one retainer, led by a senior team. If you want to talk through where your brand stands, [book a free 30-minute call](/#book).

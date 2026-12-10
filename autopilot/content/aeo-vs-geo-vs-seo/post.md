@@ -112,6 +112,8 @@ Budget should follow where buyers look. A business that sells to Indian small an
 
 The data report on [digital marketing in 2027](/blog/digital-marketing-2027/) shows how much traffic search engines and AI assistants each send today.
 
+Tracking is the next step. The comparison of [AI visibility tools](/blog/ai-visibility-tools/) lists what each tracker measures and costs.
+
 ## How an outsourced marketing team handles all three
 
 SEO, AEO and GEO share the same pages, the same facts and the same PR, so splitting them across vendors creates gaps and repeated work. An [outsourced marketing team](/services/outsourced-marketing/) can run them as one programme and report them side by side with leads and sales.

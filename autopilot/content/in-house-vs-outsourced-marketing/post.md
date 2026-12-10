@@ -111,6 +111,8 @@ A hybrid can also run the other way. A company with an execution team but no sen
 
 The report on [digital marketing in 2027](/blog/digital-marketing-2027/) shows what marketing teams are being asked to cover next year.
 
+A middle route is part-time leadership. The list of [fractional CMO companies](/blog/fractional-cmo-companies/) shows who offers it and at what published price.
+
 ## How an outsourced marketing team handles this choice
 
 An outsourced marketing department removes most of the hiring and management work while keeping one plan across channels. The founder sets goals and approves direction. The outside team runs strategy, content, search, social media and PR together and reports against business numbers.

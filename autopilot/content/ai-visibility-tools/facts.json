@@ -1,0 +1,821 @@
+[
+  {
+    "id": "F1",
+    "claim": "Peec AI Starter is listed at $95 a month on monthly billing.",
+    "quote": "Starter $ 95 /mo Monthly For SEO and content managers getting started with AI Search visibility.",
+    "url": "https://peec.ai/pricing",
+    "title": "Pricing for Peec AI",
+    "publisher": "Peec AI",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F2",
+    "claim": "Peec AI Starter includes 50 prompts, a choice of 3 models, unlimited users, daily tracking and 1 project.",
+    "quote": "This includes: 50 prompts Choose 3 models Unlimited users Daily tracking frequency 1 project",
+    "url": "https://peec.ai/pricing",
+    "title": "Pricing for Peec AI",
+    "publisher": "Peec AI",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F3",
+    "claim": "Peec AI Pro is listed at $245 a month with 150 prompts.",
+    "quote": "Pro $ 245 /mo Monthly For SEO teams that need sophisticated AI Search tracking and insights. Get started This includes: 150 prompts",
+    "url": "https://peec.ai/pricing",
+    "title": "Pricing for Peec AI",
+    "publisher": "Peec AI",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F4",
+    "claim": "Peec AI Advanced is listed at $495 a month with 350 prompts.",
+    "quote": "Advanced $ 495 /mo Monthly For marketing teams managing multiple projects with deeper reporting. Get started This includes: 350 prompts",
+    "url": "https://peec.ai/pricing",
+    "title": "Pricing for Peec AI",
+    "publisher": "Peec AI",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F5",
+    "claim": "Peec AI offers a 15% discount for annual billing.",
+    "quote": "We offer a 15% discount for customers who choose annual billing.",
+    "url": "https://peec.ai/pricing",
+    "title": "Pricing for Peec AI",
+    "publisher": "Peec AI",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F6",
+    "claim": "Peec AI lists ChatGPT, Perplexity, AI Overview, AI Mode and Gemini among the models available on standard plans.",
+    "quote": "Available models ChatGPT Perplexity AI Overview AI Mode Gemini Naver AI Briefing ERNIE (Baidu) Bing AI Mode Meta AI",
+    "url": "https://peec.ai/pricing",
+    "title": "Pricing for Peec AI",
+    "publisher": "Peec AI",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F7",
+    "claim": "Peec AI Enterprise tracks up to 26 models.",
+    "quote": "Up to 26 LLM models tracked",
+    "url": "https://peec.ai/pricing",
+    "title": "Pricing for Peec AI",
+    "publisher": "Peec AI",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F8",
+    "claim": "Peec AI counts 50 prompts on 3 models for 30 days as 4500 AI answers.",
+    "quote": "If you are running 50 prompts across 3 models for 30 days, we would analyze 50x3x30 = 4500 AI answers.",
+    "url": "https://peec.ai/pricing",
+    "title": "Pricing for Peec AI",
+    "publisher": "Peec AI",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F9",
+    "claim": "Peec AI says 4000+ brands and agencies trust it.",
+    "quote": "Trusted by 4000+ brands and agencies",
+    "url": "https://peec.ai/pricing",
+    "title": "Pricing for Peec AI",
+    "publisher": "Peec AI",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F10",
+    "claim": "Peec AI lets customers add extra models as a paid add-on.",
+    "quote": "Track more AI models without switching plans.",
+    "url": "https://peec.ai/pricing",
+    "title": "Pricing for Peec AI",
+    "publisher": "Peec AI",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F11",
+    "claim": "Nightwatch Starter is listed at €79 a month, shown as €948 billed yearly, with a 14-day free trial.",
+    "quote": "Starter For individuals & small sites € 79 /mo € 948 billed yearly Save € 240 Start free trial 14-day free trial · No credit card required 500 Keywords 50 AI prompts",
+    "url": "https://nightwatch.io/pricing/",
+    "title": "Nightwatch Pricing: Rank Tracking & AI Visibility Plans",
+    "publisher": "Nightwatch",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F12",
+    "claim": "Nightwatch Starter collects 1,500 AI answers a month.",
+    "quote": "AI answers / mo Total AI responses collected for those prompts each month. 1,500",
+    "url": "https://nightwatch.io/pricing/",
+    "title": "Nightwatch Pricing: Rank Tracking & AI Visibility Plans",
+    "publisher": "Nightwatch",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F13",
+    "claim": "Nightwatch tracks ChatGPT, Gemini, Perplexity, AI Mode and AI Overview, with Claude on Enterprise.",
+    "quote": "AI platforms ChatGPT Gemini Perplexity AI Mode AI Overview Claude, on Enterprise",
+    "url": "https://nightwatch.io/pricing/",
+    "title": "Nightwatch Pricing: Rank Tracking & AI Visibility Plans",
+    "publisher": "Nightwatch",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F14",
+    "claim": "Nightwatch charges for keywords tracked, not team size.",
+    "quote": "Pay for keywords tracked, not team size.",
+    "url": "https://nightwatch.io/pricing/",
+    "title": "Nightwatch Pricing: Rank Tracking & AI Visibility Plans",
+    "publisher": "Nightwatch",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F15",
+    "claim": "Nightwatch Professional is listed at €159 a month with 150 AI prompts.",
+    "quote": "Professional For growing teams & agencies € 159 /mo € 1,908 billed yearly Save € 480 Start free trial 14-day free trial · No credit card required 2,500 Keywords 150 AI prompts",
+    "url": "https://nightwatch.io/pricing/",
+    "title": "Nightwatch Pricing: Rank Tracking & AI Visibility Plans",
+    "publisher": "Nightwatch",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F16",
+    "claim": "Nightwatch tracks Google, YouTube, Bing, Yahoo, DuckDuckGo and Google Maps rankings.",
+    "quote": "Search engines Google YouTube Bing Yahoo DuckDuckGo Google Maps",
+    "url": "https://nightwatch.io/pricing/",
+    "title": "Nightwatch Pricing: Rank Tracking & AI Visibility Plans",
+    "publisher": "Nightwatch",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F17",
+    "claim": "LLMrefs lists one plan at $79 a month with a 7-day free trial.",
+    "quote": "All in One For marketing teams $ 79 /month Limited time only Start 7-day Free Trial",
+    "url": "https://llmrefs.com/",
+    "title": "LLMrefs: Generative AI Search Analytics",
+    "publisher": "LLMrefs",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F18",
+    "claim": "The LLMrefs plan tracks 500 prompts.",
+    "quote": "Track 500 prompts for brand mentions, sources and fan-out queries",
+    "url": "https://llmrefs.com/",
+    "title": "LLMrefs: Generative AI Search Analytics",
+    "publisher": "LLMrefs",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F19",
+    "claim": "LLMrefs says it tracks ChatGPT, Google AI Overviews, AI Mode, Gemini, Perplexity, Claude, Grok, Copilot, Meta and DeepSeek.",
+    "quote": "We track all major AI models including ChatGPT GPT-5, Google AI Overviews, AI Mode, Gemini, Perplexity, Claude, Grok, Copilot, Meta, DeepSeek.",
+    "url": "https://llmrefs.com/",
+    "title": "LLMrefs: Generative AI Search Analytics",
+    "publisher": "LLMrefs",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F20",
+    "claim": "LLMrefs tracks keywords and generates the prompts itself.",
+    "quote": "With LLMrefs you track keywords, not prompts",
+    "url": "https://llmrefs.com/",
+    "title": "LLMrefs: Generative AI Search Analytics",
+    "publisher": "LLMrefs",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F21",
+    "claim": "LLMrefs updates every keyword at least once a week.",
+    "quote": "Every keyword is updated in the dashboard at least once per week.",
+    "url": "https://llmrefs.com/",
+    "title": "LLMrefs: Generative AI Search Analytics",
+    "publisher": "LLMrefs",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F22",
+    "claim": "LLMrefs includes unlimited team members.",
+    "quote": "Unlimited team members in your organization",
+    "url": "https://llmrefs.com/",
+    "title": "LLMrefs: Generative AI Search Analytics",
+    "publisher": "LLMrefs",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F23",
+    "claim": "LLMrefs describes large language models as non-deterministic with an infinite number of prompts.",
+    "quote": "large language models are non-deterministic & there is an infinite number of prompts",
+    "url": "https://llmrefs.com/",
+    "title": "LLMrefs: Generative AI Search Analytics",
+    "publisher": "LLMrefs",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F24",
+    "claim": "Rankscale plans start from €99 a month with every engine on every plan.",
+    "quote": "Rankscale pricing: plans from €99 a month, every AI engine on every plan",
+    "url": "https://rankscale.ai/pricing",
+    "title": "Rankscale pricing",
+    "publisher": "Rankscale",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F25",
+    "claim": "Rankscale Pro covers up to 4,800 AI answers a month, equal to 1,200 credits, with a 7-day trial.",
+    "quote": "Up to 4,800 AI answers a month = 1,200 credits · every engine 7-day trial",
+    "url": "https://rankscale.ai/pricing",
+    "title": "Rankscale pricing",
+    "publisher": "Rankscale",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F26",
+    "claim": "Rankscale includes 17+ AI engines on every plan.",
+    "quote": "17+ AI engines. All countries. All languages. On every plan.",
+    "url": "https://rankscale.ai/pricing",
+    "title": "Rankscale pricing",
+    "publisher": "Rankscale",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F27",
+    "claim": "Rankscale Pro is for a team tracking up to 10 brands.",
+    "quote": "Pro For a team tracking up to 10 brands",
+    "url": "https://rankscale.ai/pricing",
+    "title": "Rankscale pricing",
+    "publisher": "Rankscale",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F28",
+    "claim": "Rankscale charges different credits per engine, such as 0.25 credits for a Google AI Overviews check.",
+    "quote": "Google AI Overviews App (GUI) · 0.25 credits",
+    "url": "https://rankscale.ai/pricing",
+    "title": "Rankscale pricing",
+    "publisher": "Rankscale",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F29",
+    "claim": "Rankscale names AI Overviews, AI Mode, ChatGPT, Perplexity, Gemini, Claude, Copilot and DeepSeek among its engines.",
+    "quote": "Track visibility in Google AI Overviews and AI Mode, plus ChatGPT, Perplexity, Muse Spark, Gemini, Claude, Copilot, and DeepSeek, all 17+ engines in one platform.",
+    "url": "https://rankscale.ai/",
+    "title": "AI Visibility Platform | Rankscale AI",
+    "publisher": "Rankscale",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F31",
+    "claim": "Scrunch Core is listed at $250 a month.",
+    "quote": "Core $ 250 /mo For brands to evaluate Scrunch, establish AI visibility benchmarks, and prove impact before scaling.",
+    "url": "https://scrunch.com/pricing",
+    "title": "Scrunch | Pricing",
+    "publisher": "Scrunch",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F32",
+    "claim": "Scrunch Core includes 15,000 responses a month, 1 brand and 5 seats.",
+    "quote": "15,000 responses / month 10 citation targets / month 10 pages optimized 10 pages generated / month 1 brand / 5 seats",
+    "url": "https://scrunch.com/pricing",
+    "title": "Scrunch | Pricing",
+    "publisher": "Scrunch",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F33",
+    "claim": "Scrunch Core supports 8 AI platforms and has a 7-day free trial.",
+    "quote": "8 LLMs supported ChatGPT Perplexity Gemini Google AIO Google AI Mode Microsoft Copilot Grok Meta AI Start 7-day free trial",
+    "url": "https://scrunch.com/pricing",
+    "title": "Scrunch | Pricing",
+    "publisher": "Scrunch",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F34",
+    "claim": "Scrunch offers Claude as an add-on on its Enterprise plan.",
+    "quote": "9 LLMs supported ChatGPT Perplexity Gemini Google AIO Google AI Mode Microsoft Copilot Grok Meta AI As add-on: Claude",
+    "url": "https://scrunch.com/pricing",
+    "title": "Scrunch | Pricing",
+    "publisher": "Scrunch",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F35",
+    "claim": "Scrunch says 500+ brands and agencies trust it.",
+    "quote": "Trusted by 500+ leading brands and agencies",
+    "url": "https://scrunch.com/pricing",
+    "title": "Scrunch | Pricing",
+    "publisher": "Scrunch",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F36",
+    "claim": "Scrunch Agent Pages deliver an optimised experience to AI agents.",
+    "quote": "Agent Pages Deliver an optimized experience to AI agents.",
+    "url": "https://scrunch.com/pricing",
+    "title": "Scrunch | Pricing",
+    "publisher": "Scrunch",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F37",
+    "claim": "AthenaHQ Starter is listed at $295 a month.",
+    "quote": "Starter $ 295 /month Enterprise Custom",
+    "url": "https://athenahq.ai/pricing",
+    "title": "Plans & Pricing | AthenaHQ",
+    "publisher": "AthenaHQ",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F38",
+    "claim": "AthenaHQ Starter includes 3,600 credits a month, and 1 credit is 1 AI response.",
+    "quote": "Credits /month 3,600 1 credit = 1 AI response",
+    "url": "https://athenahq.ai/pricing",
+    "title": "Plans & Pricing | AthenaHQ",
+    "publisher": "AthenaHQ",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F39",
+    "claim": "AthenaHQ monitors ChatGPT, Perplexity, Google AI Overviews, AI Mode, Gemini, Claude, Copilot and Grok.",
+    "quote": "Visibility across ChatGPT, Perplexity, Google AI Overviews, Google AI Mode, Gemini, Claude, Copilot, Grok, and more",
+    "url": "https://athenahq.ai/pricing",
+    "title": "Plans & Pricing | AthenaHQ",
+    "publisher": "AthenaHQ",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F40",
+    "claim": "AthenaHQ sells API access and extra credits as paid add-ons on Starter.",
+    "quote": "API access and extra credits are optional add-ons billed on top of the Starter subscription.",
+    "url": "https://athenahq.ai/pricing",
+    "title": "Plans & Pricing | AthenaHQ",
+    "publisher": "AthenaHQ",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F41",
+    "claim": "AthenaHQ shows 17% off for annual billing.",
+    "quote": "Annual (17% off)",
+    "url": "https://athenahq.ai/pricing",
+    "title": "Plans & Pricing | AthenaHQ",
+    "publisher": "AthenaHQ",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F42",
+    "claim": "AthenaHQ has a free tier that includes 300 credits.",
+    "quote": "Includes 300 credits",
+    "url": "https://athenahq.ai/pricing",
+    "title": "Plans & Pricing | AthenaHQ",
+    "publisher": "AthenaHQ",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F43",
+    "claim": "AthenaHQ Starter gives visibility across 11 models.",
+    "quote": "Visibility across 11 models",
+    "url": "https://athenahq.ai/pricing",
+    "title": "Plans & Pricing | AthenaHQ",
+    "publisher": "AthenaHQ",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F44",
+    "claim": "AthenaHQ says it is now part of Bloomreach.",
+    "quote": "AthenaHQ is now part of Bloomreach",
+    "url": "https://athenahq.ai/",
+    "title": "AthenaHQ | Agents to Win on AI Search",
+    "publisher": "AthenaHQ",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F45",
+    "claim": "SE Visible Basic is listed at $89 a month, or from $71 on annual billing, with 75 prompts.",
+    "quote": "Basic From $ 71 $ 89 /mo Start free trial Includes 75 prompts tracked daily ~11,250 answers per month 5 projects",
+    "url": "https://visible.seranking.com/",
+    "title": "SE Visible: AI Visibility Platform by SE Ranking",
+    "publisher": "SE Ranking",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F46",
+    "claim": "SE Visible Basic and Core track ChatGPT, Gemini, AI Mode, AI Overview and Copilot.",
+    "quote": "Answer engines tracked: ChatGPT, Gemini, AI Mode, AI Overview, Copilot",
+    "url": "https://visible.seranking.com/",
+    "title": "SE Visible: AI Visibility Platform by SE Ranking",
+    "publisher": "SE Ranking",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F47",
+    "claim": "SE Visible Core is listed at $189 a month with 200 prompts.",
+    "quote": "Core From $ 151 $ 189 /mo Start free trial Includes 200 prompts tracked daily",
+    "url": "https://visible.seranking.com/",
+    "title": "SE Visible: AI Visibility Platform by SE Ranking",
+    "publisher": "SE Ranking",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F48",
+    "claim": "SE Visible Agency is listed at $399 a month with 1000 prompts and adds Claude.",
+    "quote": "Agency From $ 319 $ 399 /mo Start free trial Includes 1000 prompts tracked daily ~180,000 AI answers per month 30 projects Answer engines tracked: ChatGPT, Gemini, AI Mode, AI Overview, Copilot, Claude",
+    "url": "https://visible.seranking.com/",
+    "title": "SE Visible: AI Visibility Platform by SE Ranking",
+    "publisher": "SE Ranking",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F49",
+    "claim": "SE Visible has a 14-day free trial.",
+    "quote": "explore SE Visible with a 14 days free trial",
+    "url": "https://visible.seranking.com/",
+    "title": "SE Visible: AI Visibility Platform by SE Ranking",
+    "publisher": "SE Ranking",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F50",
+    "claim": "SE Visible lists query fan-out, local AI visibility and brand sentiment tracking as coming soon.",
+    "quote": "Query fan-out analysis coming soon Local AI Visibility coming soon AI Brand Sentiment Tracking coming soon",
+    "url": "https://visible.seranking.com/",
+    "title": "SE Visible: AI Visibility Platform by SE Ranking",
+    "publisher": "SE Ranking",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F51",
+    "claim": "SE Visible says the SE Ranking team has 13+ years of search expertise.",
+    "quote": "Built by the SE Ranking team, SE Visible combines AI answer data with established search intelligence, backed by 13+ years of expertise.",
+    "url": "https://visible.seranking.com/",
+    "title": "SE Visible: AI Visibility Platform by SE Ranking",
+    "publisher": "SE Ranking",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F52",
+    "claim": "SE Ranking SEO plans include AI visibility tracking for 25 prompts daily on 5 engines.",
+    "quote": "AI Visibility tracking 25 prompts daily 5 AI engines",
+    "url": "https://seranking.com/subscription.html",
+    "title": "Subscription | SE Ranking",
+    "publisher": "SE Ranking",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F53",
+    "claim": "SE Ranking Core is listed at $129 a month, or $103.20 on annual billing.",
+    "quote": "Core For teams with focused SEO work and repeatable delivery $ 103.20 $ 129.00 /mo",
+    "url": "https://seranking.com/subscription.html",
+    "title": "Subscription | SE Ranking",
+    "publisher": "SE Ranking",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F54",
+    "claim": "Semrush AI Visibility Toolkit Base is listed at $99 a month per domain, billed annually.",
+    "quote": "Base For businesses that want to track how they’re mentioned in AI search $ 99 /mo per domain billed annually",
+    "url": "https://www.semrush.com/pricing/ai/",
+    "title": "AI Visibility Toolkit Pricing | Semrush",
+    "publisher": "Semrush",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F55",
+    "claim": "Semrush Base tracks 25 custom prompts and mentions from ChatGPT, Google AI, Gemini and Perplexity.",
+    "quote": "Track 25 custom prompts (daily AI rankings) 1 domain for Brand Performance analysis Mentions from ChatGPT, Google AI, Gemini, and Perplexity",
+    "url": "https://www.semrush.com/pricing/ai/",
+    "title": "AI Visibility Toolkit Pricing | Semrush",
+    "publisher": "Semrush",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F56",
+    "claim": "Semrush Starter SEO + AI Search is listed at $199 monthly, or $165.17 a month billed annually.",
+    "quote": "$ 165 . 17 /mo billed annually instead of $ 199 monthly",
+    "url": "https://www.semrush.com/pricing/",
+    "title": "SEO & AI Search Plans and Pricing | Semrush",
+    "publisher": "Semrush",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F57",
+    "claim": "Semrush Starter includes 50 prompts tracked daily and 1 domain for AI brand performance.",
+    "quote": "50 prompts to track daily 1 domain for AI brand performance 300 AI visibility reports per day",
+    "url": "https://www.semrush.com/pricing/",
+    "title": "SEO & AI Search Plans and Pricing | Semrush",
+    "publisher": "Semrush",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F58",
+    "claim": "Semrush charges for additional users from $45 a month.",
+    "quote": "Additional Users Starting at $ 45 /mo",
+    "url": "https://www.semrush.com/pricing/",
+    "title": "SEO & AI Search Plans and Pricing | Semrush",
+    "publisher": "Semrush",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F59",
+    "claim": "Semrush offers a 7-day free trial of its AI visibility features.",
+    "quote": "Try free for 7 days",
+    "url": "https://www.semrush.com/features/ai-visibility/",
+    "title": "Semrush AI visibility features",
+    "publisher": "Semrush",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F60",
+    "claim": "Semrush has a free AI visibility checker covering ChatGPT, Gemini, AI Mode and AI Overviews.",
+    "quote": "Check your brand’s visibility in AI search results across ChatGPT, Gemini, AI Mode, and AI Overviews.",
+    "url": "https://www.semrush.com/free-tools/ai-search-visibility-checker/",
+    "title": "Free AI Visibility Tool | Semrush",
+    "publisher": "Semrush",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F61",
+    "claim": "Ahrefs prompt tracking is free with paid Lite plans and above, and starts at $50 a month.",
+    "quote": "Free for every paid Ahrefs Lite plan and above. See how it works → Starts at $50/mo",
+    "url": "https://ahrefs.com/brand-radar",
+    "title": "Ahrefs Brand Radar",
+    "publisher": "Ahrefs",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F62",
+    "claim": "The Ahrefs AI Visibility Index covers 614 million prompts.",
+    "quote": "See any brand’s AI visibility instantly across 614 million prompts.",
+    "url": "https://ahrefs.com/brand-radar",
+    "title": "Ahrefs Brand Radar",
+    "publisher": "Ahrefs",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F63",
+    "claim": "The Ahrefs AI Visibility Index starts at $199 a month.",
+    "quote": "Explore AI Visibility Index → Starts at $199/mo",
+    "url": "https://ahrefs.com/brand-radar",
+    "title": "Ahrefs Brand Radar",
+    "publisher": "Ahrefs",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F64",
+    "claim": "Ahrefs paid plans include a daily custom prompt quota: Lite 5, Standard 10, Advanced 20.",
+    "quote": "Every paid Ahrefs plan includes a daily Custom Prompts quota (Lite 5, Standard 10, Advanced 20), with larger check-based packages available.",
+    "url": "https://ahrefs.com/brand-radar",
+    "title": "Ahrefs Brand Radar",
+    "publisher": "Ahrefs",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F65",
+    "claim": "The Ahrefs AI Visibility Index covers AI Overviews, AI Mode, ChatGPT, Gemini and Perplexity.",
+    "quote": "The AI Visibility Index covers: AI Overviews AI Mode ChatGPT Gemini Perplexity",
+    "url": "https://ahrefs.com/brand-radar",
+    "title": "Ahrefs Brand Radar",
+    "publisher": "Ahrefs",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F66",
+    "claim": "Ahrefs Custom Prompts also supports Claude.",
+    "quote": "Custom Prompts supports all of the above plus Claude.",
+    "url": "https://ahrefs.com/brand-radar",
+    "title": "Ahrefs Brand Radar",
+    "publisher": "Ahrefs",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F67",
+    "claim": "Claude uses 8 checks per update in Ahrefs Brand Radar.",
+    "quote": "Claude consumes 8 checks per update.",
+    "url": "https://ahrefs.com/brand-radar",
+    "title": "Ahrefs Brand Radar",
+    "publisher": "Ahrefs",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F68",
+    "claim": "Ahrefs says its index may have limited coverage for brands with little search volume.",
+    "quote": "may have limited coverage for brands with little or no search volume",
+    "url": "https://ahrefs.com/brand-radar",
+    "title": "Ahrefs Brand Radar",
+    "publisher": "Ahrefs",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F69",
+    "claim": "Ahrefs re-tests index question sets monthly on a 90-day window.",
+    "quote": "Question sets are re-tested monthly on a 90-day reporting window.",
+    "url": "https://ahrefs.com/brand-radar",
+    "title": "Ahrefs Brand Radar",
+    "publisher": "Ahrefs",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F70",
+    "claim": "Ahrefs Lite is listed at $129 a month.",
+    "quote": "Lite $ 129 / mo Standard $ 249 / mo Advanced $ 449 / mo",
+    "url": "https://ahrefs.com/pricing",
+    "title": "Plans & pricing | Ahrefs",
+    "publisher": "Ahrefs",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F71",
+    "claim": "Profound retired its Starter and Growth plans in September 2026, ending the $399 and $499 prices.",
+    "quote": "Profound retired its Starter and Growth plans for brands in September 2026. The $399 and $499 prices associated with those plans are no longer available for new subscriptions.",
+    "url": "https://www.tryprofound.com/pricing",
+    "title": "Pricing | Profound",
+    "publisher": "Profound",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F72",
+    "claim": "Profound offers Enterprise plans with custom pricing.",
+    "quote": "Profound offers Enterprise plans with custom pricing based on your team’s needs.",
+    "url": "https://www.tryprofound.com/pricing",
+    "title": "Pricing | Profound",
+    "publisher": "Profound",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F73",
+    "claim": "Profound Enterprise tracks up to 11 answer engines.",
+    "quote": "Up to 11 Answer Engines tracked",
+    "url": "https://www.tryprofound.com/pricing",
+    "title": "Pricing | Profound",
+    "publisher": "Profound",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F74",
+    "claim": "Profound lists ChatGPT, Perplexity, AI Mode, Gemini, Grok, DeepSeek, Claude and AI Overviews among its engines.",
+    "quote": "ChatGPT Perplexity Google AI Mode Gemini Grok DeepSeek Anthropic Claude Google AI Overviews Exa Search Muse Spark Qwen",
+    "url": "https://www.tryprofound.com/pricing",
+    "title": "Pricing | Profound",
+    "publisher": "Profound",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F75",
+    "claim": "Profound runs structured prompts and tracks citations, sentiment, ranking and competitive presence.",
+    "quote": "Profound runs structured prompts across AI platforms, analyzing where and how your brand appears in responses, tracking citations, sentiment, ranking, and competitive presence.",
+    "url": "https://www.tryprofound.com/pricing",
+    "title": "Pricing | Profound",
+    "publisher": "Profound",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F76",
+    "claim": "Profound Prompt Volumes shows what users are prompting AI answer engines.",
+    "quote": "Prompt Volumes See what users are prompting AI Answer Engines",
+    "url": "https://www.tryprofound.com/pricing",
+    "title": "Pricing | Profound",
+    "publisher": "Profound",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F77",
+    "claim": "Profound prices its Agents on credits.",
+    "quote": "Profound Agents are priced on a credit-based model.",
+    "url": "https://www.tryprofound.com/pricing",
+    "title": "Pricing | Profound",
+    "publisher": "Profound",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F78",
+    "claim": "Profound last updated its pricing FAQ on 16 November 2026.",
+    "quote": "Last updated: November 16, 2026",
+    "url": "https://www.tryprofound.com/pricing",
+    "title": "Pricing | Profound",
+    "publisher": "Profound",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F79",
+    "claim": "Conductor tracks brand visibility across ChatGPT, Gemini, Claude and traditional search.",
+    "quote": "Track your brand's visibility across ChatGPT, Gemini, Claude, traditional search, and more",
+    "url": "https://www.conductor.com/",
+    "title": "Conductor: Win in AI Search",
+    "publisher": "Conductor",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F80",
+    "claim": "Conductor Growth highlights list 2,500 AI Search Credits a year and 5,000 tracked keywords.",
+    "quote": "2,500 AI Search Credits / Year 25,000 Pages Analyzed 5,000 Tracked Keywords 25 Tracked Competitors",
+    "url": "https://www.conductor.com/pricing/",
+    "title": "Plans for enterprises | Conductor",
+    "publisher": "Conductor",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F81",
+    "claim": "Conductor Essentials is for smaller teams setting up AEO and SEO.",
+    "quote": "Essentials For smaller teams establishing the foundation of AEO + SEO with core capabilities and reporting.",
+    "url": "https://www.conductor.com/pricing/",
+    "title": "Plans for enterprises | Conductor",
+    "publisher": "Conductor",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F82",
+    "claim": "Conductor says its pricing is built around value, not seats.",
+    "quote": "Pricing built around the value you get, not the seats you buy.",
+    "url": "https://www.conductor.com/pricing/",
+    "title": "Plans for enterprises | Conductor",
+    "publisher": "Conductor",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F83",
+    "claim": "Conductor offers a free instant AI visibility report.",
+    "quote": "Get an instant report on how your brand appears across ChatGPT, Perplexity, Google AI Overviews, and more.",
+    "url": "https://www.conductor.com/",
+    "title": "Conductor: Win in AI Search",
+    "publisher": "Conductor",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F84",
+    "claim": "Conductor Essentials highlights list 500 tracked keywords and 5 tracked competitors.",
+    "quote": "1,000 Pages Analyzed 500 Tracked Keywords 5 Tracked Competitors",
+    "url": "https://www.conductor.com/pricing/",
+    "title": "Plans for enterprises | Conductor",
+    "publisher": "Conductor",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F85",
+    "claim": "HubSpot's AI Search Grader is a free, one-time check of ChatGPT, Perplexity and Gemini.",
+    "quote": "HubSpot's AI Search Grader is a free, one-time check that reveals what ChatGPT, Perplexity, and Gemini say about you based on their training data.",
+    "url": "https://www.hubspot.com/aeo-grader",
+    "title": "AI Search Grader | HubSpot",
+    "publisher": "HubSpot",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F86",
+    "claim": "The AI Search Grader score combines five weighted dimensions worth 100 points.",
+    "quote": "The score combines five weighted dimensions: Sentiment Results (40 pts), Presence Quality (20 pts), Brand Recognition (20 pts), AI Share of Voice (10 pts), and Market Competition (10 pts).",
+    "url": "https://www.hubspot.com/aeo-grader",
+    "title": "AI Search Grader | HubSpot",
+    "publisher": "HubSpot",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F87",
+    "claim": "HubSpot AEO costs $50 a month or comes with Marketing Hub Pro and Enterprise.",
+    "quote": "HubSpot AEO is available for $50/month or included in Marketing Hub Pro and Enterprise.",
+    "url": "https://www.hubspot.com/aeo-grader",
+    "title": "AI Search Grader | HubSpot",
+    "publisher": "HubSpot",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F88",
+    "claim": "The AI Search Grader snapshot is ready in under two minutes.",
+    "quote": "Your free, one-time snapshot is ready in under two minutes.",
+    "url": "https://www.hubspot.com/aeo-grader",
+    "title": "AI Search Grader | HubSpot",
+    "publisher": "HubSpot",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F89",
+    "claim": "HubSpot AEO monitors ChatGPT, Perplexity and Gemini week over week.",
+    "quote": "HubSpot AEO monitors your brand visibility week over week across ChatGPT, Perplexity, and Gemini.",
+    "url": "https://www.hubspot.com/aeo-grader",
+    "title": "AI Search Grader | HubSpot",
+    "publisher": "HubSpot",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F90",
+    "claim": "Peec AI scores prompt volume as relative demand from 1 to 5.",
+    "quote": "Relative demand for the topic behind each tracked prompt, scored 1–5.",
+    "url": "https://peec.ai/pricing",
+    "title": "Pricing for Peec AI",
+    "publisher": "Peec AI",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F91",
+    "claim": "Scrunch offers an AI audit with results in 30 seconds and no credit card.",
+    "quote": "See results in 30 seconds No credit card required",
+    "url": "https://scrunch.com/pricing",
+    "title": "Scrunch | Pricing",
+    "publisher": "Scrunch",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "F92",
+    "claim": "Ahrefs offers a free preview of AI visibility.",
+    "quote": "Preview your AI visibility for free",
+    "url": "https://ahrefs.com/brand-radar",
+    "title": "Ahrefs Brand Radar",
+    "publisher": "Ahrefs",
+    "date": "2026-12-10"
+  }
+]

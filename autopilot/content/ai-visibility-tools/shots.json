@@ -1,0 +1,14 @@
+[
+  { "key": "peec", "name": "Peec AI", "url": "https://peec.ai/pricing", "alt": "Pricing page of Peec AI, an AI search visibility tracker for marketing teams" },
+  { "key": "llmrefs", "name": "LLMrefs", "url": "https://llmrefs.com/", "alt": "Homepage of LLMrefs, a keyword-based AI search analytics tool" },
+  { "key": "rankscale", "name": "Rankscale", "url": "https://rankscale.ai/pricing", "alt": "Pricing page of Rankscale, an AI visibility platform priced by credits" },
+  { "key": "scrunch", "name": "Scrunch", "url": "https://scrunch.com/pricing", "alt": "Pricing page of Scrunch, an AI search monitoring and optimisation platform" },
+  { "key": "athenahq", "name": "AthenaHQ", "url": "https://athenahq.ai/pricing", "alt": "Plans and pricing page of AthenaHQ, an AI search visibility platform" },
+  { "key": "sevisible", "name": "SE Visible", "url": "https://visible.seranking.com/", "alt": "Homepage of SE Visible, the AI visibility platform by SE Ranking" },
+  { "key": "semrush", "name": "Semrush AI Visibility Toolkit", "url": "https://www.semrush.com/pricing/ai/", "alt": "Semrush AI Visibility Toolkit pricing page showing the Base plan" },
+  { "key": "ahrefs", "name": "Ahrefs Brand Radar", "url": "https://ahrefs.com/brand-radar", "alt": "Ahrefs Brand Radar page for tracking brand visibility in AI answers" },
+  { "key": "nightwatch", "name": "Nightwatch", "url": "https://nightwatch.io/pricing/", "alt": "Pricing page of Nightwatch, a rank tracker with AI visibility tracking" },
+  { "key": "profound", "name": "Profound", "url": "https://www.tryprofound.com/pricing", "alt": "Pricing page of Profound showing its Enterprise plan with custom pricing" },
+  { "key": "conductor", "name": "Conductor", "url": "https://www.conductor.com/pricing/", "alt": "Conductor plans page showing Essentials, Growth and Enterprise tiers" },
+  { "key": "hubspot", "name": "HubSpot AI Search Grader", "url": "https://www.hubspot.com/aeo-grader", "alt": "HubSpot AI Search Grader page, a free one-time AI brand visibility check" }
+]

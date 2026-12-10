@@ -136,6 +136,8 @@ Kurve suits a consumer app startup, including an Indian app chasing global users
 
 For the trends an agency should plan around, see the data report on [digital marketing in 2027](/blog/digital-marketing-2027/).
 
+Startups that need leadership more than execution can compare the [fractional CMO companies](/blog/fractional-cmo-companies/) on a separate list.
+
 ## How an outsourced marketing team handles this
 
 An outsourced marketing team gives a startup a senior leader and specialists on one retainer. The team sets positioning, picks channels and runs the work, so the founder reviews results instead of managing freelancers. A good team reports monthly in plain numbers and adjusts the plan as the startup learns.

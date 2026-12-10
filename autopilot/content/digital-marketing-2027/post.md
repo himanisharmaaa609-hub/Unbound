@@ -217,7 +217,7 @@ Two patterns explain most of the gaps. Panels of real users give lower figures t
 
 ## What to do in 2027: a 90-day plan
 
-1. **Audit** how AI engines describe your brand. Ask the ten questions your buyers ask in ChatGPT, Gemini and Google AI Mode, and record who gets named. A specialist from the list of [GEO agencies](/blog/geo-agencies/) can run this audit for you.
+1. **Audit** how AI engines describe your brand. Ask the ten questions your buyers ask in ChatGPT, Gemini and Google AI Mode, and record who gets named. A specialist from the list of [GEO agencies](/blog/geo-agencies/) can run this audit for you. To track it yourself, compare the [AI visibility tools](/blog/ai-visibility-tools/).
 2. **Rebuild** search reporting around impressions, citations and branded search volume, next to sessions. An [SEO programme](/services/seo/) should report on all four.
 3. **Publish** one piece of original data each quarter. Cited pages are increasingly not the top-ranked pages, so being the primary source matters more than position.
 4. **Move** some content budget into video and a newsletter you own. Both show the strongest returns in this report.
@@ -226,7 +226,7 @@ Two patterns explain most of the gaps. Panels of real users give lower figures t
 7. **Fix** measurement before adding channels. Run one incrementality test and one mix model review in the first quarter.
 8. **Set** rules for AI use. Use it for speed, and keep people on strategy, original research and final edits.
 9. **Cut** unused marketing technology. Half of what teams pay for is not used.
-10. **Decide** what to keep in-house and what to outsource. The comparison of [in-house and outsourced marketing](/blog/in-house-vs-outsourced-marketing/) sets out the trade-offs.
+10. **Decide** what to keep in-house and what to outsource. The comparison of [in-house and outsourced marketing](/blog/in-house-vs-outsourced-marketing/) sets out the trade-offs. For part-time leadership, see the list of [fractional CMO companies](/blog/fractional-cmo-companies/).
 
 ## How an outsourced marketing team fits 2027
 

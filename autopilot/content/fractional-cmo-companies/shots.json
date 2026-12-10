@@ -1,0 +1,62 @@
+[
+ {
+  "key": "unbound",
+  "name": "UNBOUND",
+  "url": "https://www.weunbound.com/",
+  "alt": "Homepage of UNBOUND, an outsourced marketing department for startups"
+ },
+ {
+  "key": "chiefoutsiders",
+  "name": "Chief Outsiders",
+  "url": "https://www.chiefoutsiders.com/",
+  "alt": "Homepage of Chief Outsiders, a fractional executive firm in Houston, Texas"
+ },
+ {
+  "key": "authentic",
+  "name": "Authentic",
+  "url": "https://authenticbrand.com/",
+  "alt": "Homepage of Authentic, a fractional CMO firm in Minneapolis, Minnesota"
+ },
+ {
+  "key": "marketri",
+  "name": "Marketri",
+  "url": "https://www.marketri.com/services/fractional-cmo/",
+  "alt": "Fractional CMO services and pricing page of Marketri, a Philadelphia firm"
+ },
+ {
+  "key": "cmox",
+  "name": "CMOx",
+  "url": "https://cmox.co/",
+  "alt": "Homepage of CMOx, a US-based fractional CMO company"
+ },
+ {
+  "key": "kalungi",
+  "name": "Kalungi",
+  "url": "https://www.kalungi.com/",
+  "alt": "Homepage of Kalungi, a B2B SaaS marketing agency in Kirkland, Washington"
+ },
+ {
+  "key": "hawkemedia",
+  "name": "Hawke Media",
+  "url": "https://hawkemedia.com/",
+  "alt": "Homepage of Hawke Media, a marketing agency that calls itself an outsourced CMO"
+ },
+ {
+  "key": "marketerhire",
+  "name": "MarketerHire",
+  "url": "https://marketerhire.com/",
+  "alt": "Homepage of MarketerHire, a marketplace for freelance marketers and CMOs"
+ },
+ {
+  "key": "growtal",
+  "name": "GrowTal",
+  "url": "https://www.growtal.com/",
+  "alt": "Homepage of GrowTal, a marketplace of pre-vetted freelance marketers"
+ },
+ {
+  "key": "rightsideup",
+  "name": "Right Side Up",
+  "url": "https://www.rightsideup.com/",
+  "alt": "Homepage of Right Side Up, a marketing talent and advisory company"
+ }
+]

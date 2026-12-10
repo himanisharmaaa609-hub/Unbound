@@ -1,0 +1,40 @@
+{
+  "slug": "ai-visibility-tools",
+  "title": "12 Best AI Visibility Tools in 2027 (Prices Checked)",
+  "description": "The 12 best AI visibility tools for 2027, compared on engines tracked, prompt limits and published prices, each quoted from the vendor's own site.",
+  "category": "Listicle",
+  "format": "listicle",
+  "keyword": "AI visibility tools",
+  "sources": "inline",
+  "coverAlt": "Cover for the article 12 Best AI Visibility Tools in 2027 (Prices Checked)",
+  "faq": [
+    {
+      "q": "What is the best AI visibility platform?",
+      "a": "No single platform is best for every team. Peec AI, LLMrefs and Rankscale suit a first paid tracker, with entry plans at $95, $79 and from €99 a month. Semrush, Ahrefs and SE Visible suit teams already on those search suites. Profound and Conductor suit enterprise programmes with custom contracts."
+    },
+    {
+      "q": "How much do AI visibility tools cost?",
+      "a": "On 10 December 2026, published entry prices ran from free to $295 a month. LLMrefs listed $79, SE Visible $89, Peec AI $95, Scrunch $250 and AthenaHQ $295 a month. Profound quotes custom Enterprise pricing only, and Conductor publishes no prices."
+    },
+    {
+      "q": "Is there a free AI visibility tool?",
+      "a": "Yes. HubSpot's AI Search Grader gives a free one-time score across ChatGPT, Perplexity and Gemini. Semrush has a free AI visibility checker, Conductor offers a free instant report, and AthenaHQ has a free tier with 300 credits. Free checks are snapshots, not ongoing tracking."
+    },
+    {
+      "q": "Which AI engines should an AI visibility tool track?",
+      "a": "Track the engines your buyers use. Most tools cover ChatGPT, Google AI Overviews, AI Mode, Gemini and Perplexity. Claude and Copilot coverage varies by vendor and plan. Scrunch and Nightwatch keep Claude for Enterprise plans, and SE Visible adds Claude on its Agency plan."
+    },
+    {
+      "q": "How accurate are AI visibility tools?",
+      "a": "AI visibility tools report a sample, not a full count. Each tool runs chosen prompts and records the answers, and AI answers change between runs. Treat scores as trends over weeks. Use enough prompts per topic, and compare the same prompts over time."
+    },
+    {
+      "q": "Do I need an AI visibility tool or a GEO agency?",
+      "a": "A tool is enough when someone in-house can act on the reports each week. A GEO agency or outsourced team fits when nobody has time to update content, earn mentions and fix technical issues. Many companies use both: a team does the work and a tool measures the result."
+    }
+  ],
+  "cta": {
+    "heading": "Want a team to act on your AI visibility data?",
+    "text": "UNBOUND works as your outsourced marketing department, covering SEO, content and PR on one retainer."
+  }
+}
