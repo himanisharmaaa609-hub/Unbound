@@ -134,6 +134,8 @@ Kurve suits a consumer app startup, including an Indian app chasing global users
 6. Agree on two or three numbers that define success, such as qualified leads or pipeline, before the first month starts.
 7. Ask for a sample monthly report. The report shows how clearly the agency will explain results to founders and investors.
 
+For the trends an agency should plan around, see the data report on [digital marketing in 2027](/blog/digital-marketing-2027/).
+
 ## How an outsourced marketing team handles this
 
 An outsourced marketing team gives a startup a senior leader and specialists on one retainer. The team sets positioning, picks channels and runs the work, so the founder reviews results instead of managing freelancers. A good team reports monthly in plain numbers and adjusts the plan as the startup learns.

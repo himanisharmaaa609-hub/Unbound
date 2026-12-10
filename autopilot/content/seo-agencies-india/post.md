@@ -129,6 +129,8 @@ A shortlist of two or three agencies is enough for most brands. Work through the
 6. Confirm the notice period, the contract length and the full monthly fee in rupees, including tax.
 7. Ask how the agency plans to get your brand cited in AI answers as well as Google results.
 
+The report on [digital marketing in 2027](/blog/digital-marketing-2027/) sets out how zero-click search and AI answers are changing what SEO can deliver.
+
 ## How an outsourced marketing team handles SEO
 
 SEO works best when the same team owns content, the website and paid search. UNBOUND is an outsourced marketing department for startups and growing brands. One UNBOUND retainer covers SEO and SEM alongside brand, content, PR, social media and a fractional CMO. A senior team leads every account, and clients receive a monthly report as a PowerPoint deck. With UNBOUND, SEO decisions sit next to every other marketing decision. To talk through your search plan, [book a free call](/#book) with the senior team.

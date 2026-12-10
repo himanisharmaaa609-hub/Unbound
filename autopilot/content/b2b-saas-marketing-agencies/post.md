@@ -370,6 +370,8 @@ Three kinds of claim could not be checked independently.
 
 Five of the 14 other agencies do not state a founding year on the pages checked.
 
+For the buyer data behind these choices, see the report on [digital marketing in 2027](/blog/digital-marketing-2027/), which has a section on B2B buying.
+
 ## How an outsourced marketing team fits B2B SaaS
 
 B2B SaaS marketing touches positioning, content, search, paid media, PR and sales enablement together. An outsourced marketing team runs those pieces under one plan and one report.

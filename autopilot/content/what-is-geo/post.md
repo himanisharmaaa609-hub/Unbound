@@ -93,6 +93,8 @@ A small team can begin GEO without a large budget. Seer Interactive says many of
 
 Brands that want outside help can compare the [top AEO and GEO agencies in India](/blog/aeo-geo-agencies-india/).
 
+For the numbers behind the shift to AI answers, see the [digital marketing statistics for 2027](/blog/digital-marketing-2027/).
+
 ## How an outsourced marketing team handles GEO
 
 GEO needs SEO, content, PR and reviews to move together, which is hard to coordinate across separate vendors. An outsourced marketing team can run all of those pieces under one plan, so the facts and messages AI tools read stay consistent. The same team can report AI visibility next to traffic, leads and sales.

@@ -162,6 +162,8 @@ upGrowth suits a funded startup that wants to show up in both Google results and
 6. Agree on a monthly report format and the numbers it will track before you sign.
 7. Start with a three-month scope and a clear exit clause.
 
+Before you brief an agency, read the data report on [digital marketing in 2027](/blog/digital-marketing-2027/), which includes a section on India.
+
 ## How an outsourced marketing team fits in
 
 An agency list helps when you know which channel to fix. Many startups need more than one channel, plus someone to set the plan. An outsourced marketing department covers strategy, brand, content, SEO, social media and media under one senior team. We run marketing that way at UNBOUND, with one retainer and a monthly report. If you are weighing agencies against a full outsourced team, [book a free call](/#book) and talk it through with our senior team.

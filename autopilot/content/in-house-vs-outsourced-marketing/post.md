@@ -109,6 +109,8 @@ A hybrid can also run the other way. A company with an execution team but no sen
 6. Agree on reports, account ownership and exit terms before any contract starts.
 7. Review the model every year, because the right answer changes as the company grows.
 
+The report on [digital marketing in 2027](/blog/digital-marketing-2027/) shows what marketing teams are being asked to cover next year.
+
 ## How an outsourced marketing team handles this choice
 
 An outsourced marketing department removes most of the hiring and management work while keeping one plan across channels. The founder sets goals and approves direction. The outside team runs strategy, content, search, social media and PR together and reports against business numbers.

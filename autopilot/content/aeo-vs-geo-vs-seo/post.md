@@ -110,6 +110,8 @@ A startup with little search traffic should start with SEO basics and answer-fir
 
 Budget should follow where buyers look. A business that sells to Indian small and medium businesses (SMB) through Google search may still get most leads from classic results. A software company selling to tech buyers may find more of its shortlist decided inside AI answers. Ask new leads how they found you, and add "an AI tool" as an option.
 
+The data report on [digital marketing in 2027](/blog/digital-marketing-2027/) shows how much traffic search engines and AI assistants each send today.
+
 ## How an outsourced marketing team handles all three
 
 SEO, AEO and GEO share the same pages, the same facts and the same PR, so splitting them across vendors creates gaps and repeated work. An [outsourced marketing team](/services/outsourced-marketing/) can run them as one programme and report them side by side with leads and sales.

@@ -322,6 +322,8 @@ Founding years are missing where the agency's site did not state one on the page
 
 Prices and packages change. Each figure is the listed figure on 8 December 2026. Confirm every number with the agency before budgeting.
 
+For the wider market picture, see the data report on [digital marketing in 2027](/blog/digital-marketing-2027/).
+
 ## How an outsourced marketing team handles B2B SaaS
 
 B2B SaaS marketing touches positioning, search, paid media, content and sales enablement at once. Several specialist agencies can cover those pieces, but someone must still lead them. An outsourced marketing team puts leadership and delivery under one plan and one report.

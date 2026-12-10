@@ -107,6 +107,8 @@ Strong SEO remains the base for AI visibility, because AI tools still need to fi
 6. Agree on the monthly report format, including leads and AI visibility.
 7. Set a review date at three and six months with clear exit terms.
 
+It helps to know the market before the first call. The report on [digital marketing in 2027](/blog/digital-marketing-2027/) covers what search now sends in clicks.
+
 ## How an outsourced marketing team handles SEO
 
 SEO works best when content, PR, social media and the website all follow one plan. An outsourced marketing team can run those pieces together, so a technical fix, a new article and a press mention all point at the same buyer questions. An outsourced team also reports SEO next to leads and sales, which keeps the work tied to business goals.

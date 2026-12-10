@@ -126,6 +126,8 @@ UNBOUND keeps several details off its public pages. A buyer should know which on
 
 The free 30-minute call is the place to ask about each of these points. Ask for the answers in writing as part of the plan.
 
+UNBOUND also publishes research, including a data report on [digital marketing in 2027](/blog/digital-marketing-2027/).
+
 ## How to start with UNBOUND
 
 Starting with UNBOUND takes one step. Founders and marketing leads can [book a free 30-minute call](/#book) with the senior team. The service pages describe the call as free and useful even if no work follows.

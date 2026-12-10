@@ -162,6 +162,8 @@ Brainguru does not publish GEO prices [F42]. The page lists the factors that dri
 6. Reject any agency that promises a fixed placement in ChatGPT or Google AI Overviews.
 7. Start with a 3-month scope and review the baseline again before you renew.
 
+The [digital marketing in 2027 data report](/blog/digital-marketing-2027/) compares the published figures on AI citations and AI traffic.
+
 ## How an outsourced marketing team handles AEO and GEO
 
 AEO and GEO rarely work as a stand-alone project. AI answers draw on a brand's website, its content, its press coverage and its mentions elsewhere. Those pieces usually sit with different vendors. An outsourced marketing team can run them as one plan, so the same questions shape the website, blog posts and PR pitches. At UNBOUND, SEO, content, PR and the website sit inside one retainer, led by a senior team. If you want to talk through where your brand stands, [book a free 30-minute call](/#book).

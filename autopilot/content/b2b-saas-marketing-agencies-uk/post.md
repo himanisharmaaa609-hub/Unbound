@@ -325,6 +325,8 @@ UNBOUND's [GEO and AEO service](/services/geo-aeo/) and [SEO service](/services/
 - **Founding years.** Team 4, Rocket SaaS and Velocity Partners do not state a founding year on the pages checked.
 - **Missing agencies.** The websites of 93x and Accelerate Agency could not be loaded during the check, so neither is listed. Their absence is not a judgement on either agency.
 
+For the wider market picture, see the data report on [digital marketing in 2027](/blog/digital-marketing-2027/).
+
 ## How an outsourced marketing team handles B2B SaaS
 
 B2B SaaS marketing touches positioning, content, search, paid media, sales enablement and reporting at once. Hiring a separate specialist for each one leaves the founder to join the pieces. An outsourced marketing team plans the pieces together and reports on them in one place.
