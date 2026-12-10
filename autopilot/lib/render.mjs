@@ -272,7 +272,7 @@ export function renderPost(slug, { drafts = false } = {}) {
   });
   const jsonld = [{ '@context': 'https://schema.org', '@graph': graph }];
 
-  const s = shell({ depth: 2, title: `${meta.title} · UNBOUND`, description: meta.description, canonical: url, ogImage: og, ogType: 'article', jsonld, noindex: !row.published, active: true });
+  const s = shell({ depth: 2, title: meta.seoTitle || `${meta.title} · UNBOUND`, description: meta.description, canonical: url, ogImage: og, ogType: 'article', jsonld, noindex: !row.published, active: true });
   const toc = r.headings.filter((h) => h.level === 2);
   // Related posts: same topic first (shared meaningful words in slug, title and keyword), newest as tie-break.
   const STOP = new Set(['best', 'the', 'for', 'and', 'in', 'of', 'a', 'to', 'vs', 'what', 'is', 'how', 'are', 'which', 'your', 'india', 'tools', 'alternatives']);
